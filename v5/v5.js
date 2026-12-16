@@ -139,7 +139,7 @@
       entradas.forEach(function (e) { if (e.isIntersecting) debajo.add(e.target); else debajo.delete(e.target); });
       pintar();
     }, { rootMargin: "-82% 0px 0px 0px" });
-    Array.prototype.forEach.call(document.querySelectorAll("main h2, main h3, .queno-frase, .ola-frase, .testimonio-principal blockquote, .panel-final, .paso-vista, .hora-cuando, .impreso-titulo, .vista"), function (el) {
+    Array.prototype.forEach.call(document.querySelectorAll("main h2, main h3, .queno-frase, .ola-frase, .testimonio-principal blockquote, .panel-final, .multa-pasos p, .paso-vista, .hora-cuando, .impreso-titulo, .vista"), function (el) {
       franja.observe(el);
     });
   }

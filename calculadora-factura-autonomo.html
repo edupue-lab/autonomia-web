@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de factura de autónomo con IVA y retención de IRPF · AutonomIA</title>
+<meta name="description" content="Calcula una factura de profesional autónomo: base, IVA del 21, 10 o 4 %, retención de IRPF del 15 o del 7 % y total a cobrar. También al revés: la base que necesitas para cobrar una cifra.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-factura-autonomo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de factura con IVA y retención de IRPF">
+<meta property="og:description" content="Base, IVA, retención y total a cobrar, y también la base que necesitas para cobrar una cifra exacta.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-factura-autonomo">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadoras-calculo.js?v=1" defer></script>
+<script src="calculadoras.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora de factura de autónomo con IVA y retención de IRPF", "url": "https://www.autonomia-ia.es/calculadora-factura-autonomo",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Base imponible, IVA, retención del IRPF de actividades profesionales y total a cobrar de una factura, en los dos sentidos.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Factura con IVA y retención", "item": "https://www.autonomia-ia.es/calculadora-factura-autonomo"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Calculadora de factura de autónomo con IVA y retención</h1>
+    <p>Para profesionales que facturan a empresas: tasadores, peritos, arquitectos técnicos, abogados o consultores.
+      Pon la base y verás el IVA, la retención del IRPF y lo que te llega a la cuenta. También funciona al revés, si
+      sabes cuánto quieres cobrar y necesitas la base.</p>
+  </div>
+
+  <form class="cc-calc" data-calc="factura" novalidate>
+    <div class="cc-campos">
+      <fieldset class="cc-campo">
+        <legend>Parto de</legend>
+        <div class="cc-opciones">
+          <label><input type="radio" name="modo" value="base" checked> La base</label>
+          <label><input type="radio" name="modo" value="cobrar"> Lo que quiero cobrar</label>
+          <label><input type="radio" name="modo" value="total"> El total con IVA</label>
+        </div>
+      </fieldset>
+      <div class="cc-campo">
+        <label for="cc-importe" data-etiqueta-importe>Base imponible (lo que cobras por tu trabajo)</label>
+        <input id="cc-importe" name="importe" type="text" inputmode="decimal" autocomplete="off" value="1000">
+      </div>
+      <div class="cc-campo">
+        <label for="cc-iva">IVA</label>
+        <select id="cc-iva" name="iva">
+          <option value="21" selected>21 %, el general</option>
+          <option value="10">10 %, reducido</option>
+          <option value="4">4 %, superreducido</option>
+          <option value="0">Sin IVA (operación exenta)</option>
+        </select>
+      </div>
+      <div class="cc-campo">
+        <label for="cc-retencion">Retención del IRPF</label>
+        <select id="cc-retencion" name="retencion">
+          <option value="15" selected>15 %, la general</option>
+          <option value="7">7 %, los tres primeros años</option>
+          <option value="0">Sin retención</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t">Te llega a la cuenta</p>
+      <p class="cc-cifra" data-sale="cobrar">—</p>
+      <dl class="cc-lineas">
+        <dt>Base imponible</dt><dd data-sale="base">—</dd>
+        <dt data-sale="ivaPct">IVA</dt><dd data-sale="cuotaIva">—</dd>
+        <dt>Total de la factura</dt><dd data-sale="total">—</dd>
+        <dt data-sale="retPct">Retención del IRPF</dt><dd data-sale="cuotaRet">—</dd>
+        <dt class="cc-total">Total a cobrar</dt><dd class="cc-total" data-sale="cobrar2">—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+      <div class="cc-acciones">
+        <button class="boton boton-secundario" type="button" data-copiar>Copiar las líneas</button>
+      </div>
+      <p class="cc-estado" data-estado role="status" aria-live="polite"></p>
+    </div>
+    <noscript><p>La calculadora necesita JavaScript. Las cuentas para hacerlo a mano están justo debajo.</p></noscript>
+  </form>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Cómo se calcula</h2>
+    <p>El IVA y la retención se calculan los dos sobre la base imponible. El IVA se suma, porque lo paga tu cliente y
+      tú lo ingresas después en Hacienda. La retención se resta, porque tu cliente se la queda y la ingresa a cuenta
+      de tu IRPF. Cada importe se redondea al céntimo.</p>
+    <p class="cc-formula">Total a cobrar = base + base × IVA − base × retención</p>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Ejemplo con una base de 1.000 euros, IVA del 21 % y retención del 15 %</caption>
+      <tbody>
+        <tr><th scope="row">Base imponible</th><td class="cc-num">1.000,00 €</td></tr>
+        <tr><th scope="row">IVA del 21 %</th><td class="cc-num">210,00 €</td></tr>
+        <tr><th scope="row">Total de la factura</th><td class="cc-num">1.210,00 €</td></tr>
+        <tr><th scope="row">Retención del 15 %</th><td class="cc-num">− 150,00 €</td></tr>
+        <tr><th scope="row">Total a cobrar</th><td class="cc-num">1.060,00 €</td></tr>
+      </tbody>
+    </table>
+    <p>Al revés, para que te lleguen 1.000 € con el 21 % de IVA y el 15 % de retención, la base es 1.000 entre 1,06:
+      943,40 €. El IVA son 198,11 €, la retención 141,51 € y el total a cobrar, justo 1.000,00 €.</p>
+
+    <h2>Qué retención te toca</h2>
+    <ul class="gu-lista">
+      <li><strong>El 15 %</strong> es el tipo general de los rendimientos de actividades profesionales (Ley del IRPF,
+        artículo 101.5.a, y su Reglamento, artículo 95.1).</li>
+      <li><strong>El 7 %</strong> vale el año en que empiezas la actividad profesional y los dos siguientes, si el año
+        anterior no ejerciste ninguna. Tienes que comunicárselo por escrito a quien te paga, que debe guardar esa
+        comunicación firmada (Reglamento del IRPF, artículo 95.1).</li>
+      <li><strong>Sin retención</strong> facturas cuando te paga un particular que no lo hace por su actividad. Están
+        obligados a retener las sociedades y demás entidades, también las comunidades de propietarios, y los
+        autónomos cuando te pagan dentro de su actividad (Reglamento del IRPF, artículo 76.1).</li>
+    </ul>
+    <p>El Reglamento del IRPF fija también un 7 % para algunas actividades concretas, como los recaudadores
+      municipales o los mediadores de seguros con auxiliares externos. Y en Ceuta y Melilla los porcentajes se reducen
+      un 60 % cuando se tiene derecho a la deducción del artículo 68.4 de la ley.</p>
+
+    <h2>Qué IVA lleva</h2>
+    <p>Casi todos los servicios profesionales, las tasaciones y las peritaciones incluidas, llevan el 21 % general
+      (Ley del IVA, artículo 90). El 10 % y el 4 % son para las operaciones que enumera el artículo 91, y algunas
+      actividades, como la enseñanza reglada o ciertos servicios sanitarios, están exentas por el artículo 20. En
+      Canarias no hay IVA sino IGIC, y en Ceuta y Melilla, IPSI: esta calculadora no los cubre.</p>
+
+    <section class="cc-sigue" aria-labelledby="cc-sigue-t">
+      <h2 id="cc-sigue-t">Si prefieres que las facturas te las haga alguien</h2>
+      <p>AutonomIA aprende cómo trabajas y te hace el papeleo de cualquier autónomo: prepara tus facturas en tu propia
+        plantilla, con sus cuentas hechas, y tú solo las revisas antes de mandarlas. Puedes probarlo un mes sin
+        contrato.</p>
+      <p><a class="boton boton-principal" href="./#contacto">Cuéntanos a qué te dedicas</a></p>
+    </section>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764">Ley 35/2006 del IRPF, texto consolidado en
+        el BOE</a>, artículo 101.5.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820">Reglamento del IRPF (Real Decreto 439/2007),
+        texto consolidado en el BOE</a>, artículos 76.1 y 95.1.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740">Ley 37/1992 del IVA, texto consolidado en
+        el BOE</a>, artículos 20, 90 y 91.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 16 de diciembre de 2026. Esta calculadora te ayuda con las cuentas y no es
+      asesoramiento fiscal: si tienes dudas sobre tu caso, pregúntale a tu gestor.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras calculadoras: <a href="calculadora-homogeneizacion-testigos">homogeneización de testigos</a>,
+        <a href="calculadora-depreciacion-ross-heidecke">depreciación de Ross-Heidecke</a> y
+        <a href="calculadora-valor-residual">valor residual estático</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

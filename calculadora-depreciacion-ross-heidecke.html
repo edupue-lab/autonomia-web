@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de depreciación Ross-Heidecke y lineal (ECO/805) · AutonomIA</title>
+<meta name="description" content="Calcula la depreciación física de un edificio por Ross-Heidecke (edad y estado de conservación) y por el método lineal de la Orden ECO/805/2003, con el valor actual y el de reemplazamiento neto.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-depreciacion-ross-heidecke">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de depreciación Ross-Heidecke y lineal">
+<meta property="og:description" content="Depreciación física por edad y estado de conservación, con la tabla de Heidecke y el método lineal de la ECO/805.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-depreciacion-ross-heidecke">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadoras-calculo.js?v=1" defer></script>
+<script src="calculadoras.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora de depreciación Ross-Heidecke y lineal", "url": "https://www.autonomia-ia.es/calculadora-depreciacion-ross-heidecke",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Depreciación física de una edificación por Ross-Heidecke y por amortización lineal según el artículo 19 de la Orden ECO/805/2003.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Depreciación Ross-Heidecke", "item": "https://www.autonomia-ia.es/calculadora-depreciacion-ross-heidecke"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Calculadora de depreciación de Ross-Heidecke y lineal</h1>
+    <p>Pon el valor de reposición de la edificación, su edad, su vida útil y su estado de conservación. Verás a la vez
+      la depreciación por Ross-Heidecke, que tiene en cuenta el estado, y la amortización lineal que describe el
+      artículo 19 de la Orden ECO/805/2003, con sus vidas útiles máximas.</p>
+  </div>
+
+  <form class="cc-calc" data-calc="depreciacion" novalidate>
+    <div class="cc-campos">
+      <div class="cc-campo">
+        <label for="cc-valor">Valor de reposición de la edificación (€)</label>
+        <input id="cc-valor" name="valor" type="text" inputmode="decimal" autocomplete="off" value="150000">
+        <small>Sin el terreno: coste de construcción por contrata y gastos necesarios.</small>
+      </div>
+      <div class="cc-campo">
+        <label for="cc-terreno">Valor del terreno (€)</label>
+        <input id="cc-terreno" name="terreno" type="text" inputmode="decimal" autocomplete="off" value="60000">
+        <small>Opcional. Con él sale el valor de reemplazamiento neto.</small>
+      </div>
+      <div class="cc-campo">
+        <label for="cc-edad">Edad del edificio (años)</label>
+        <input id="cc-edad" name="edad" type="text" inputmode="decimal" autocomplete="off" value="35">
+      </div>
+      <div class="cc-campo">
+        <label for="cc-vida">Vida útil total (años)</label>
+        <input id="cc-vida" name="vida" type="text" inputmode="decimal" autocomplete="off" value="100">
+      </div>
+      <div class="cc-campo">
+        <label for="cc-uso">Uso del edificio</label>
+        <select id="cc-uso" name="uso">
+          <option value="residencial" selected>Residencial (máximo 100 años)</option>
+          <option value="oficinas">Oficinas (máximo 75 años)</option>
+          <option value="comercial">Comercial (máximo 50 años)</option>
+          <option value="industrial">Industrial o ligado a una explotación (máximo 35 años)</option>
+        </select>
+      </div>
+      <div class="cc-campo">
+        <label for="cc-estado">Estado de conservación (Heidecke)</label>
+        <select id="cc-estado" name="estado"></select>
+      </div>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t">Valor actual de la edificación por Ross-Heidecke</p>
+      <p class="cc-cifra" data-sale="actualRH">—</p>
+      <dl class="cc-lineas">
+        <dt>Depreciación total Ross-Heidecke</dt><dd data-sale="k">—</dd>
+        <dt>Por edad (Ross)</dt><dd data-sale="ross">—</dd>
+        <dt>Por estado (Heidecke)</dt><dd data-sale="heidecke">—</dd>
+        <dt>Importe depreciado</dt><dd data-sale="depRH">—</dd>
+        <dt>Reemplazamiento neto</dt><dd data-sale="vrnRH">—</dd>
+        <dt class="cc-total">Depreciación lineal</dt><dd class="cc-total" data-sale="lineal">—</dd>
+        <dt>Vida útil que usa</dt><dd data-sale="vidaLineal">—</dd>
+        <dt>Importe depreciado lineal</dt><dd data-sale="depLineal">—</dd>
+        <dt>Valor actual lineal</dt><dd data-sale="actualLineal">—</dd>
+        <dt>Reemplazamiento neto lineal</dt><dd data-sale="vrnLineal">—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+    </div>
+    <noscript><p>La calculadora necesita JavaScript. Las fórmulas para hacerlo a mano están justo debajo.</p></noscript>
+  </form>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Las fórmulas</h2>
+    <p>Ross calcula la depreciación por edad con una parábola: pierde poco valor los primeros años y más según se
+      acerca al final de su vida útil. Siendo x la edad y n la vida útil,</p>
+    <p class="cc-formula">D = ½ × (x/n + x²/n²)</p>
+    <p>Heidecke añade el estado de conservación con un porcentaje C que sale de la tabla de abajo. Las dos partes se
+      juntan así, y el valor actual es el valor de reposición por (1 − K):</p>
+    <p class="cc-formula">K = 1 − (1 − D) × (100 − C) / 100</p>
+    <p>La amortización lineal del artículo 19.2.b de la Orden ECO/805/2003 multiplica el valor de reemplazamiento
+      bruto, sin el terreno, por la edad dividida entre la vida útil total, que no puede pasar del máximo de su uso.</p>
+
+    <h2>La tabla de Heidecke</h2>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Depreciación por estado de conservación según Heidecke</caption>
+      <thead><tr><th scope="col">Estado</th><th scope="col">Cómo está el edificio</th><th scope="col" class="cc-num">C (%)</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Nuevo, sin daños en acabados ni estructura</td><td class="cc-num">0,00</td></tr>
+        <tr><td>1,5</td><td>Solo mantenimiento de acabados, como pintura</td><td class="cc-num">0,032</td></tr>
+        <tr><td>2</td><td>Bueno: algunos acabados cambiados, como marcos, puertas o grifería</td><td class="cc-num">2,52</td></tr>
+        <tr><td>2,5</td><td>Intermedio: acabados y parte de las tuberías renovados</td><td class="cc-num">8,09</td></tr>
+        <tr><td>3</td><td>Regular: necesita reparaciones sencillas de suelos, tabiques o techos</td><td class="cc-num">18,10</td></tr>
+        <tr><td>3,5</td><td>Deficiente: hay que sustituir algún elemento, como la cubierta</td><td class="cc-num">33,20</td></tr>
+        <tr><td>4</td><td>Malo: necesita reparaciones importantes de estructura</td><td class="cc-num">52,60</td></tr>
+        <tr><td>4,5</td><td>Muy malo: hay que intervenir en cimientos, pilares o muros de carga</td><td class="cc-num">75,20</td></tr>
+        <tr><td>5</td><td>Para demoler</td><td class="cc-num">100,00</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Vidas útiles máximas del método lineal</h2>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Vida útil total máxima por uso, Orden ECO/805/2003, artículo 19.2.b</caption>
+      <thead><tr><th scope="col">Uso</th><th scope="col" class="cc-num">Años como máximo</th></tr></thead>
+      <tbody>
+        <tr><td>Residencial</td><td class="cc-num">100</td></tr>
+        <tr><td>Oficinas</td><td class="cc-num">75</td></tr>
+        <tr><td>Comercial</td><td class="cc-num">50</td></tr>
+        <tr><td>Industrial e inmuebles ligados a una explotación económica</td><td class="cc-num">35</td></tr>
+      </tbody>
+    </table>
+    <p>Si el edificio tiene varios usos, la vida útil máxima se pondera por la superficie de cada uno. Si pones una
+      vida útil mayor que la del uso elegido, la calculadora usa el máximo para el método lineal y te lo dice.</p>
+
+    <h2>El ejemplo que trae, resuelto</h2>
+    <p>Una vivienda de 35 años, con 100 de vida útil, en buen estado (C = 2,52 %), cuya edificación costaría hoy
+      150.000 € y cuyo terreno vale 60.000 €. Por edad, D = ½ × (0,35 + 0,1225) = 23,63 %. Con el estado, K = 1 −
+      0,76375 × 0,9748 = 25,55 %, así que la edificación vale 111.676 € y el valor de reemplazamiento neto es
+      171.676 €. Por el método lineal se deprecia un 35 % y sale un valor de reemplazamiento neto de 157.500 €.</p>
+    <p>Para comprobar la fórmula con un caso publicado: el anexo técnico de avalúos del IGAC resuelve un edificio de
+      14 años, con 70 de vida útil, en estado bueno y con un valor de reposición de 800.000 por metro cuadrado, y
+      llega a 686.259 por metro cuadrado. Si pones esos números aquí, sale lo mismo.</p>
+
+    <h2>Cuál usar en el informe</h2>
+    <p>El artículo 19.2 de la Orden ECO/805/2003 admite tres caminos para la depreciación física: la vida útil total y
+      residual que estime el tasador, justificando cómo la estima; la amortización lineal con los máximos de arriba;
+      o sumar lo que costaría dejar el edificio como nuevo. Ross-Heidecke es una forma de hacer lo primero, porque
+      combina la edad con el estado observado en la visita, y tendrás que explicar en el informe por qué la usas. La
+      depreciación funcional, la de adaptar el edificio a su uso o corregir su obsolescencia, va aparte (artículo
+      19.4).</p>
+
+    <section class="cc-sigue" aria-labelledby="cc-sigue-t">
+      <h2 id="cc-sigue-t">Si prefieres que te lo dejen hecho</h2>
+      <p>AutonomIA aprende cómo trabajas y prepara la parte repetitiva de tus tasaciones: los datos del Catastro de
+        cada finca, el croquis a escala a partir de tu dibujo a mano y los testigos ordenados en tu Excel. Tú revisas
+        y firmas. Puedes probarlo un mes sin contrato.</p>
+      <p><a class="boton boton-principal" href="tasadores#contacto">Así se empieza</a></p>
+    </section>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con">Orden ECO/805/2003, de 27 de marzo, texto
+        consolidado en el BOE</a>, artículos 18 y 19.</li>
+      <li><a href="https://www.igac.gov.co/sites/default/files/transparencia/normograma/Anexo_Final_.pdf">Instituto
+        Geográfico Agustín Codazzi, anexo técnico de la resolución de métodos de avalúo, de 2026</a>, apartado 2.3.4,
+        ecuaciones 2 a 6 y tabla 6, con la tabla de Heidecke y el ejemplo resuelto.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 16 de diciembre de 2026. La calculadora hace las cuentas; la vida útil, el estado
+      y el método que uses los decides tú y los justificas en tu informe.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras y guías">
+      <p>Otras calculadoras: <a href="calculadora-homogeneizacion-testigos">homogeneización de testigos</a>,
+        <a href="calculadora-valor-residual">valor residual estático</a> y
+        <a href="calculadora-factura-autonomo">factura con IVA y retención</a>. Y una guía relacionada:
+        <a href="guia-catastro-en-lote">el Catastro en lote</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

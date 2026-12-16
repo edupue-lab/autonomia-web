@@ -369,8 +369,14 @@
 
 @media (min-width: 64rem) {
   .portada-cabeza .portada-titulo {
-    max-width: none; width: 128%; position: relative; z-index: 1; font-size: min(0.6rem + 4.6vw, 4.3rem);
+    max-width: none; width: 11.5em; position: relative; z-index: 1; font-size: var(--s-titular);
   }
+}
+@media (max-width: 29.99rem) {
+  .portada-cabeza .portada-titulo { font-stretch: 62%; }
+}
+@media (min-width: 64rem) {
+  :root[data-theme="dark"] .portada-cabeza .portada-titulo { font-stretch: 62%; width: 10em; }
 }
 
 .es-queno { width: 100%; max-width: 30rem; margin-inline: auto 0; }
@@ -867,7 +873,6 @@ main { timeline-scope: --e3, --e5, --e6, --e8, --e10, --pu-dia, --pu-pagina, --p
 }
 @keyframes e6-vaiven { from { transform: rotate(-1.4deg); } to { transform: rotate(1.4deg) translateY(-0.6px); } }
 @keyframes e6-jefe { from { transform: none; } to { transform: scale(1.006, 1.014); } }
-}
 
 .e8-cae { animation-name: sd-e8-cae-b; transform-origin: 50% calc(55% - 3.22px); --e8-sale: 260px; }
 @media (min-width: 64rem) { .e8-cae { --e8-sale: 400px; } }
@@ -879,8 +884,8 @@ main { timeline-scope: --e3, --e5, --e6, --e8, --e10, --pu-dia, --pu-pagina, --p
   41% { transform: translateY(4px) rotate(-360deg) scale(1.14, 0.82); animation-timing-function: linear(0, 0.01 0.8%, 0.037 1.6%, 0.152 3.6%, 0.772 10.5%, 1.003 13.6%, 1.084 15.1%, 1.145 16.5%, 1.186 18%, 1.21 19.5%, 1.217 20.5%, 1.217 21.4%, 1.213 22.4%, 1.201 23.6%, 1.165 25.9%, 1.056 31.3%, 1.009 34%, 0.973 37.2%, 0.961 38.8%, 0.955 40.4%, 0.953 42.4%, 0.956 44.7%, 0.997 55%, 1.009 61%, 1.01 65.8%, 0.998 81.2%, 1); }
   47%, 89% { opacity: 1; visibility: visible; transform: rotate(-360deg); animation-timing-function: cubic-bezier(0.15, 0.6, 0.4, 1); }
   91% { transform: translateY(4px) rotate(-360deg) scale(1.07, 0.9); animation-timing-function: cubic-bezier(0.15, 0.6, 0.4, 1); }
-  95% { transform: translate(70px, -42px) rotate(-345deg); animation-timing-function: linear; }
-  100% { opacity: 1; visibility: visible; transform: translate(var(--e8-sale), -8px) rotate(-330deg); }
+  95% { opacity: 1; transform: translate(70px, -42px) rotate(-345deg); animation-timing-function: linear; }
+  100% { opacity: 0; visibility: hidden; transform: translate(var(--e8-sale), -8px) rotate(-330deg); }
 }
 .e8-cordel { animation-name: sd-e8-cordel-b; }
 @keyframes sd-e8-cordel-b {

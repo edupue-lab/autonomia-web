@@ -36,7 +36,6 @@
     column-gap: clamp(2.5rem, 5vw, 5.5rem); row-gap: 1.75rem; align-items: start;
   }
   .demo-cabeza { grid-area: cabeza; }
-  .demo-cabeza h2 { font-size: min(var(--s-grande, 4.5rem), 5vw); }
   .demo-elige { grid-area: elige; }
   .demo-escena { grid-area: escena; }
   .demo-pie { grid-area: pie; }

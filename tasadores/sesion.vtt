@@ -1,0 +1,533 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.080
+Esto es AutonomIA para tasadores.
+
+2
+00:00:03.080 --> 00:00:06.980
+En este vídeo vas a ver un expediente de tasación de principio a fin.
+
+3
+00:00:06.980 --> 00:00:08.460
+Es un caso inventado:
+
+4
+00:00:08.460 --> 00:00:12.760
+el tasador, la vivienda, la dirección y la nota simple son ficticios,
+
+5
+00:00:12.760 --> 00:00:14.967
+y no sale ningún dato de nadie.
+
+6
+00:00:17.867 --> 00:00:23.327
+AutonomIA funciona con inteligencia artificial, con Claude, de Anthropic.
+
+7
+00:00:23.327 --> 00:00:24.727
+Prepara el trabajo de despacho,
+
+8
+00:00:24.727 --> 00:00:28.647
+y la tasación la revisa y la firma siempre el tasador. Va por partes:
+
+9
+00:00:28.647 --> 00:00:32.267
+cómo llega el encargo, el croquis a escala, los datos del Catastro,
+
+10
+00:00:32.267 --> 00:00:36.600
+lo que todavía no hace, cómo trabaja con el tasador y la calculadora.
+
+11
+00:00:40.000 --> 00:00:43.700
+Así llega un encargo. El tasador vuelve de la visita con tres cosas:
+
+12
+00:00:43.700 --> 00:00:49.520
+el croquis que ha dibujado a mano, la nota simple y las referencias catastrales.
+
+13
+00:00:49.520 --> 00:00:52.680
+Las deja en la carpeta del encargo, como ha hecho siempre,
+
+14
+00:00:52.680 --> 00:00:55.725
+y no tiene que aprender ningún programa nuevo.
+
+15
+00:00:59.625 --> 00:01:00.705
+Este es el croquis de la visita.
+
+16
+00:01:00.705 --> 00:01:05.765
+Está dibujado a mano alzada y sin escala, pero lleva lo importante:
+
+17
+00:01:05.765 --> 00:01:08.285
+la forma de la vivienda, el orden de las habitaciones
+
+18
+00:01:08.285 --> 00:01:10.885
+y una cota en cada pared, tomada con el medidor láser.
+
+19
+00:01:10.885 --> 00:01:16.993
+Las puertas, las ventanas y hacia dónde abre cada hoja salen de este mismo dibujo.
+
+20
+00:01:21.893 --> 00:01:22.553
+Esta es la nota simple.
+
+21
+00:01:22.553 --> 00:01:28.313
+Aquí es un ejemplo con datos ficticios, y por eso va marcada como ejemplo.
+
+22
+00:01:28.313 --> 00:01:29.853
+De ella salen la descripción de la finca,
+
+23
+00:01:29.853 --> 00:01:33.313
+sus linderos y la superficie que declara el registro,
+
+24
+00:01:33.313 --> 00:01:35.997
+que luego se compara con lo medido.
+
+25
+00:01:40.397 --> 00:01:43.337
+Y estas son las referencias catastrales.
+
+26
+00:01:43.337 --> 00:01:47.077
+Para no enseñar datos de nadie, en vez de las de una vivienda usamos las de nueve
+
+27
+00:01:47.077 --> 00:01:53.114
+edificios públicos de Madrid, entre ellos el ayuntamiento y un pabellón deportivo.
+
+28
+00:01:58.014 --> 00:02:01.214
+Pasar un croquis a limpio en el despacho lleva su rato:
+
+29
+00:02:01.214 --> 00:02:03.094
+dibujar cada pared con su grueso,
+
+30
+00:02:03.094 --> 00:02:08.434
+colocar las puertas y las ventanas y sacar las superficies. Empezamos por ahí.
+
+31
+00:02:08.434 --> 00:02:10.834
+Lo primero es leer el croquis con cuidado:
+
+32
+00:02:10.834 --> 00:02:15.054
+cada número del dibujo se apunta en una tabla, junto a la pared a la que pertenece.
+
+33
+00:02:15.054 --> 00:02:19.627
+Si un número no se lee bien, se apunta como dudoso, y nunca se inventa.
+
+34
+00:02:24.527 --> 00:02:27.107
+Con esa tabla se levanta la vivienda a escala,
+
+35
+00:02:27.107 --> 00:02:31.327
+estancia por estancia, desde una esquina. No se calca el dibujo:
+
+36
+00:02:31.327 --> 00:02:33.567
+se construye con sus medidas.
+
+37
+00:02:33.567 --> 00:02:38.727
+Los tabiques son de 7 centímetros, las fachadas de 30 y la medianera con el vecino de 10,
+
+38
+00:02:38.727 --> 00:02:43.111
+que son los espesores de partida, y el tasador puede pedir otros.
+
+39
+00:02:47.511 --> 00:02:51.651
+Las puertas y las ventanas van donde las puso el tasador en su dibujo,
+
+40
+00:02:51.651 --> 00:02:54.031
+cada hoja abriendo hacia su lado.
+
+41
+00:02:54.031 --> 00:02:58.111
+Las puertas de paso se dibujan de 72 centímetros y la del baño de 62,
+
+42
+00:02:58.111 --> 00:03:02.234
+salvo que el tasador apunte otra medida.
+
+43
+00:03:06.634 --> 00:03:10.034
+Después se comprueba que las cotas cierran.
+
+44
+00:03:10.034 --> 00:03:14.114
+Por arriba, el dormitorio 1, el baño y el dormitorio 2, con sus tabiques,
+
+45
+00:03:14.114 --> 00:03:18.634
+tienen que sumar lo mismo que el salón y la cocina por abajo. Aquí no cierra:
+
+46
+00:03:18.634 --> 00:03:23.831
+el croquis dice 215 en el dormitorio 2, y la fila pide 213.
+
+47
+00:03:28.731 --> 00:03:31.091
+Esa cota no se ajusta en silencio.
+
+48
+00:03:31.091 --> 00:03:35.291
+Sale en rojo, con una marca numerada y una nota que explica las dos cifras,
+
+49
+00:03:35.291 --> 00:03:36.891
+para que el tasador la mire y decida.
+
+50
+00:03:36.891 --> 00:03:40.936
+Todo lo demás queda dibujado con sus medidas.
+
+51
+00:03:45.836 --> 00:03:48.676
+En la misma hoja va el cuadro de superficies.
+
+52
+00:03:48.676 --> 00:03:52.776
+La útil de cada estancia sale de sus cotas interiores, con dos decimales.
+
+53
+00:03:52.776 --> 00:03:57.016
+La construida se calcula según la Orden ECO 805 de 2003:
+
+54
+00:03:57.016 --> 00:04:01.896
+la útil, más los tabiques, las fachadas enteras y la mitad de la medianera.
+
+55
+00:04:01.896 --> 00:04:09.604
+En esta vivienda salen 56,75 metros cuadrados útiles y 65,84 construidos.
+
+56
+00:04:15.004 --> 00:04:19.304
+Si el tasador lo quiere, las superficies salen también en un Excel corto,
+
+57
+00:04:19.304 --> 00:04:23.304
+una fila por estancia y una columna de observaciones.
+
+58
+00:04:23.304 --> 00:04:27.977
+Aquí, en el dormitorio 2, avisa de que el ancho del croquis no cierra con la fila.
+
+59
+00:04:32.877 --> 00:04:35.857
+Y la construida se compara con la nota simple.
+
+60
+00:04:35.857 --> 00:04:43.337
+La nota dice 66 metros cuadrados construidos y el croquis da 65,84, así que cuadra.
+
+61
+00:04:43.337 --> 00:04:48.688
+Si se alejaran mucho, se le avisa al tasador, y no se corrige nada por su cuenta.
+
+62
+00:04:53.588 --> 00:04:56.988
+Además del PDF sale el DXF, en centímetros reales,
+
+63
+00:04:56.988 --> 00:04:59.928
+que se abre en cualquier programa de CAD.
+
+64
+00:04:59.928 --> 00:05:02.428
+Aquí lo vemos en un visor. Cada cosa va en su capa:
+
+65
+00:05:02.428 --> 00:05:06.308
+los muros, las cotas, la carpintería, los textos,
+
+66
+00:05:06.308 --> 00:05:10.636
+las superficies y las dudas, para encender o apagar lo que haga falta.
+
+67
+00:05:15.536 --> 00:05:18.676
+Si medimos en el DXF el salón, de pared a pared por dentro,
+
+68
+00:05:18.676 --> 00:05:25.480
+salen 440 centímetros, la misma cota que el tasador apuntó en la visita.
+
+69
+00:05:30.380 --> 00:05:32.440
+Ahora el tasador revisa.
+
+70
+00:05:32.440 --> 00:05:37.460
+Mira sus notas, confirma que el dormitorio 2 mide 213 y lo dice.
+
+71
+00:05:37.460 --> 00:05:42.372
+Sale una versión nueva en la que solo cambia esa cota, y ya no queda nada en rojo.
+
+72
+00:05:47.272 --> 00:05:50.892
+Cuando lo da por bueno, sale la versión limpia para el informe:
+
+73
+00:05:50.892 --> 00:05:54.652
+el nombre de cada espacio, una cota horizontal y otra vertical,
+
+74
+00:05:54.652 --> 00:05:59.152
+la orientación y la escala gráfica, también en PDF y en DXF.
+
+75
+00:05:59.152 --> 00:06:03.403
+Si después una cota no cuadra, la corrige él y el plano se rehace.
+
+76
+00:06:09.303 --> 00:06:13.963
+Vamos con el Catastro. Con las nueve referencias del encargo se consultan los
+
+77
+00:06:13.963 --> 00:06:18.503
+servicios libres del Catastro, los que están abiertos para cualquiera,
+
+78
+00:06:18.503 --> 00:06:21.380
+y en unos segundos salen los datos de cada una.
+
+79
+00:06:25.780 --> 00:06:29.160
+Quedan ordenados en una hoja que se abre en Excel, una fila por referencia:
+
+80
+00:06:29.160 --> 00:06:34.500
+la dirección, la clase, el uso, la superficie construida, la de la parcela y el año.
+
+81
+00:06:34.500 --> 00:06:37.620
+La primera, en la plaza de Cibeles, que es el ayuntamiento,
+
+82
+00:06:37.620 --> 00:06:39.600
+sale con uso de oficinas y cincuenta y dos mil
+
+83
+00:06:39.600 --> 00:06:45.559
+novecientos cuarenta y nueve metros cuadrados construidos.
+
+84
+00:06:50.959 --> 00:06:54.499
+En cada fila va también la fuente, con la fecha de la consulta,
+
+85
+00:06:54.499 --> 00:06:56.919
+para que se sepa de dónde sale cada dato y cuándo se miró.
+
+86
+00:06:56.919 --> 00:07:00.859
+Si el tasador lo quiere, se descarga además la ficha en PDF de la
+
+87
+00:07:00.859 --> 00:07:04.559
+Sede del Catastro de cada referencia, con calma entre una y otra.
+
+88
+00:07:04.559 --> 00:07:08.219
+Y en cada fila va el enlace, para que, si la Sede pide identificarse,
+
+89
+00:07:08.219 --> 00:07:12.295
+el tasador descargue él esa ficha desde ahí.
+
+90
+00:07:17.695 --> 00:07:20.935
+Al final, en la carpeta del encargo queda todo junto:
+
+91
+00:07:20.935 --> 00:07:24.515
+el croquis en PDF y en DXF, la versión corregida,
+
+92
+00:07:24.515 --> 00:07:28.575
+la limpia, el Excel de superficies y el resumen del Catastro.
+
+93
+00:07:28.575 --> 00:07:33.740
+Lo que entró, el croquis, la nota y las referencias, sigue en su sitio, sin tocar.
+
+94
+00:07:39.140 --> 00:07:40.680
+Hay cosas que no salen en este vídeo,
+
+95
+00:07:40.680 --> 00:07:43.280
+porque no se pueden enseñar con un caso inventado.
+
+96
+00:07:43.280 --> 00:07:47.600
+El borrador del informe se escribe como escribe cada tasador,
+
+97
+00:07:47.600 --> 00:07:51.000
+y para eso aprende de sus informes anteriores.
+
+98
+00:07:51.000 --> 00:07:54.580
+Los linderos y la descripción se sacan de la nota simple y del Catastro,
+
+99
+00:07:54.580 --> 00:07:57.620
+y los datos de la tasación se dejan en una hoja preparada
+
+100
+00:07:57.620 --> 00:08:01.457
+para teclearlos en la plataforma de cada sociedad.
+
+101
+00:08:06.357 --> 00:08:10.677
+Y hay algo que todavía no hace: meter los datos directamente en el programa
+
+102
+00:08:10.677 --> 00:08:13.917
+de tasación o en la plataforma de la sociedad.
+
+103
+00:08:13.917 --> 00:08:16.897
+Eso lo sigue tecleando el tasador desde esa hoja,
+
+104
+00:08:16.897 --> 00:08:20.632
+y cuando lo hagamos de verdad con un cliente, lo contaremos.
+
+105
+00:08:25.532 --> 00:08:30.712
+Así trabaja con el tasador. La conexión con su ordenador es de solo lectura:
+
+106
+00:08:30.712 --> 00:08:34.072
+mira cómo trabaja, pero no cambia ni borra nada suyo.
+
+107
+00:08:34.072 --> 00:08:38.832
+Todo lo que prepara lo deja en una carpeta aparte, y el tasador decide qué usa.
+
+108
+00:08:38.832 --> 00:08:43.583
+Los datos de cada tasador se guardan aparte y nunca se mezclan con los de otro.
+
+109
+00:08:47.983 --> 00:08:51.603
+Sigue con su programa de siempre y con su forma de trabajar.
+
+110
+00:08:51.603 --> 00:08:55.163
+Lo revisa y lo firma todo él, porque la tasación es suya.
+
+111
+00:08:55.163 --> 00:08:59.826
+Si algo no está como lo haría, lo dice, y la próxima vez sale a su manera.
+
+112
+00:09:03.726 --> 00:09:08.126
+Y antes de tocar un expediente real se firma un encargo de tratamiento,
+
+113
+00:09:08.126 --> 00:09:10.186
+porque la nota simple lleva datos de otras
+
+114
+00:09:10.186 --> 00:09:13.926
+personas y hay que protegerlos como manda la ley.
+
+115
+00:09:18.826 --> 00:09:22.186
+En la página para tasadores hay una calculadora.
+
+116
+00:09:22.186 --> 00:09:26.246
+Se ponen las tasaciones de cada mes y los minutos que se tardan en pasar un croquis
+
+117
+00:09:26.246 --> 00:09:31.546
+a limpio y en escribir un informe, y dice cuántas horas al mes quedarían libres.
+
+118
+00:09:31.546 --> 00:09:34.846
+Con estas cifras inventadas salen unas 28.
+
+119
+00:09:34.846 --> 00:09:38.426
+La cuenta da por hecho que el tasador lo sigue revisando todo:
+
+120
+00:09:38.426 --> 00:09:42.986
+del croquis le queda una cuarta parte del tiempo de hoy, y del informe, la mitad.
+
+121
+00:09:42.986 --> 00:09:46.046
+Si le parece poco o mucho, lo cambia en los supuestos de la cuenta.
+
+122
+00:09:46.046 --> 00:09:51.126
+La visita, el desplazamiento y la plataforma de la sociedad no entran,
+
+123
+00:09:51.126 --> 00:09:53.361
+porque eso lo sigue haciendo él.
+
+124
+00:09:57.761 --> 00:10:01.941
+Más abajo se calcula cuánto sale la hora con cada sociedad.
+
+125
+00:10:01.941 --> 00:10:06.121
+Para cada una se pone lo que queda de una tasación después de su comisión,
+
+126
+00:10:06.121 --> 00:10:09.521
+lo que cuesta el desplazamiento y las horas que lleva entera,
+
+127
+00:10:09.521 --> 00:10:11.081
+con la visita y el viaje.
+
+128
+00:10:11.081 --> 00:10:15.461
+Con la primera sociedad del ejemplo, la hora sale hoy a unos 40 euros,
+
+129
+00:10:15.461 --> 00:10:18.861
+y con el papeleo preparado, a unos 56.
+
+130
+00:10:18.861 --> 00:10:23.741
+Se pueden poner hasta cinco sociedades, y el nombre solo lo ve quien lo escribe.
+
+131
+00:10:23.741 --> 00:10:27.923
+La cuenta se hace en el navegador y no guarda ni manda nada de lo que se escribe.
+
+132
+00:10:32.823 --> 00:10:37.523
+Todo esto, y la calculadora, está en la página para tasadores de AutonomIA.
+
+133
+00:10:37.523 --> 00:10:42.532
+La dirección y el correo de contacto están en pantalla. Gracias por verlo.

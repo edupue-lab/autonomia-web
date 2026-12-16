@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de homogeneización de testigos (ECO/805) · AutonomIA</title>
+<meta name="description" content="Homogeneiza los testigos de una tasación por el método de comparación: precio tras negociación, coeficientes por ubicación, planta, estado y calidad, media, mediana y valor del inmueble. Gratis y sin registro.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-homogeneizacion-testigos">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de homogeneización de testigos">
+<meta property="og:description" content="Lleva cada comparable al inmueble que tasas con tus coeficientes y obtén el valor unitario y el del inmueble.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-homogeneizacion-testigos">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadoras-calculo.js?v=1" defer></script>
+<script src="calculadoras.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora de homogeneización de testigos", "url": "https://www.autonomia-ia.es/calculadora-homogeneizacion-testigos",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Homogeneización de comparables para el método de comparación de la Orden ECO/805/2003: precio tras negociación, coeficientes, media, mediana y valor del inmueble.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Homogeneización de testigos", "item": "https://www.autonomia-ia.es/calculadora-homogeneizacion-testigos"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Calculadora de homogeneización de testigos</h1>
+    <p>Escribe tus comparables y los coeficientes que aplicarías en el informe. La calculadora lleva el precio de cada
+      uno al inmueble que tasas y te da el valor unitario adoptado y el valor del inmueble, siguiendo el método de
+      comparación de la Orden ECO/805/2003. Nada de lo que escribas sale de tu navegador.</p>
+  </div>
+
+  <form class="cc-calc cc-ancha" data-calc="homogeneizacion" novalidate>
+    <div class="cc-campos">
+      <div class="cc-campo">
+        <label for="cc-superficie">Superficie del inmueble que tasas (m²)</label>
+        <input id="cc-superficie" name="superficie" type="text" inputmode="decimal" autocomplete="off" value="90">
+        <small>La misma que uses en los testigos: útil, construida o construida con comunes.</small>
+      </div>
+      <fieldset class="cc-campo">
+        <legend>Cómo se juntan los coeficientes</legend>
+        <div class="cc-opciones">
+          <label><input type="radio" name="modo" value="producto" checked> Multiplicándolos</label>
+          <label><input type="radio" name="modo" value="suma"> Sumando lo que se aparta cada uno de 1</label>
+        </div>
+      </fieldset>
+      <div class="cc-campo">
+        <label for="cc-umbral">Avisarme si un testigo se aparta de la mediana más de (%)</label>
+        <input id="cc-umbral" name="umbral" type="text" inputmode="decimal" autocomplete="off" value="20">
+      </div>
+    </div>
+
+    <p class="dossier-nota">Un coeficiente de 1 quiere decir que el testigo es igual que tu inmueble en ese aspecto.
+      Si el testigo es peor, sube su precio (1,05 lo sube un 5 %); si es mejor, lo baja (0,95). Los campos vacíos
+      cuentan como 1. La tabla trae un ejemplo inventado para que veas cómo funciona: cámbialo por tus testigos o
+      vacíala.</p>
+
+    <div class="cc-tabla-marco">
+      <table class="cc-testigos">
+        <caption class="oculto-visual">Testigos y coeficientes de homogeneización</caption>
+        <thead>
+          <tr>
+            <th scope="col">Testigo</th><th scope="col">Precio (€)</th><th scope="col">Superficie (m²)</th>
+            <th scope="col">Negociación (%)</th><th scope="col">Ubicación</th><th scope="col">Planta</th>
+            <th scope="col">Estado</th><th scope="col">Calidad</th><th scope="col">Superficie</th>
+            <th scope="col">Otros</th><th scope="col">Peso</th><th scope="col">Homogeneizado</th>
+          </tr>
+        </thead>
+        <tbody data-filas></tbody>
+      </table>
+    </div>
+    <template id="cc-fila"><tr>
+      <th scope="row" class="cc-n">Testigo</th>
+      <td data-et="Precio (€)"><input type="text" inputmode="decimal" autocomplete="off" data-col="precio" data-et="Precio en euros"></td>
+      <td data-et="Superficie (m²)"><input type="text" inputmode="decimal" autocomplete="off" data-col="superficie" data-et="Superficie en metros cuadrados"></td>
+      <td data-et="Negociación (%)"><input type="text" inputmode="decimal" autocomplete="off" data-col="negociacion" data-et="Descuento de negociación en porcentaje"></td>
+      <td data-et="Ubicación"><input type="text" inputmode="decimal" autocomplete="off" data-col="c1" data-et="Coeficiente de ubicación"></td>
+      <td data-et="Planta"><input type="text" inputmode="decimal" autocomplete="off" data-col="c2" data-et="Coeficiente de planta"></td>
+      <td data-et="Estado"><input type="text" inputmode="decimal" autocomplete="off" data-col="c3" data-et="Coeficiente de estado de conservación"></td>
+      <td data-et="Calidad"><input type="text" inputmode="decimal" autocomplete="off" data-col="c4" data-et="Coeficiente de calidad"></td>
+      <td data-et="Superficie"><input type="text" inputmode="decimal" autocomplete="off" data-col="c5" data-et="Coeficiente de superficie"></td>
+      <td data-et="Otros"><input type="text" inputmode="decimal" autocomplete="off" data-col="c6" data-et="Otro coeficiente"></td>
+      <td data-et="Peso"><input type="text" inputmode="decimal" autocomplete="off" data-col="peso" data-et="Peso del testigo"></td>
+      <td class="cc-sale" data-et="Homogeneizado" data-fila-sale>—</td>
+    </tr></template>
+
+    <div class="cc-acciones">
+      <button class="boton boton-secundario" type="button" data-mas>Añadir un testigo</button>
+      <button class="boton boton-secundario" type="button" data-vaciar>Vaciar la tabla</button>
+      <button class="boton boton-secundario" type="button" data-copiar>Copiar para Excel</button>
+      <button class="boton boton-secundario" type="button" data-csv>Descargar en CSV</button>
+    </div>
+    <p class="cc-estado" data-estado role="status" aria-live="polite"></p>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t">Valor unitario adoptado</p>
+      <p class="cc-cifra" data-sale="adoptado">—</p>
+      <dl class="cc-lineas">
+        <dt>Valor del inmueble</dt><dd data-sale="valor">—</dd>
+        <dt>Media de los homogeneizados</dt><dd data-sale="media">—</dd>
+        <dt>Media ponderada</dt><dd data-sale="ponderada">—</dd>
+        <dt>Mediana</dt><dd data-sale="mediana">—</dd>
+        <dt>Del más bajo al más alto</dt><dd data-sale="rango">—</dd>
+        <dt>Coeficiente de variación</dt><dd data-sale="variacion">—</dd>
+        <dt>Testigos que cuentan</dt><dd data-sale="n">—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+    </div>
+    <noscript><p>La calculadora necesita JavaScript. Las fórmulas para hacerlo a mano están justo debajo.</p></noscript>
+  </form>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Cómo se calcula</h2>
+    <p>Para cada testigo, la calculadora hace cuatro cuentas seguidas:</p>
+    <ol class="gu-pasos">
+      <li>Quita al precio el descuento de negociación: un piso anunciado en 215.000 € con un 5 % de margen se queda en
+        204.250 €.</li>
+      <li>Lo divide entre su superficie para tener el precio por metro cuadrado: 204.250 € entre 88 m² son
+        2.321,02 €/m².</li>
+      <li>Le aplica tus coeficientes. Multiplicándolos, un testigo con 0,95 en estado y 1 en lo demás se queda en
+        2.204,97 €/m². Sumando, cada coeficiente aporta lo que se aparta de 1, y un 1,03 con un 0,98 dan 1,01.</li>
+      <li>Con todos los testigos homogeneizados, adopta la media; si has puesto peso a todos, la media ponderada. Ese
+        valor por la superficie de tu inmueble es su valor.</li>
+    </ol>
+    <p class="cc-formula">Homogeneizado = precio × (1 − negociación) ÷ superficie × coeficientes</p>
+    <p>Las dos formas de juntar los coeficientes casi coinciden cuando son pequeños, pero se separan cuando hay varios
+      grandes a la vez. Usa la que pida tu sociedad de tasación y dilo en el informe.</p>
+
+    <h2>El ejemplo de la tabla, resuelto</h2>
+    <p>Son seis testigos inventados para un piso de 90 m². Multiplicando los coeficientes, los seis quedan entre
+      2.186,67 y 2.281,94 €/m², con una media de 2.239,49 €/m², una mediana de 2.248,30 €/m² y un coeficiente de
+      variación del 1,64 %. El valor que sale es 2.239,49 €/m² por 90 m², es decir, 201.553,66 €. Sumando los
+      coeficientes, la media baja a 2.239,21 €/m² y el valor a 201.528,67 €: una diferencia de 25 €.</p>
+
+    <h2>Qué pide la norma</h2>
+    <p>La Orden ECO/805/2003 regula el método de comparación en sus artículos 21 y 22, y la Orden ECM/599/2025 los
+      reforzó en agosto de 2025. Lo que más afecta a la homogeneización es esto:</p>
+    <ul class="gu-lista">
+      <li>Hace falta información suficiente de al menos seis comparables que reflejen el mercado actual (artículo
+        21.1.c). Con menos de seis, la calculadora te avisa.</li>
+      <li>Antes de homogeneizar hay que contrastar los precios anormales y quitar los que no encajan en la definición
+        de valor de mercado, y poder acreditar de dónde sale cada característica del testigo (artículo 22.1.c).</li>
+      <li>Hay que decir si se homogeneiza el valor unitario o el total, justificar por qué esas variables son las que
+        mueven el valor y explicar cómo se han sacado los coeficientes (artículo 22.1.d). Esta calculadora
+        homogeneiza el valor unitario.</li>
+      <li>Si se ponen pesos a los testigos, hay que justificar por qué y cuánto pesa cada uno (artículo 22.1.d).</li>
+      <li>Si la superficie con la que homogeneizas no es la útil comprobada, hay que incluir un coeficiente que
+        recoja la relación entre la superficie adoptada y la útil de cada testigo y del inmueble (artículo 22.1.d).
+        Para eso está la columna «Superficie».</li>
+      <li>El valor se asigna neto de gastos de comercialización y después de descontar las servidumbres que no se
+        hayan tenido en cuenta (artículo 22.1.e).</li>
+    </ul>
+    <blockquote class="gu-norma">
+      <p>«Se realizará la homogeneización de comparables con los criterios, coeficientes y/o ponderaciones que
+        resulten adecuados para el inmueble de que se trate.»</p>
+      <footer>Orden ECO/805/2003, artículo 22.1.d)</footer>
+    </blockquote>
+
+    <h2>Dudas que salen al usarla</h2>
+    <h3>¿Qué hago con un testigo que se aparta mucho?</h3>
+    <p>La calculadora lo marca en rojo cuando se aleja de la mediana más de lo que hayas puesto en el aviso; se compara con la mediana y no con la media para que un solo testigo disparatado no arrastre a los demás. No lo quita
+      sola, porque puede que el testigo sea bueno y el que falle sea un coeficiente. Revisa sus datos y su fuente; si
+      sigue fuera, sustitúyelo y explica en el informe por qué lo descartas.</p>
+    <h3>¿Para qué sirven la mediana y el coeficiente de variación?</h3>
+    <p>Te dicen si la muestra es coherente. Si la media y la mediana se separan mucho, algún testigo tira de la
+      media. Un coeficiente de variación alto, por encima de un 10 o un 15 %, suele querer decir que los testigos no
+      son tan parecidos o que falta algún coeficiente.</p>
+    <h3>¿Puedo pasar el resultado a mi hoja de cálculo?</h3>
+    <p>Sí. «Copiar para Excel» deja la tabla lista para pegar con Ctrl+V, y «Descargar en CSV» guarda un archivo que
+      Excel en español abre con sus columnas.</p>
+
+    <section class="cc-sigue" aria-labelledby="cc-sigue-t">
+      <h2 id="cc-sigue-t">Si prefieres que te lo dejen hecho</h2>
+      <p>AutonomIA aprende cómo trabajas y prepara la parte repetitiva de tus tasaciones. Te ordena en tu propio Excel
+        los testigos que ya tienes, los de tu programa de tasación, tus notas y los anuncios que guardas, cada uno con
+        su enlace y su fecha, y deja la tabla lista para que tú decidas los coeficientes. Puedes probarlo un mes sin
+        contrato.</p>
+      <p><a class="boton boton-principal" href="tasadores#contacto">Así se empieza</a></p>
+    </section>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con">Orden ECO/805/2003, de 27 de marzo, texto
+        consolidado en el BOE</a>, artículos 21 y 22.</li>
+      <li><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-11815">Orden ECM/599/2025, de 10 de junio, en
+        el BOE</a>, apartado Diez, que da su redacción actual a las letras c) y d) del artículo 22.1.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 16 de diciembre de 2026. La calculadora hace las cuentas, pero los coeficientes,
+      los testigos y su justificación son tuyos, y mandan los criterios de tu sociedad de tasación.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras y guías">
+      <p>Otras calculadoras: <a href="calculadora-depreciacion-ross-heidecke">depreciación de Ross-Heidecke</a>,
+        <a href="calculadora-valor-residual">valor residual estático</a> y
+        <a href="calculadora-factura-autonomo">factura con IVA y retención</a>. Y una guía relacionada:
+        <a href="guia-testigos">testigos con su fuente según la Orden ECM/599/2025</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

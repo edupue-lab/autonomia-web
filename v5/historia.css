@@ -50,7 +50,8 @@
 }
 .escenario-dibujo::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background-image: var(--grano); background-size: 240px 240px; opacity: var(--grano-fuerza);
+  background-color: var(--grano-tinta); opacity: var(--grano-fuerza);
+  -webkit-mask: var(--grano) 0 0 / 240px 240px; mask: var(--grano) 0 0 / 240px 240px;
 }
 .escenario > :not(.escenario-dibujo) { order: 2; }
 .historia-pasos { order: 3; position: relative; z-index: 2; }
@@ -140,7 +141,7 @@
   .seg-escenario .impreso-hoja { padding: 0.8rem 1rem 0.9rem; }
   .seg-escenario .impreso-titulo { font-size: var(--s-texto); }
   .seg-escenario .impreso-lista li { padding: 0.4rem 0; font-size: var(--s-pequeno); grid-template-columns: minmax(0, 1fr) 1.6rem; gap: 0.6rem; }
-  .seg-escenario .impreso figcaption { font-size: 0.8125rem; margin-top: 0.5rem; }
+  .seg-escenario .impreso figcaption { font-size: var(--s-pequeno); margin-top: 0.5rem; }
 }
 
 .etapas-marco { position: relative; }

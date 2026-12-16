@@ -1,0 +1,9 @@
+.sesion { max-width: 64rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+.sesion .eyebrow { color: var(--gris); font-size: 1rem; margin-bottom: 0.5rem; }
+.sesion h1 { text-wrap: balance; }
+.sesion-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 1.75rem 0 1.25rem;
+  background: var(--tinta); border: 3px solid var(--tinta); border-radius: 14px; box-shadow: 8px 8px 0 var(--manila, #f2e2ab); }
+.sesion-botones { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; margin: 1.25rem 0; }
+.sesion-nota { color: var(--gris); font-size: 0.95rem; }
+.sesion ul { padding-left: 1.2rem; }
+.sesion li { margin: 0.35rem 0; }

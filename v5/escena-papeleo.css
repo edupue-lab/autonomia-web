@@ -764,7 +764,7 @@
 .dia-escritorio .paso { background: none; clip-path: none; padding: 0; }
 .dia-escritorio .paso::before { content: none; }
 .dia-escritorio :is(.paso-1, .paso-4) .paso-par:first-child h3 {
-  font-size: clamp(1.9rem, 1.3rem + 1.6vw, 2.6rem); font-weight: 780; font-stretch: 74%; letter-spacing: -0.02em; line-height: 1;
+  font-size: var(--s-medio); font-weight: 780; font-stretch: 74%; letter-spacing: -0.02em; line-height: 1;
   margin-bottom: 0.45rem; max-width: 16ch;
 }
 .dia-escritorio .paso-2 { rotate: -1.2deg; padding-left: 0.9rem; }

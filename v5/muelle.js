@@ -46,7 +46,7 @@
         while (pts.length > 2 && t - pts[0][0] > 100) pts.shift();
       },
       vel: function () {
-        if (pts.length < 2) return 0;
+        if (pts.length < 2 || ahora() - pts[pts.length - 1][0] > 30) return 0;
         var a = pts[0], b = pts[pts.length - 1], dt = (b[0] - a[0]) / 1000;
         return dt > 0 ? (b[1] - a[1]) / dt : 0;
       }

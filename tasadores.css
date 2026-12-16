@@ -1,0 +1,131 @@
+
+.tasadores .of-portada h1 { max-width: 16ch; }
+@media (min-width: 64rem) { .tasadores .of-portada h1 { font-size: clamp(3.4rem, 1rem + 4.2vw, 5.5rem); } }
+.tz-dibujo figcaption { text-align: center; }
+.tz-dibujo .dossier-ilu { --trazo: 2.3; }
+.tz-croquis .cl-bo { stroke-width: calc(var(--trazo) * 0.8); }
+
+.tz-flecha, .tz-cota { stroke-dasharray: 100; stroke-dashoffset: 0; }
+.tz-brazo { transform-box: view-box; transform-origin: 110px 80px; }
+@media (prefers-reduced-motion: no-preference) {
+  .ilu-anima .tz-croquis.en-pantalla .tz-flecha { animation: tz-traza 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .ilu-anima .tz-croquis.en-pantalla .tz-punta { animation: tz-punta 4.8s steps(1) infinite; }
+  .ilu-anima .tz-croquis.en-pantalla .tz-cota { animation: tz-cota 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .ilu-anima .tz-croquis.en-pantalla .tz-brazo { animation: tz-senala 4.8s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+  .ilu-anima .tz-croquis.en-pantalla .tz-hoja-escala { animation: tz-llega 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  html.mov-suave .tz-croquis.en-pantalla :is(.tz-flecha, .tz-punta, .tz-cota, .tz-brazo, .tz-hoja-escala) { animation-duration: 7s; }
+}
+@keyframes tz-traza { 0%, 8% { stroke-dashoffset: 100; } 34%, 100% { stroke-dashoffset: 0; } }
+@keyframes tz-punta { 0% { opacity: 0; } 34% { opacity: 1; } }
+@keyframes tz-cota { 0%, 36% { stroke-dashoffset: 100; } 62%, 100% { stroke-dashoffset: 0; } }
+@keyframes tz-senala { 0%, 58% { transform: rotate(0deg); } 66% { transform: rotate(-9deg); } 76%, 100% { transform: rotate(0deg); } }
+@keyframes tz-llega { 0%, 30% { transform: translateY(0); } 38% { transform: translateY(-3px); } 46%, 100% { transform: translateY(0); } }
+
+.tz-lista { margin-top: 1.75rem; }
+.tz-lista li { font-size: 1.1875rem; }
+.tz-luego { margin-top: 2rem; max-width: 46rem; }
+
+.tz-video-hueco { margin-top: 2rem; }
+.tz-pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; counter-reset: none; }
+@media (min-width: 48rem) { .tz-pasos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; } }
+@media (min-width: 72rem) { .tz-pasos { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tz-pasos li {
+  position: relative; padding: 1.25rem 1.25rem 1.4rem; background: var(--hoja); color: var(--tinta);
+  box-shadow: var(--calco-x, 6px) var(--calco-y, 6px) 0 var(--carpeta-3);
+}
+.tz-pasos li:nth-child(2) { rotate: 0.6deg; }
+.tz-pasos li:nth-child(3) { rotate: -0.5deg; }
+.tz-pasos p { margin: 0.6rem 0 0; line-height: 1.45; }
+.tz-paso-n {
+  display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem;
+  font: 780 1.35rem var(--t-titulo); font-stretch: 80%; color: var(--boli-trazo);
+  border: 2.5px solid var(--boli-trazo); border-radius: 48% 52% 46% 54%;
+}
+.tz-video {
+  display: block; width: 100%; max-width: 56rem; aspect-ratio: 16 / 9; background: var(--tinta);
+  box-shadow: var(--calco-x, 6px) var(--calco-y, 6px) 0 var(--carpeta-3);
+}
+:root[data-theme="dark"] .tz-pasos li { background: var(--carpeta-2); color: var(--sobre-carpeta-2); }
+
+.tz-calc {
+  margin-top: 2rem; display: grid; gap: 1.5rem 2.5rem; align-items: start;
+  padding: clamp(1.25rem, 0.75rem + 2.5vw, 2.5rem); background: var(--hoja); color: var(--tinta);
+  box-shadow: var(--calco-x, 6px) var(--calco-y, 6px) 0 var(--carpeta-4);
+}
+@media (min-width: 56rem) { .tz-calc { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); } }
+:root[data-theme="dark"] .tz-calc { background: var(--carpeta-1); color: var(--sobre-carpeta-1); }
+.tz-calc .campo { margin-bottom: 1.1rem; }
+.tz-calc label { display: block; font-weight: 600; margin-bottom: 0.4rem; line-height: 1.35; }
+.tz-calc input[type="number"] {
+  width: 100%; max-width: 11rem; min-height: 48px; padding: 0.4rem 0.2rem 0.2rem;
+  font: 760 1.75rem var(--t-titulo); font-stretch: 86%; color: var(--boli-trazo);
+  background: transparent; border: 0; border-bottom: 2.5px solid var(--tinta); border-radius: 0;
+}
+.tz-calc input[type="number"]:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+.tz-calc input[type="range"] { width: 100%; max-width: 26rem; min-height: 44px; accent-color: var(--boli-trazo); }
+.tz-resultado {
+  padding: 1.25rem 1.25rem 1.5rem; background: var(--amarillo); color: var(--sobre-amarillo); clip-path: var(--chaflan);
+}
+@media (min-width: 56rem) { .tz-resultado { position: sticky; top: 5.5rem; } }
+.tz-resultado p { margin: 0; }
+.tz-resultado-t { font: 720 var(--s-texto) var(--t-titulo); font-stretch: 86%; }
+.tz-horas { font: 800 clamp(2.4rem, 1.6rem + 3vw, 3.6rem) var(--t-titulo); font-stretch: 78%; line-height: 1.02; margin: 0.25rem 0 0.6rem !important; }
+.tz-horas output { font-size: 1.45em; font-variant-numeric: tabular-nums; display: inline-block; }
+.tz-horas output.tz-salta { animation: tz-salta 200ms cubic-bezier(0.23, 1, 0.32, 1); }
+@keyframes tz-salta { 0% { transform: translateY(0); } 40% { transform: translateY(-3px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .tz-horas output.tz-salta { animation: none; } }
+.tz-detalle { line-height: 1.4; }
+.tz-supuestos { grid-column: 1 / -1; margin: 0; }
+@media (min-width: 56rem) { .tz-supuestos, .tz-soc { grid-column: 1; } }
+.tz-supuestos > .campo:first-of-type { margin-top: 1rem; }
+.tz-calc-hora-t { font: 720 var(--s-sub) var(--t-titulo); font-stretch: 86%; margin: 0 0 0.75rem; padding: 0; }
+
+.tz-soc { margin: 0; padding: 1.25rem 0 0; border: 0; border-top: 2px dashed var(--carpeta-4); min-width: 0; }
+.tz-soc > .dossier-nota { max-width: 62ch; margin: 0 0 1rem; }
+.tz-soc-fila { display: grid; gap: 0 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0.75rem 0;
+  border-bottom: 1px solid var(--carpeta-4); align-items: end; }
+.tz-soc-fila[hidden] { display: none; }
+.tz-soc-fila > .campo:first-child { grid-column: 1 / -1; }
+@media (min-width: 30rem) { .tz-soc-fila { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tz-soc .campo { margin-bottom: 0.6rem; }
+.tz-soc label { font-size: 0.95rem; }
+.tz-calc .tz-soc input[type="number"] { font-size: 1.35rem; max-width: 8rem; min-height: 44px; }
+.tz-soc input[type="text"] { width: 100%; max-width: 22rem; min-height: 44px; }
+.tz-soc-sale { grid-column: 1 / -1; margin: 0.2rem 0 0; line-height: 1.4; font-weight: 600; }
+.tz-soc-sale:empty { display: none; }
+.tz-soc-mas { margin-top: 1rem; }
+.tz-soc-mas[hidden] { display: none; }
+
+.tz-sesion { display: block; max-width: 44rem; margin: 1.5rem 0 2rem; text-decoration: none; }
+.tz-sesion img { display: block; width: 100%; height: auto; margin-bottom: 1.25rem;
+  box-shadow: var(--calco-x, 6px) var(--calco-y, 6px) 0 var(--carpeta-4);   }
+.tz-sesion:focus-visible { outline: 3px solid var(--foco); outline-offset: 4px; }
+
+.tz-privacidad { margin-top: 1.5rem; max-width: 62ch; }
+.tz-privacidad-t { font-weight: 700; margin: 0 0 0.4rem; }
+.tz-privacidad ul { margin: 0; padding-left: 1.1rem; }
+.tz-privacidad li { margin-bottom: 0.3rem; }
+.tz-calc-sigue { margin-top: 2rem; }
+
+.tasadores-cuerpo form[hidden], .dossier-cuerpo form[hidden] { display: none !important; }
+.tz-formulario { max-width: 40rem; margin-top: 1.5rem; }
+.tz-aviso-envio:empty { display: none; }
+.tz-aviso-envio { color: var(--aviso); font-weight: 600; }
+.tz-aviso-envio.tz-bien { color: var(--tinta); }
+.tz-aviso-ia { margin-top: 1.5rem; max-width: 52ch; }
+
+.bz-hoja {
+  max-width: 40rem; margin: clamp(2rem, 1rem + 4vw, 4.5rem) auto; padding: clamp(1.25rem, 0.75rem + 2.5vw, 2.5rem);
+  background: var(--hoja); color: var(--tinta);
+  box-shadow: var(--calco-x, 6px) var(--calco-y, 6px) 0 var(--carpeta-3);
+}
+:root[data-theme="dark"] .bz-hoja { background: var(--carpeta-1); color: var(--sobre-carpeta-1); }
+.bz-hoja h1 { font-size: clamp(2.2rem, 1.4rem + 3vw, 3.4rem); max-width: 16ch; margin-bottom: 1rem; }
+.bz-hoja .campo { margin: 1.5rem 0 1rem; }
+.bz-hoja input[type="text"] { width: 100%; }
+.bz-hecho { padding: 1rem 1.25rem; background: var(--amarillo); color: var(--sobre-amarillo); clip-path: var(--chaflan); font-weight: 600; }
+.bz-hecho[hidden] { display: none; }
+.bz-dibujo { max-width: 12rem; margin: 0 0 0.5rem; }
+.bz-dibujo .dossier-ilu { --trazo: 2.6; }
+
+@media print { .tz-calc-sigue, .llamadnos, .tz-supuestos { display: none !important; } }

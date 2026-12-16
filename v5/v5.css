@@ -77,6 +77,7 @@
   --calco-y: 5px;
 
   --grano: url("grano-claro.svg");
+  --grano-tinta: rgb(93 89 80);
   --grano-fuerza: 0.3;
 }
 :root[data-theme="dark"] {
@@ -115,6 +116,7 @@
 
   --calco: #b38a0c;
   --grano: url("grano-oscuro.svg");
+  --grano-tinta: rgb(253 250 243);
   --grano-fuerza: 0.22;
   --sobre-oscuro-suave: #c4bdad;
 
@@ -146,6 +148,11 @@ body::before, .seccion-pestana::before, .carpeta .pestana::before, .carpeta-cuer
 .panel::before, .cupon::before, .etapa-bloque::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background-image: var(--grano); background-size: 240px 240px; opacity: var(--grano-fuerza);
+}
+.seccion-pestana::before, .carpeta .pestana::before, .carpeta-cuerpo::before, .paso::before, .panel::before,
+.cupon::before, .etapa-bloque::before {
+  background-image: none; background-color: var(--grano-tinta);
+  -webkit-mask: var(--grano) 0 0 / 240px 240px; mask: var(--grano) 0 0 / 240px 240px;
 }
 .carpeta-cuerpo, .paso, .cupon, .etapa-bloque { position: relative; isolation: isolate; }
 
@@ -246,7 +253,7 @@ h3 { font-size: var(--s-sub); font-weight: 720; font-stretch: 85%; line-height: 
 @media (min-width: 48rem) { .portada-frase { font-size: var(--s-sub); line-height: 1.35; max-width: 40ch; } }
 .portada-cabeza .acciones { margin-top: 1.5rem; }
 .portada-cabeza .enlace-ver, .portada-cabeza .enlace-ver:hover { color: var(--tinta); }
-@media (min-width: 64rem) { .portada-titulo { font-size: clamp(2.25rem, 0.6rem + 4.2vw, 5rem); } }
+@media (min-width: 64rem) { .portada-titulo { font-size: var(--s-titular); } }
 
 .pila { --asoma: 2.25rem; --alto-tab: 2.25rem; margin-top: 0; }
 @media (min-width: 48rem) { .pila { --asoma: 2.75rem; --alto-tab: 2.5rem; } }
@@ -366,7 +373,7 @@ a.carpeta:focus-visible { outline-offset: -3px; }
 .paso-par h3 { font-size: var(--s-sub); margin: 0 0 0.3rem; }
 .paso-par p { margin: 0; max-width: 40ch; }
 .paso-vista > [data-ui] { width: auto; max-width: 22rem; font-size: var(--s-pequeno); line-height: 1.35; }
-.paso-vista .tipo { font-size: 0.8125rem; }
+.paso-vista .tipo { font-size: var(--s-pequeno); }
 @media (min-width: 48rem) { .paso { padding: 1.5rem 1.6rem 1.75rem; } }
 
 .ui-permisos { width: 19em; padding: 0.6em 0.8em; display: grid; gap: 0.45em; }

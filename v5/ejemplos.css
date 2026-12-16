@@ -1,0 +1,23 @@
+.acciones-oficio { align-items: flex-start; gap: 0.75rem 1rem; }
+.ejemplo-oficio { max-width: 38rem; }
+.ejemplo-oficio[open] { flex: 1 0 100%; }
+.ejemplo-oficio > summary { list-style: none; }
+.ejemplo-oficio > summary::-webkit-details-marker { display: none; }
+.ejemplo-oficio[open] > summary { background: var(--boton-encima); }
+
+.ejemplo-carpeta {
+  margin-top: 0.75rem; padding: 1rem 1rem 1.25rem; background: var(--carpeta-2); color: var(--sobre-carpeta-2);
+  clip-path: var(--chaflan);
+}
+.ejemplo-explica { margin: 0 0 0.75rem; max-width: 52ch; font-size: var(--s-pequeno); line-height: 1.45; }
+.ejemplo-lista li { align-items: start; }
+.ejemplo-fila { display: grid; gap: 0.4rem; }
+.ejemplo-fila .archivo { color: var(--tinta); text-decoration-color: var(--subrayado); text-underline-offset: 0.2em; }
+.ejemplo-mas {
+  justify-self: start; padding-block: 0.25rem; font-size: var(--s-pequeno); color: var(--acento-texto);
+  text-decoration-color: var(--subrayado); text-underline-offset: 0.2em;
+}
+@media (hover: hover) and (pointer: fine) {
+  .ejemplo-fila .archivo:hover, .ejemplo-mas:hover { text-decoration-thickness: 2px; }
+}
+@media (max-width: 47.99rem) { .acciones-oficio > .boton { width: 100%; } }

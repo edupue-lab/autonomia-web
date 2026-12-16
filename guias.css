@@ -1,0 +1,29 @@
+
+.gu-hoja {
+  max-width: 46rem; margin: clamp(1.5rem, 0.75rem + 4vw, 4rem) auto; padding: clamp(1.25rem, 0.75rem + 2.5vw, 2.75rem);
+  background: var(--hoja); color: var(--tinta);
+  box-shadow: var(--calco-x, 6px) var(--calco-y, 6px) 0 var(--carpeta-3);
+}
+:root[data-theme="dark"] .gu-hoja { background: var(--carpeta-1); color: var(--sobre-carpeta-1); }
+.gu-hoja h1 { font-size: clamp(2.1rem, 1.3rem + 3vw, 3.3rem); max-width: 18ch; margin-bottom: 1rem; }
+.gu-hoja h2 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.1rem); max-width: 24ch; margin-top: 2.5rem; }
+.gu-hoja h3 { font-size: 1.3rem; margin-top: 1.75rem; }
+.gu-hoja p, .gu-hoja li { line-height: 1.6; max-width: 66ch; }
+.gu-hoja a { overflow-wrap: anywhere; }
+.gu-entrada { font-size: 1.2rem; line-height: 1.5; }
+
+.gu-norma { margin: 1.25rem 0 1.5rem; padding: 0 0 0 clamp(0.75rem, 0.25rem + 2vw, 1.5rem); }
+.gu-norma p { margin: 0 0 0.6rem; }
+.gu-norma footer { font-size: var(--s-pequeno); color: var(--gris); margin-top: 0.4rem; }
+
+.gu-lista, .gu-pasos { display: grid; gap: 0.75rem; padding-left: 1.35rem; margin: 1rem 0 1.25rem; }
+.gu-pie { font-size: var(--s-pequeno); color: var(--gris); }
+.gu-plantilla { margin: 1.75rem 0; }
+.gu-plantilla p { margin: 0 0 0.9rem; }
+.gu-fuentes { display: grid; gap: 0.5rem; padding-left: 1.2rem; }
+.gu-otras { margin-top: 2.5rem; }
+
+@media print {
+  .gu-hoja { box-shadow: none; margin: 0; padding: 0; }
+  .gu-plantilla { display: none; }
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Catastro en lote · AutonomIA</title>
+<meta name="description" content="Las vías oficiales para sacar del Catastro muchas referencias de golpe, qué datos son públicos y cuáles no, y qué dicen las condiciones de uso de la Sede.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/guia-catastro-en-lote">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="tasadores">Para tasadores</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <article class="gu-hoja">
+    <h1>El Catastro en lote, sin que te bloqueen</h1>
+    <p class="gu-entrada">Bajar una ficha del Catastro es cosa de un minuto, pero bajar cuarenta entre el expediente y sus
+      testigos se lleva una mañana. Esta guía reúne las vías oficiales para hacerlo de golpe y explica qué uso puede
+      dejarte varios días sin acceso.</p>
+
+    <h2>Qué es público y qué no</h2>
+    <p>La Sede del Catastro permite, libre y gratuitamente, localizar un inmueble por su dirección o por su referencia
+      catastral, ver la cartografía y descargar croquis y certificaciones descriptivas y gráficas. Quien se identifica
+      con certificado electrónico puede acceder además a los datos personales: los inmuebles de un NIF, sus titulares y
+      los valores catastrales.</p>
+    <p>Para un tasador, la consecuencia práctica es que la referencia catastral, la superficie y la cartografía de un
+      testigo son públicas, mientras que quién es el dueño y cuál es su valor catastral no lo son.</p>
+    <p>La referencia catastral de un inmueble tiene 20 caracteres: los 14 primeros identifican la parcela, los 4
+      siguientes el inmueble dentro de ella y los 2 últimos son de control. Para trabajar en lote conviene tenerlas todas
+      en una columna y sin espacios.</p>
+
+    <h2>Lo que puede dejarte sin acceso</h2>
+    <p>Las condiciones de uso de la Sede dicen que sus servicios interactivos no pueden utilizarse para descargas
+      masivas ni con procesos automáticos o semiautomáticos. Además, cuando una dirección IP supera el número de
+      peticiones permitido, «se le deniega el servicio durante un período de tiempo, generalmente 10 días». Por eso,
+      cuando necesites muchas referencias, usa las vías que el Catastro ofrece para el lote y que se explican a
+      continuación.</p>
+
+    <h2>La consulta masiva de datos no protegidos</h2>
+    <p>Es la vía que mejor encaja con el día a día, porque sirve para muchas referencias concretas de golpe, como las de
+      un expediente con sus testigos. Desde la Sede se envía un fichero XML con la lista de referencias, y se reciben
+      todos los datos de esos inmuebles salvo la titularidad y el valor. El resultado se genera fuera de línea, y según
+      la propia Sede, en condiciones normales no debería tardar mucho más de una hora. La salida también es un XML, que
+      se puede importar en Excel.</p>
+    <p>Cubre todo el territorio salvo el País Vasco y Navarra, que tienen su propio catastro. La página de ayuda no dice
+      si hay que identificarse para esta consulta ni cuántas referencias admite cada fichero, así que conviene
+      comprobarlo la primera vez que entres.</p>
+
+    <h2>Los servicios web libres</h2>
+    <p>Son servicios de consulta de datos no protegidos, sin titularidad ni valor catastral, que responden en XML. Dan,
+      entre otras cosas, las listas de provincias, municipios y vías, los datos de un inmueble por su referencia o por su
+      dirección, y el paso de una referencia catastral a coordenadas y al revés. Se pueden consultar desde una hoja de
+      cálculo o desde un programa propio, siempre a un ritmo razonable.</p>
+
+    <h2>La descarga masiva por provincia</h2>
+    <p>Es para quien quiere tener en su ordenador la base entera de su zona. Ofrece la información alfanumérica por
+      provincia en formato CAT y la cartografía vectorial en Shapefile, y pide identificarse con certificado electrónico
+      o Cl@ve y aceptar una licencia de uso.</p>
+
+    <h2>Los servicios INSPIRE</h2>
+    <p>Publican tres conjuntos de datos, que son las parcelas catastrales, las direcciones y los edificios, con servicios
+      de visualización y de descarga y con descarga completa por municipio. Se abren en un SIG o en un programa de CAD.
+      Según la propia página, «los datos se actualizan 2 veces al año», así que para el informe manda siempre la
+      consulta reciente de la Sede. Navarra, Álava, Bizkaia y Gipuzkoa tienen sus propios servicios INSPIRE.</p>
+
+    <h2>Dos detalles que ahorran disgustos</h2>
+    <p>La consulta descriptiva y gráfica se descarga en PDF con los datos de la consulta, pero según la Sede no es una
+      certificación y no tiene validez a efectos legales. Desde el 12 de agosto de 2025, la Orden ECO/805/2003, en el
+      artículo 8.1 que redactó la Orden ECM/599/2025, pide el documento con la información catastral descriptiva y
+      gráfica «obtenido directamente a través de la sede electrónica asociada del Catastro dentro de los tres meses
+      anteriores a la fecha de la valoración». Por eso conviene apuntar siempre la fecha en que lo descargas.</p>
+    <p>La certificación descriptiva y gráfica trae además un fichero GML con las coordenadas de los vértices de la
+      parcela, que sirve de base para el plano de emplazamiento. Lo contamos en la
+      <a href="guia-croquis-a-escala">guía del croquis a escala</a>.</p>
+
+    <h2>Si prefieres que te lo dejemos hecho</h2>
+    <p>Pásanos las referencias catastrales del expediente y de sus testigos, y te devolvemos en una hoja de Excel los
+      datos de todas, una fila por finca, con su dirección, su uso, su superficie construida y su año de construcción.
+      Los sacamos de los servicios web libres del Catastro, pausando entre consulta y consulta.
+      <a href="tasadores#contacto">Así se empieza</a>.</p>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.catastro.hacienda.gob.es/es-ES/acceso_infocat.html">Sede del Catastro, acceso a la
+        información catastral</a>.</li>
+      <li><a href="https://www.sedecatastro.gob.es/Accesos/SECAccDescargaDatos.aspx">Sede del Catastro, difusión de
+        datos catastrales</a>.</li>
+      <li><a href="https://www.catastro.hacienda.gob.es/ayuda/masiva/ayuda_masiva_tit.htm">Sede del Catastro, ayuda de
+        la consulta masiva</a>.</li>
+      <li><a href="https://www.catastro.hacienda.gob.es/ayuda/condicionesuso.htm">Sede del Catastro, condiciones de
+        uso</a>.</li>
+      <li><a href="https://www.catastro.hacienda.gob.es/webinspire/index.html">Catastro INSPIRE</a>.</li>
+      <li><a href="https://datos.gob.es/catalogo/e05250001-servicios-de-datos-catastrales-no-protegidos">Catálogo de
+        datos.gob.es, servicios de datos catastrales no protegidos</a>.</li>
+      <li><a href="https://www.catastro.hacienda.gob.es/ayuda/ayuda_cl.htm">Sede del Catastro, ayuda de la consulta
+        descriptiva y gráfica</a>.</li>
+      <li><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-11815">Orden ECM/599/2025 en el BOE</a>, apartado
+        Cinco, sobre el artículo 8.1 de la Orden ECO/805/2003.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 12 y el 13 de noviembre de 2026. Esta guía resume procedimientos públicos del
+      Catastro y no es asesoramiento jurídico; las condiciones de cada servicio son las que publique la Sede en cada
+      momento.</p>
+
+    <nav class="gu-otras" aria-label="Otras guías">
+      <p>Otras guías para tasadores: <a href="guia-croquis-a-escala">del croquis a mano al plano a escala</a> y
+        <a href="guia-testigos">los testigos con su fuente</a>.</p>
+      <p>Y para las cuentas de la tasación, las <a href="calculadoras">calculadoras para tasadores</a>: homogeneización de testigos, depreciación y valor residual.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="baja">No quiero recibir nada</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -171,9 +171,20 @@
     return mejor.f;
   }
 
+  function provision(base, porcentaje, iva, retencion) {
+    var pct = porcentaje === undefined ? 100 : porcentaje;
+    var total = factura(base, iva, retencion);
+    if (!(total.base > 0) || !(pct > 0) || pct > 100) return null;
+    var prov = factura(redondear(total.base * pct / 100), iva, retencion);
+    return { porcentaje: pct, presupuesto: total, provision: prov,
+             resto: { base: redondear(total.base - prov.base), cuotaIva: redondear(total.cuotaIva - prov.cuotaIva),
+                      cuotaRetencion: redondear(total.cuotaRetencion - prov.cuotaRetencion),
+                      total: redondear(total.total - prov.total), cobrar: redondear(total.cobrar - prov.cobrar) } };
+  }
+
   var api = { numero: numero, redondear: redondear, homogeneizar: homogeneizar, HEIDECKE: HEIDECKE,
               VIDA_MAXIMA: VIDA_MAXIMA, ross: ross, depreciacion: depreciacion, MARGEN_MINIMO: MARGEN_MINIMO,
-              residual: residual, factura: factura, facturaDesde: facturaDesde };
+              residual: residual, factura: factura, facturaDesde: facturaDesde, provision: provision };
   if (typeof module === "object" && module.exports) module.exports = api;
   else raiz.Calculo = api;
 })(this);

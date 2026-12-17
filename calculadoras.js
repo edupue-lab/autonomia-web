@@ -270,8 +270,52 @@
     return calcular;
   }
 
+  function provision() {
+    var ultimo = null;
+    var TODAS = ["consigna", "base", "cuotaIva", "total", "cuotaRet", "cobrar", "presTotal", "presCobrar", "resto", "restoCobrar"];
+    function calcular() {
+      var ret = parseFloat(valor("regimen")), pct = valor("porcentaje");
+      var r = C.provision(valor("base"), pct, 21, ret);
+      ultimo = r;
+      if (!r) {
+        TODAS.forEach(function (k) { pon(k, "—"); });
+        pon("retPct", "Retención del IRPF");
+        avisos(pct > 100 || pct <= 0 ? ["La parte que pides como provisión va de 1 a 100 % del presupuesto."] : []);
+        return;
+      }
+      var p = r.provision;
+      pon("consigna", euros(p.total));
+      pon("base", euros(p.base));
+      pon("cuotaIva", euros(p.cuotaIva));
+      pon("total", euros(p.total));
+      pon("retPct", ret > 0 ? "Retención del IRPF (" + dec(0).format(ret) + " %)" : "Retención del IRPF (ninguna)");
+      pon("cuotaRet", p.cuotaRetencion ? "− " + euros(p.cuotaRetencion) : euros(0));
+      pon("cobrar", euros(p.cobrar));
+      pon("presTotal", euros(r.presupuesto.total));
+      pon("presCobrar", euros(r.presupuesto.cobrar));
+      pon("resto", euros(r.resto.total));
+      pon("restoCobrar", euros(r.resto.cobrar));
+      var av = [];
+      if (r.porcentaje < 100) av.push("Pides solo una parte: el resto del presupuesto se factura en la liquidación final.");
+      if (ret === 7) av.push("El 7 % exige que le comuniques por escrito a quien te paga que estás en tus tres primeros años, y que él guarde esa comunicación firmada.");
+      if (ret === 0) av.push("Sin retención solo si facturas como sociedad: una persona física con actividad profesional factura con retención.");
+      avisos(av);
+    }
+    form.querySelector("[data-copiar]").addEventListener("click", function () {
+      if (!ultimo) return estado("Escribe primero tus honorarios.");
+      var p = ultimo.provision;
+      var l = ["Base de la provisión\t" + cifraExcel.format(p.base),
+               "IVA (21 %)\t" + cifraExcel.format(p.cuotaIva),
+               "Total de la provisión (lo que consigna la parte)\t" + cifraExcel.format(p.total),
+               "Retención IRPF (" + p.retencion + " %)\t-" + cifraExcel.format(p.cuotaRetencion),
+               "Te llega de la provisión\t" + cifraExcel.format(p.cobrar)];
+      copiar(l.join("\r\n") + "\r\n", "Copiado. Pégalo en tu escrito o en tu Excel.");
+    });
+    return calcular;
+  }
+
   var calcular = { homogeneizacion: homogeneizacion, depreciacion: depreciacion, residual: residual,
-                   factura: factura }[form.getAttribute("data-calc")]();
+                   factura: factura, provision: provision }[form.getAttribute("data-calc")]();
   form.addEventListener("input", function (e) { marcar(e.target); calcular(); });
   form.addEventListener("change", calcular);
   form.addEventListener("submit", function (e) { e.preventDefault(); calcular(); });

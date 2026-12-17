@@ -1,0 +1,4 @@
+.ap-nota { margin-top: 0.75rem; max-width: 46ch; font-size: var(--s-pequeno); color: var(--gris); }
+.aparejadores .puesto-luego + .puesto-luego { margin-top: 1rem; }
+.ap-dibujo .cl-bo { stroke-width: 2.4; }
+@media (max-width: 30rem) { .aparejadores .of-acciones .boton { width: 100%; } }

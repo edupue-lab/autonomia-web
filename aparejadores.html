@@ -6,14 +6,14 @@
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AutonomIA para aparejadores y arquitectos técnicos</title>
-<meta name="description" content="AutonomIA aprende de cómo trabajas para trabajar para ti: a un aparejador, a un arquitecto técnico o a un ingeniero técnico le deja preparado el borrador del informe o del dictamen con su estilo, el croquis a escala y los datos del Catastro, y él lo revisa y lo firma.">
+<meta name="description" content="AutonomIA aprende de cómo trabajas para trabajar para ti: se instala en tu ordenador, parte de tus informes y dictámenes anteriores y te deja el borrador con tu estructura, tus frases y el presupuesto ya cuadrado. Tú lo revisas y lo firmas.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#fafaf8">
 <meta name="color-scheme" content="only light">
 <link rel="canonical" href="https://www.autonomia-ia.es/aparejadores">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AutonomIA para aparejadores y arquitectos técnicos">
-<meta property="og:description" content="Tú revisas y firmas. El borrador del informe o del dictamen, el croquis a escala y los datos del Catastro te los dejamos preparados.">
+<meta property="og:description" content="Tú firmas y el resto te llega preparado: el borrador del informe o del dictamen con tu estilo y el presupuesto ya cuadrado.">
 <meta property="og:url" content="https://www.autonomia-ia.es/aparejadores">
 <meta property="og:image" content="https://www.autonomia-ia.es/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,14 +27,16 @@
 <link rel="stylesheet" href="v5/escenas.css?v=660">
 <link rel="stylesheet" href="v5/dossier.css?v=833">
 <link rel="stylesheet" href="v5/oficinas.css?v=833">
-<link rel="stylesheet" href="aparejadores.css?v=2023">
+<link rel="stylesheet" href="aparejadores.css?v=2217">
+<link rel="stylesheet" href="aterrizaje.css?v=2217">
 <script src="tema.js?v=833"></script>
 <script src="v5/tema-v5.js?v=585" defer></script>
 <script src="v5/muelle.js?v=658" defer></script>
 <script src="paginas-vivas.js?v=833" defer></script>
 <script src="embudo.js?v=2062" defer></script>
+<script src="aterrizaje.js?v=2217" defer></script>
 </head>
-<body class="dossier-cuerpo oficinas-cuerpo" data-cuenta="https://pc-salon.tail9a0eeb.ts.net/autonomia/cuenta" data-pagina="aparejadores">
+<body class="dossier-cuerpo oficinas-cuerpo aterrizaje" data-cuenta="https://pc-salon.tail9a0eeb.ts.net/autonomia/cuenta" data-pagina="aparejadores">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <header class="cabecera">
@@ -45,7 +47,8 @@
       <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
     </a>
     <a class="cabecera-contacto" href="#ejemplo">El ejemplo</a>
-    <a class="cabecera-contacto" href="#empezar">Contacto</a>
+    <a class="cabecera-contacto" href="#preguntas">Preguntas</a>
+    <a class="boton boton-principal at-cabecera-descargar" href="descargar?desde=aparejadores">Descargar</a>
     <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
       <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
       <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -56,52 +59,69 @@
 
 <main id="contenido" class="oficinas aparejadores">
 
-  <section class="of-portada" id="ejemplo" aria-labelledby="ap-titulo">
+  <section class="of-portada at-portada" aria-labelledby="ap-titulo">
     <div class="ancho of-portada-fila">
       <div>
-        <h1 id="ap-titulo">Tú revisas y firmas, y el borrador te lo dejamos preparado</h1>
-        <p class="of-frase">AutonomIA aprende de cómo trabajas para trabajar para ti. A un aparejador, a un arquitecto técnico o a un ingeniero técnico le deja hecho lo que le quita tiempo alrededor de cada encargo.</p>
-        <p>Parte de tus informes y dictámenes anteriores, así que el borrador sale con tu estructura y tus frases, con el presupuesto de reparación ya cuadrado y el total escrito en letra. Tú lo revisas, cambias lo que haga falta y lo firmas como siempre, sin cambiar de programa.</p>
-        <p class="of-acciones">
-          <a class="boton boton-principal" href="ejemplos/AutonomIA-ejemplo-patologias-presupuesto.pdf" download>Descargar un dictamen de ejemplo</a>
-          <a class="boton boton-secundario boton-wa" href="https://wa.me/34660013625?text=Hola%2C%20Eduardo.%20He%20visto%20la%20web%20de%20AutonomIA%20y%20me%20gustar%C3%ADa%20que%20me%20contaras%20c%C3%B3mo%20me%20podr%C3%ADais%20ayudar%20con%20mi%20negocio." rel="noopener">Escribir por WhatsApp</a>
-        </p>
-        <p class="ap-nota">El ejemplo es un PDF de una página, con datos inventados, y para descargarlo no te pedimos ningún dato.</p>
+        <h1 id="ap-titulo">Tú firmas y el resto<br> te llega preparado</h1>
+        <p class="of-frase">AutonomIA aprende de cómo trabajas para trabajar para ti. Se instala en tu ordenador, parte de tus informes y dictámenes anteriores y te deja el borrador con tu estructura, tus frases, tus fotos en su sitio y el presupuesto ya cuadrado.</p>
+        <div class="at-descarga">
+          <a class="boton boton-principal" href="descargar?desde=aparejadores">Descargar AutonomIA para Windows</a>
+          <p class="at-descarga-nota">Es gratis en la Microsoft Store y no te pide tarjeta. Una vez instalada, no mira nada de tu ordenador hasta que la unimos a tu cuenta.</p>
+        </div>
+        <p class="at-antes"><a href="ejemplos/AutonomIA-ejemplo-patologias-presupuesto.pdf" download>Antes, descarga un dictamen de ejemplo en PDF</a>, sin dejarnos ningún dato.</p>
+        <p class="at-descarga-nota at-movil">¿Lo estás leyendo en el móvil? La app es para el ordenador: abre esta página allí cuando vuelvas al despacho.</p>
       </div>
-      <figure class="dossier-dibujo of-dibujo-portada ap-dibujo">
-        <svg class="dossier-ilu ilu ilu-papel-claro" viewBox="0 0 320 232" aria-hidden="true" focusable="false">
-          <g transform="rotate(-2 150 90)">
-            <path class="cl-ma" d="M40 22c60-2 120-2.5 178-1l2 140c-60 2-120 2-180 .5z" transform="translate(3.5 3)"/>
-            <path class="cl-ho cl-t" d="M40 22c60-2 120-2.5 178-1l2 140c-60 2-120 2-180 .5z"/>
-            <path class="cl-t cl-f" d="M56 44h146M56 64h146M56 84h146M56 104h146M56 124h146M56 144h146M150 34v116M182 34v116"/>
-            <path class="cl-t cl-f cl-en" d="M62 54h70M62 74h56M62 94h64M62 114h48M62 134h60M156 54h18M156 74h20M156 94h16M156 114h20M156 134h18M188 54h10M188 74h10M188 94h10M188 114h10M188 134h10"/>
-            <path class="cl-bo" d="M144 103c6-9 46-10 58-3 9 6-4 15-30 15s-38-4-30-11"/>
-          </g>
-          <g class="es-suelo"><path class="cl-ma" d="M150 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z" transform="translate(3.5 3)"/><path class="cl-ho cl-t" d="M150 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z"/></g>
-          <g transform="translate(196 130) scale(.64)"><g class="mn-cuerpo">
-            <path class="cl-t" d="M42 120 39 141h-8M80 120l3 21h8"/>
-            <g class="cl-respira">
-              <path class="cl-ma" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104 17 106z" transform="translate(3.5 3)"/>
-              <path class="cl-t" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104"/>
-              <path class="cl-ho cl-t cl-f" d="M34 56 36 33.5 85 36.5 81 58z"/>
-              <path class="cl-am" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z" transform="translate(3.5 3)"/>
-              <path class="cl-t" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z"/>
-              <g class="mn-ojos"><g class="cl-ojos"><path class="cl-sa mn-ojo" d="M44 80.5v12M69 79.5v12"/></g>
-              <path class="cl-sa mn-boca" d="M46 104c6.6 4.5 16 4.1 22-1.6"/></g>
-              <path class="cl-t" d="M110 86c4 3 7 8 8 13M109 96c3 6 6 14 8 25"/>
-              <path class="cl-t" d="M11 80C2 72-6 60-12 46"/><path class="cl-ho cl-t cl-f" d="M-24 34l9-3 9 22-9 3z"/>
-            </g>
-          </g></g>
-        </svg>
-        <figcaption>La partida que no cuadra, marcada para que la decidas tú.</figcaption>
+      <figure class="at-trabajo at-trabajo-solo">
+        <img src="ejemplos/presupuesto-partida-marcada.webp" width="808" height="631" alt="Presupuesto de reparación con seis partidas, la suma, los gastos generales, el beneficio industrial, el IVA y el total; el importe de la pintura antimoho está marcado en amarillo porque no cuadra con su medición por su precio.">
+        <figcaption>La partida que no cuadra, marcada para que la decidas tú. Es del dictamen de ejemplo, con datos inventados.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="seccion seccion-pestana of-c1 of-px-1" id="hoy" data-pestana="Hoy" aria-labelledby="hoy-t">
+  <section class="seccion seccion-pestana of-c1 of-px-1" id="ejemplo" data-pestana="El ejemplo" aria-labelledby="ejemplo-t">
+    <div class="ancho">
+      <div class="of-hoja">
+        <h2 id="ejemplo-t" class="at-entra">Un dictamen hecho, paso a paso</h2>
+        <p class="of-entrada at-entra">Es el de la hoja de ejemplo, con datos inventados: un dictamen de patologías con su presupuesto de reparación. No cambias de programa: dejas lo de siempre en la carpeta del encargo y te lo devuelve preparado.</p>
+      </div>
+      <div class="at-historia">
+        <div class="at-historia-fotos" aria-hidden="true">
+          <img src="ejemplos/dictamen-antes-y-despues.webp" width="1000" height="609" alt="" loading="lazy" decoding="async">
+          <img src="ejemplos/dictamen-word-excel-notas.webp" width="1000" height="562" alt="" loading="lazy" decoding="async">
+          <img src="ejemplos/presupuesto-partida-marcada.webp" width="808" height="631" alt="" loading="lazy" decoding="async">
+          <img src="ejemplos/dictamen-lo-que-revisas.webp" width="1000" height="383" alt="" loading="lazy" decoding="async">
+        </div>
+        <ol>
+          <li>
+            <h3>Dejas tus notas, tus fotos y tus partidas</h3>
+            <p>En la carpeta del encargo, como siempre. Parte de un dictamen tuyo anterior para coger tu estructura, tu juramento o promesa y tus frases.</p>
+            <img src="ejemplos/dictamen-antes-y-despues.webp" width="1000" height="609" loading="lazy" decoding="async" alt="El principio de la hoja de ejemplo: un dictamen de patologías con presupuesto, antes y después, con datos inventados.">
+          </li>
+          <li>
+            <h3>Te deja el dictamen en Word</h3>
+            <p>Con tus apartados, las fotos en su sitio y con su pie, y el total del presupuesto en cifra y en letra, también en las conclusiones.</p>
+            <img src="ejemplos/dictamen-word-excel-notas.webp" width="1000" height="562" loading="lazy" decoding="async" alt="Lo que encuentra en su carpeta de entregas: el dictamen en Word, el presupuesto en Excel y una nota de revisión.">
+          </li>
+          <li>
+            <h3>Y el presupuesto en Excel, ya cuadrado</h3>
+            <p>Cada partida multiplicada por su medición, con fórmulas vivas: si cambias una medición o un precio, se recalcula hasta el total. La partida que no cuadra sale marcada.</p>
+            <img src="ejemplos/presupuesto-partida-marcada.webp" width="808" height="631" loading="lazy" decoding="async" alt="El presupuesto de reparación con la partida que no cuadra marcada en amarillo.">
+          </li>
+          <li>
+            <h3>Tú revisas lo marcado y firmas</h3>
+            <p>Una nota de revisión te dice lo que no cuadra o falta antes de firmar. El diagnóstico, las causas y el importe final son tuyos.</p>
+            <img src="ejemplos/dictamen-lo-que-revisas.webp" width="1000" height="383" loading="lazy" decoding="async" alt="La lista de lo que revisa la perito antes de firmar: lo marcado en amarillo, las conclusiones propuestas y el importe final.">
+          </li>
+        </ol>
+      </div>
+      <p class="at-cierre at-entra"><a href="ejemplos/AutonomIA-ejemplo-patologias-presupuesto.pdf" download>Descarga el dictamen de ejemplo entero</a>: es un PDF de una página, con datos inventados, y no te pedimos nada para descargarlo.</p>
+    </div>
+  </section>
+
+  <section class="seccion seccion-pestana of-c0 of-px-2" id="hoy" data-pestana="Hoy" aria-labelledby="hoy-t">
     <div class="ancho of-hoja">
-      <h2 id="hoy-t">Qué te dejamos preparado hoy</h2>
-      <ul class="dossier-lista">
+      <h2 id="hoy-t" class="at-entra">Qué te deja preparado hoy</h2>
+      <ul class="dossier-lista at-entra">
         <li><strong>El informe o el dictamen en tu estilo,</strong> porque aprende de los que ya has hecho: patologías, inspecciones, certificados y actas de obra, con el apartado de juramento o promesa cuando es para el juzgado.</li>
         <li><strong>El presupuesto de reparación,</strong> con cada partida multiplicada por su medición, el resumen y el total en cifra y en letra, igual en el Word que en el Excel.</li>
         <li><strong>La designación del juzgado con sus plazos,</strong> para que sepas qué vence y cuándo.</li>
@@ -109,27 +129,105 @@
         <li><strong>La ficha del Catastro</strong> de cada referencia, también en el País Vasco y en Navarra.</li>
         <li><strong>Todo en una carpeta aparte.</strong> La conexión con tu ordenador es de solo lectura y no cambia ni borra nada tuyo.</li>
       </ul>
-      <div class="puesto-luego">
+      <div class="puesto-luego at-entra">
         <p class="puesto-luego-t">Lo que no hace</p>
         <p>No calcula estructuras, no sustituye tu criterio ni tus conclusiones y no firma ni presenta nada por ti, ni en el colegio, ni en el juzgado, ni en Hacienda. Cada documento sale como borrador, con lo dudoso señalado, y lo firmas tú.</p>
       </div>
-      <div class="puesto-luego">
+      <div class="puesto-luego at-entra">
         <p class="puesto-luego-t">Lo que todavía no hace</p>
         <p>Leer el presupuesto en BC3 que exporta tu programa y pasarlo a Excel con lo que no cuadra marcado. Ya funciona con presupuestos inventados, y te lo contaremos cuando lo hayamos probado con el presupuesto de un cliente.</p>
       </div>
     </div>
   </section>
 
-  <section class="seccion seccion-pestana of-c0 of-px-4 capitulo-final" id="empezar" data-pestana="Contacto" aria-labelledby="empezar-t">
+  <section class="seccion seccion-pestana of-c2 of-px-3" id="preguntas" data-pestana="Preguntas" aria-labelledby="preguntas-t">
     <div class="ancho of-hoja">
-      <h2 id="empezar-t">Cómo se empieza</h2>
-      <p class="of-entrada">Cuéntanos a qué te dedicas y qué te quita más tiempo, y te contestamos por escrito. Lo más rápido es un WhatsApp; si prefieres el correo, déjanos tus datos en el formulario de la portada.</p>
-      <p class="of-acciones">
-        <a class="boton boton-principal boton-wa" href="https://wa.me/34660013625?text=Hola%2C%20Eduardo.%20He%20visto%20la%20web%20de%20AutonomIA%20y%20me%20gustar%C3%ADa%20que%20me%20contaras%20c%C3%B3mo%20me%20podr%C3%ADais%20ayudar%20con%20mi%20negocio." rel="noopener">Escribir por WhatsApp</a>
-        <a class="boton boton-secundario" href="./#contacto">Ir al formulario</a>
-      </p>
-      <p>AutonomIA la ha montado Eduardo Puebla, y es él quien te atiende si necesitas algo: le cuentas cómo trabajas, te lo deja preparado a tu manera y lo va ajustando con lo que le vas diciendo.</p>
-      <p class="dossier-nota">AutonomIA funciona con inteligencia artificial (Claude, de Anthropic). La IA prepara los borradores en tu ordenador y con tu permiso, y lo que sale de tus manos lo revisas y lo firmas tú.</p>
+      <h2 id="preguntas-t" class="at-entra">Lo que suele preguntar un técnico</h2>
+      <div class="at-preguntas">
+        <details class="at-entra">
+          <summary>¿Tengo que cambiar de programa?</summary>
+          <p>No. Sigues con tu Word, tu Excel y tu programa de presupuestos. Lo que prepara te lo deja en archivos de siempre, en una carpeta aparte, para que lo abras con lo que ya usas.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Qué ve de mi ordenador?</summary>
+          <p>Solo las carpetas que acordemos contigo, y solo para leer: no cambia ni borra nada tuyo. Mientras no la unamos a tu cuenta, la app instalada se queda quieta y no mira ni envía nada. La pausas o la quitas cuando quieras desde su icono, junto al reloj de Windows.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Quién firma el informe?</summary>
+          <p>Tú, siempre. AutonomIA no firma ni presenta nada por ti, ni envía nada en tu nombre: el diagnóstico, las causas y las conclusiones son tuyos, y lo dudoso sale señalado para que lo decidas tú.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Y los datos de mis clientes?</summary>
+          <p>Lo que nos dejes leer lo trabaja Claude, de Anthropic, el modelo de inteligencia artificial más avanzado que hay hoy, con su servicio para empresas, cuyas condiciones no le permiten entrenar sus modelos con tus archivos. Para empezar puedes darle un dictamen tuyo ya entregado y unas notas de prueba.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Y si algo no sale como lo haría yo?</summary>
+          <p>Lo dices con tus palabras y se corrige, para ese trabajo y para los siguientes. Te atiende una persona, por escrito o por WhatsApp.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Cuánto cuesta?</summary>
+          <p>Instalarla es gratis. Para que trabaje para ti empiezas con un mes de prueba, sin contrato y sin permanencia: las condiciones te las contamos por escrito antes de empezar, y al acabar el mes decides si sigues.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Funciona en un Mac o en el móvil?</summary>
+          <p>La app de la Microsoft Store es para ordenadores con Windows 10 o más nuevo. En un Mac también funciona, pero ahí la instalación te la preparamos nosotros. En el móvil no se instala: lo que te prepara lo encuentras en tu ordenador.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-pestana of-c0 of-px-4 capitulo-final" id="empezar" data-pestana="Empezar" aria-labelledby="empezar-t">
+    <div class="ancho of-hoja">
+      <h2 id="empezar-t" class="at-entra">Cómo se empieza</h2>
+      <div class="capitulo-con-dibujo">
+        <div>
+          <ol class="at-que-pasa at-entra">
+            <li>Pulsas «Descargar AutonomIA para Windows» y se abre su ficha en la Microsoft Store. La instalas desde ahí, gratis y sin tarjeta.</li>
+            <li>Al abrirla, te dice cómo pedirnos tu cuenta. Te la preparamos y te mandamos un enlace para unir tu ordenador, con las carpetas que tú digas.</li>
+            <li>Tu mes de prueba, sin contrato y sin permanencia, empieza el día que unes tu ordenador, no antes.</li>
+          </ol>
+          <div class="at-descarga at-final-descarga">
+            <a class="boton boton-principal" href="descargar?desde=aparejadores">Descargar AutonomIA para Windows</a>
+            <p class="at-descarga-nota">Gratis en la Microsoft Store, para Windows 10 o más nuevo.</p>
+          </div>
+          <div class="at-otra-via">
+            <h3>¿Prefieres preguntar antes?</h3>
+            <p>AutonomIA la ha montado Eduardo Puebla, y es él quien te atiende: le cuentas cómo trabajas, te lo deja preparado a tu manera y lo va ajustando con lo que le vas diciendo. Lo más rápido es un WhatsApp; si prefieres el correo, déjale tus datos en el formulario de la portada.</p>
+            <p class="of-acciones">
+              <a class="boton boton-secundario boton-wa" href="https://wa.me/34660013625?text=Hola%2C%20Eduardo.%20He%20visto%20la%20web%20de%20AutonomIA%20y%20me%20gustar%C3%ADa%20que%20me%20contaras%20c%C3%B3mo%20me%20podr%C3%ADais%20ayudar%20con%20mi%20negocio." rel="noopener">Escribir por WhatsApp</a>
+              <a class="boton boton-secundario" href="./#contacto">Ir al formulario</a>
+            </p>
+          </div>
+          <p class="dossier-nota">AutonomIA funciona con inteligencia artificial (Claude, de Anthropic). La IA prepara los borradores en tu ordenador y con tu permiso, y lo que sale de tus manos lo revisas y lo firmas tú.</p>
+        </div>
+        <figure class="dossier-dibujo ap-dibujo">
+          <svg class="dossier-ilu ilu ilu-papel-claro" viewBox="0 0 320 232" aria-hidden="true" focusable="false">
+            <g transform="rotate(-2 150 90)">
+              <path class="cl-ma" d="M40 22c60-2 120-2.5 178-1l2 140c-60 2-120 2-180 .5z" transform="translate(3.5 3)"/>
+              <path class="cl-ho cl-t" d="M40 22c60-2 120-2.5 178-1l2 140c-60 2-120 2-180 .5z"/>
+              <path class="cl-t cl-f" d="M56 44h146M56 64h146M56 84h146M56 104h146M56 124h146M56 144h146M150 34v116M182 34v116"/>
+              <path class="cl-t cl-f cl-en" d="M62 54h70M62 74h56M62 94h64M62 114h48M62 134h60M156 54h18M156 74h20M156 94h16M156 114h20M156 134h18M188 54h10M188 74h10M188 94h10M188 114h10M188 134h10"/>
+              <path class="cl-bo" d="M144 103c6-9 46-10 58-3 9 6-4 15-30 15s-38-4-30-11"/>
+            </g>
+            <g class="es-suelo"><path class="cl-ma" d="M150 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z" transform="translate(3.5 3)"/><path class="cl-ho cl-t" d="M150 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z"/></g>
+            <g transform="translate(196 130) scale(.64)"><g class="mn-cuerpo">
+              <path class="cl-t" d="M42 120 39 141h-8M80 120l3 21h8"/>
+              <g class="cl-respira">
+                <path class="cl-ma" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104 17 106z" transform="translate(3.5 3)"/>
+                <path class="cl-t" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104"/>
+                <path class="cl-ho cl-t cl-f" d="M34 56 36 33.5 85 36.5 81 58z"/>
+                <path class="cl-am" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z" transform="translate(3.5 3)"/>
+                <path class="cl-t" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z"/>
+                <g class="mn-ojos"><g class="cl-ojos"><path class="cl-sa mn-ojo" d="M44 80.5v12M69 79.5v12"/></g>
+                <path class="cl-sa mn-boca" d="M46 104c6.6 4.5 16 4.1 22-1.6"/></g>
+                <path class="cl-t" d="M110 86c4 3 7 8 8 13M109 96c3 6 6 14 8 25"/>
+                <path class="cl-t" d="M11 80C2 72-6 60-12 46"/><path class="cl-ho cl-t cl-f" d="M-24 34l9-3 9 22-9 3z"/>
+              </g>
+            </g></g>
+          </svg>
+          <figcaption>La partida que no cuadra, marcada para que la decidas tú.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 

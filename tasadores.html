@@ -6,14 +6,14 @@
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AutonomIA para tasadores</title>
-<meta name="description" content="AutonomIA aprende de cómo trabajas para trabajar para ti: a un tasador le pasa a escala los croquis que dibuja a mano y le prepara el borrador del informe con el estilo de sus propios Word.">
+<meta name="description" content="AutonomIA aprende de cómo trabajas para trabajar para ti: se instala en tu ordenador y, de cada expediente, te deja hecho el croquis a escala, los datos del Catastro y el borrador del informe con tu estilo.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#fafaf8">
 <meta name="color-scheme" content="only light">
 <link rel="canonical" href="https://www.autonomia-ia.es/tasadores">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AutonomIA para tasadores">
-<meta property="og:description" content="Tú tasas. El papeleo de alrededor te lo dejamos preparado: el croquis a escala y el borrador del informe con tu estilo.">
+<meta property="og:description" content="Tú tasas y el resto te llega preparado: el croquis a escala, el Catastro en un Excel y el borrador del informe con tu estilo.">
 <meta property="og:url" content="https://www.autonomia-ia.es/tasadores">
 <meta property="og:image" content="https://www.autonomia-ia.es/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,14 +27,16 @@
 <link rel="stylesheet" href="v5/escenas.css?v=660">
 <link rel="stylesheet" href="v5/dossier.css?v=833">
 <link rel="stylesheet" href="v5/oficinas.css?v=833">
-<link rel="stylesheet" href="tasadores.css?v=1295">
+<link rel="stylesheet" href="tasadores.css?v=2217">
+<link rel="stylesheet" href="aterrizaje.css?v=2217">
 <script src="tema.js?v=833"></script>
 <script src="v5/tema-v5.js?v=585" defer></script>
 <script src="v5/muelle.js?v=658" defer></script>
 <script src="paginas-vivas.js?v=833" defer></script>
 <script src="tasadores.js?v=1295" defer></script>
+<script src="aterrizaje.js?v=2217" defer></script>
 </head>
-<body class="dossier-cuerpo oficinas-cuerpo tasadores-cuerpo" data-cuenta="https://pc-salon.tail9a0eeb.ts.net/autonomia/cuenta" data-pagina="tasadores">
+<body class="dossier-cuerpo oficinas-cuerpo tasadores-cuerpo aterrizaje" data-cuenta="https://pc-salon.tail9a0eeb.ts.net/autonomia/cuenta" data-pagina="tasadores">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <header class="cabecera">
@@ -44,8 +46,9 @@
       <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
       <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
     </a>
-    <a class="cabecera-contacto" href="#calculadora">Calculadora</a>
-    <a class="cabecera-contacto" href="#contacto">Contacto</a>
+    <a class="cabecera-contacto" href="#ejemplo">El ejemplo</a>
+    <a class="cabecera-contacto" href="#preguntas">Preguntas</a>
+    <a class="boton boton-principal at-cabecera-descargar" href="descargar?desde=tasadores">Descargar</a>
     <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
       <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
       <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -56,58 +59,86 @@
 
 <main id="contenido" class="oficinas tasadores">
 
-  <section class="of-portada" aria-labelledby="tz-titulo">
+  <section class="of-portada at-portada" aria-labelledby="tz-titulo">
     <div class="ancho of-portada-fila">
       <div>
-        <h1 id="tz-titulo">Tú tasas. El papeleo, nosotros.</h1>
-        <p class="of-frase">AutonomIA aprende de cómo trabajas para trabajar para ti, y te deja preparado el papeleo de alrededor.</p>
-        <p>A un aparejador que tasa le pasamos a escala, en PDF y en DXF, los croquis que dibuja a mano en la visita, y le preparamos el borrador del informe con el estilo de sus propios Word. Él lo revisa y lo firma como siempre, y no ha tenido que cambiar de programa.</p>
-        <p class="of-acciones">
-          <a class="boton boton-principal" href="#calculadora">Calcula tus horas</a>
-          <a class="boton boton-secundario" href="#demostracion">Ver la demostración</a>
-        </p>
+        <h1 id="tz-titulo">Tú tasas y el resto<br> te llega preparado</h1>
+        <p class="of-frase">AutonomIA aprende de cómo trabajas para trabajar para ti. Se instala en tu ordenador y, de cada expediente, te deja hecho el croquis a escala, los datos del Catastro y el borrador del informe con tu estilo.</p>
+        <div class="at-descarga">
+          <a class="boton boton-principal" href="descargar?desde=tasadores">Descargar AutonomIA para Windows</a>
+          <p class="at-descarga-nota">Es gratis en la Microsoft Store y no te pide tarjeta. Una vez instalada, no mira nada de tu ordenador hasta que la unimos a tu cuenta.</p>
+        </div>
+        <p class="at-antes"><a href="#ejemplo">Antes, mira un expediente hecho de principio a fin</a></p>
+        <p class="at-descarga-nota at-movil">¿Lo estás leyendo en el móvil? La app es para el ordenador: abre esta página allí cuando vuelvas al despacho.</p>
       </div>
-      <figure class="dossier-dibujo of-dibujo-portada tz-dibujo">
-        <svg class="dossier-ilu ilu tz-croquis ilu-papel-claro" viewBox="0 0 320 232" aria-hidden="true" focusable="false">
-          <g class="tz-hoja-mano"><g transform="rotate(-5 74 92)">
-            <path class="cl-ma" d="M14 34c40-2 80-3 119-1l2 113c-40 2-81 2-121 0z" transform="translate(3.5 3)"/>
-            <path class="cl-ho cl-t" d="M14 34c40-2 80-3 119-1l2 113c-40 2-81 2-121 0z"/>
-            <path class="cl-bo" d="M30 54c20-2 51 1 84-1M114 52c2 25-1 50 1 77M115 128c-29 2-57-1-84 1M31 130c-2-26 1-51-1-77M72 53c1 17-1 29 1 41M30 95c15 1 27-2 41 0M88 128c0-10 7-16 16-16"/>
-            <path class="cl-bo tz-garabato" d="M40 70c3-5 6 4 9-1s6 4 9-1M84 108c3-5 6 4 9-1"/>
-          </g></g>
-          <g class="tz-hoja-escala"><g transform="rotate(3 246 88)">
-            <path class="cl-ma" d="M186 28c40-1.5 80-1.5 120 0l-1 114c-40 1.5-80 1.5-120 0z" transform="translate(3.5 3)"/>
-            <path class="cl-ho cl-t" d="M186 28c40-1.5 80-1.5 120 0l-1 114c-40 1.5-80 1.5-120 0z"/>
-            <path class="cl-t cl-f" d="M202 50h86v76h-86v-75.5M245 50v42M202 92h43M262 126c0-9 7-14 15-14"/>
-            <path class="cl-t cl-f tz-cota" pathLength="100" d="M202 41h86M202 37.5v7M288 37.5v7M296 50v76M292.5 50h7M292.5 126h7"/>
-          </g></g>
-          <path class="cl-bo tz-flecha" pathLength="100" d="M126 66c20-17 42-19 60-8"/>
-          <path class="cl-bo tz-punta" d="M178 52l9 6.5-10 3"/>
-          <g class="es-suelo"><path class="cl-ma" d="M96 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z" transform="translate(3.5 3)"/><path class="cl-ho cl-t" d="M96 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z"/></g>
-          <g transform="translate(121 130) scale(.64)"><g class="mn-cuerpo">
-            <path class="cl-t" d="M42 120 39 141h-8M80 120l3 21h8"/>
-            <g class="cl-respira">
-              <path class="cl-ma" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104 17 106z" transform="translate(3.5 3)"/>
-              <path class="cl-t" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104"/>
-              <path class="cl-ho cl-t cl-f" d="M34 56 36 33.5 85 36.5 81 58z"/>
-              <path class="cl-am" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z" transform="translate(3.5 3)"/>
-              <path class="cl-t" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z"/>
-              <g class="mn-ojos"><g class="cl-ojos"><path class="cl-sa mn-ojo" d="M44 80.5v12M69 79.5v12"/></g>
-              <path class="cl-sa mn-boca" d="M46 104c6.6 4.5 16 4.1 22-1.6"/></g>
-              <path class="cl-t" d="M11 86c-4 3-7 8-8 13M12 96c-3 6-6 14-8 25"/>
-              <g class="tz-brazo"><path class="cl-t" d="M110 80c9-3 13.5-11 13.5-23"/><path class="cl-t mn-palma" d="M123.5 58.5v-5.4"/><path class="cl-t mn-pulgar" d="M120.3 59.4l-5.4-2.6"/></g>
-            </g>
-          </g></g>
-        </svg>
-        <figcaption>Tu croquis de la visita, a escala y con cotas.</figcaption>
+      <figure class="at-trabajo">
+        <div class="at-par">
+          <img class="at-par-mano" src="tasadores/croquis-a-mano.webp" width="1100" height="669" alt="Croquis de una vivienda dibujado a mano en la visita, con dos dormitorios, baño, pasillo, salón y cocina, y sus cotas en centímetros.">
+          <img class="at-par-escala" src="tasadores/croquis-a-escala.webp" width="1100" height="705" alt="El mismo croquis pasado a escala en PDF, con muros, puertas, ventanas y la superficie de cada estancia.">
+        </div>
+        <figcaption>Un croquis de la sesión grabada, con datos inventados: a mano en la visita y a escala en el PDF que te deja hecho.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="seccion seccion-pestana of-c1 of-px-1" id="hoy" data-pestana="Hoy" aria-labelledby="hoy-t">
+  <section class="seccion seccion-pestana of-c1 of-px-1" id="ejemplo" data-pestana="El ejemplo" aria-labelledby="ejemplo-t">
+    <div class="ancho">
+      <div class="of-hoja">
+        <h2 id="ejemplo-t" class="at-entra">Un expediente hecho, paso a paso</h2>
+        <p class="of-entrada at-entra">Es un encargo inventado, el mismo de la sesión grabada. No aprendes ningún programa nuevo: dejas lo de siempre en la carpeta del encargo y te lo devuelve preparado.</p>
+      </div>
+      <div class="tz-video-hueco">
+
+        <div class="at-historia">
+          <div class="at-historia-fotos" aria-hidden="true">
+            <img src="tasadores/croquis-a-mano.webp" width="1100" height="669" alt="" loading="lazy" decoding="async">
+            <img src="tasadores/croquis-a-escala.webp" width="1100" height="705" alt="" loading="lazy" decoding="async">
+            <img src="tasadores/croquis-en-dxf.webp" width="1100" height="537" alt="" loading="lazy" decoding="async">
+            <img src="tasadores/catastro-en-excel.webp" width="1100" height="421" alt="" loading="lazy" decoding="async">
+          </div>
+          <ol class="tz-pasos">
+            <li>
+              <h3>Dejas el encargo en su carpeta</h3>
+              <p>El croquis que dibujaste a mano en la visita, la nota simple y las referencias catastrales, como haces siempre.</p>
+              <img src="tasadores/croquis-a-mano.webp" width="1100" height="669" loading="lazy" decoding="async" alt="El croquis a mano de la vivienda inventada, con sus cotas.">
+            </li>
+            <li>
+              <h3>El croquis vuelve a escala</h3>
+              <p>Estancia por estancia, con las cotas y las superficies útil y construida, y comparado con la superficie de la nota simple. Si una cota no cuadra, la corriges y el plano se rehace.</p>
+              <img src="tasadores/croquis-a-escala.webp" width="1100" height="705" loading="lazy" decoding="async" alt="El croquis a escala en PDF, con la superficie de cada estancia.">
+            </li>
+            <li>
+              <h3>También en DXF, en centímetros</h3>
+              <p>Cada cosa va en su capa (muros, cotas, textos, carpintería y superficies), para abrirlo en tu programa de dibujo y medir lo que quieras.</p>
+              <img src="tasadores/croquis-en-dxf.webp" width="1100" height="537" loading="lazy" decoding="async" alt="El croquis en DXF abierto en un visor, con sus capas a la izquierda.">
+            </li>
+            <li>
+              <h3>Los datos del Catastro, en un Excel</h3>
+              <p>Una fila por referencia, con su dirección, su clase, su uso y su superficie, sacados de los servicios del Catastro que están abiertos para cualquiera.</p>
+              <img src="tasadores/catastro-en-excel.webp" width="1100" height="421" loading="lazy" decoding="async" alt="Una hoja de Excel con nueve referencias catastrales, una por fila, con su dirección, clase y uso.">
+            </li>
+          </ol>
+        </div>
+
+      </div>
+      <p class="at-cierre at-entra">Al final, en la carpeta del encargo queda todo junto y aparte de tus archivos. Tú lo revisas, decides el valor y firmas.</p>
+      <div class="at-sesion">
+        <div class="at-entra">
+          <h3>La demostración, grabada</h3>
+          <p>En la sesión grabada, que dura unos once minutos, se ve este expediente de principio a fin, con la voz que lo explica y los subtítulos en la imagen. Puedes verla aquí o descargarla para ponerla en una formación.</p>
+        </div>
+        <a class="tz-sesion at-entra" href="tasadores/sesion">
+          <img src="tasadores/sesion.webp" alt="Primera imagen de la sesión grabada para tasadores" width="1920" height="1080" loading="lazy" decoding="async">
+          <span class="boton boton-secundario">Ver la sesión grabada</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-pestana of-c0 of-px-2" id="hoy" data-pestana="Hoy" aria-labelledby="hoy-t">
     <div class="ancho of-hoja">
-      <h2 id="hoy-t">Qué te dejamos preparado hoy</h2>
-      <ul class="dossier-lista tz-lista">
+      <h2 id="hoy-t" class="at-entra">Qué te deja preparado hoy</h2>
+      <ul class="dossier-lista tz-lista at-entra">
         <li><strong>El croquis que dibujas a mano en la visita,</strong> a escala, en PDF y en DXF, con sus cotas y las superficies útil y construida.</li>
         <li><strong>El borrador del informe,</strong> escrito como lo escribes tú, porque aprende de tus informes anteriores en Word.</li>
         <li><strong>Los datos del Catastro</strong> de cada referencia, ordenados en un Excel.</li>
@@ -117,31 +148,9 @@
         <li><strong>Todo en una carpeta aparte.</strong> La conexión con tu ordenador es de solo lectura y no cambia ni borra nada tuyo.</li>
         <li><strong>La tasación la revisas y la firmas tú.</strong> Nosotros no firmamos ni presentamos nada.</li>
       </ul>
-      <div class="puesto-luego tz-luego">
+      <div class="puesto-luego tz-luego at-entra">
         <p class="puesto-luego-t">Lo que todavía no hace</p>
         <p>Meter los datos directamente en tu programa de tasación o en la plataforma de la sociedad. Por eso te dejamos la tasación en una hoja, para que la teclees tú, y te lo contaremos cuando lo hagamos de verdad con un cliente.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="seccion seccion-pestana of-c0 of-px-2" id="demostracion" data-pestana="La demostración" aria-labelledby="demostracion-t">
-    <div class="ancho of-hoja">
-      <h2 id="demostracion-t">La demostración, grabada</h2>
-      <p class="of-entrada">En la sesión grabada, que dura unos once minutos, se ve un expediente inventado de principio a fin: el croquis dibujado a mano sale a escala en PDF y en DXF, y los datos del Catastro de cada referencia quedan ordenados en un Excel. Puedes verla aquí o descargarla para ponerla en una formación.</p>
-      <a class="tz-sesion" href="tasadores/sesion">
-        <img src="tasadores/sesion.webp" alt="Primera imagen de la sesión grabada para tasadores" width="1920" height="1080" loading="lazy" decoding="async">
-        <span class="boton boton-principal">Ver la sesión grabada</span>
-      </a>
-      <div class="tz-video-hueco">
-
-        <p class="tz-video-pronto">Lo que se ve en ella, en cuatro pasos:</p>
-        <ol class="tz-pasos">
-          <li><span class="tz-paso-n">1</span><p><strong>Visitas el inmueble</strong> y dibujas el croquis a mano, como lo haces siempre.</p></li>
-          <li><span class="tz-paso-n">2</span><p><strong>Nos lo pasas</strong> con una foto o un escaneo, junto a las cotas que tomaste.</p></li>
-          <li><span class="tz-paso-n">3</span><p><strong>Te lo devolvemos a escala,</strong> con cotas y superficies, y con el borrador del informe escrito como lo escribes tú.</p></li>
-          <li><span class="tz-paso-n">4</span><p><strong>Lo revisas, corriges lo que haga falta y lo firmas tú.</strong> Si algo no está como lo harías, nos lo dices y lo aprende.</p></li>
-        </ol>
-
       </div>
     </div>
   </section>
@@ -167,8 +176,7 @@
           <p class="dossier-nota">Los números que salen de entrada son un ejemplo: cámbialos por los tuyos.</p>
         </div>
         <div class="tz-resultado" aria-live="polite">
-          <p class="tz-resultado-t">Te quedarías con unas</p>
-          <p class="tz-horas"><output id="c-horas" for="c-tasaciones c-croquis c-informe">18</output> horas al mes</p>
+          <p class="tz-horas"><span class="tz-resultado-t">Te quedarías con unas</span> <output id="c-horas" for="c-tasaciones c-croquis c-informe">18</output> horas al mes</p>
           <p class="tz-detalle" id="c-detalle">Son unos 53 minutos menos en cada tasación, contando que lo revisas tú.</p>
         </div>
         <details class="saber-mas tz-supuestos">
@@ -226,48 +234,103 @@
           <button class="boton boton-secundario tz-soc-mas" type="button" data-soc-mas hidden>Añadir otra sociedad</button>
         </fieldset>
       </form>
-      <p class="tz-calc-sigue"><a class="boton boton-principal" href="#contacto">Mandarnos tus números</a></p>
+      <p class="tz-calc-sigue"><a class="boton boton-secundario" href="#contacto">Mandarnos tus números</a></p>
     </div>
   </section>
 
-  <section class="seccion seccion-pestana of-c0 of-px-4" id="cuidado" data-pestana="Te cuidamos" aria-labelledby="cuidado-t">
+  <section class="seccion seccion-pestana of-c1 of-px-4" id="preguntas" data-pestana="Preguntas" aria-labelledby="preguntas-t">
     <div class="ancho of-hoja">
-      <h2 id="cuidado-t">Lo que contratas es que te cuidemos</h2>
-      <p class="of-entrada">No te vendemos un programa para que te apañes solo con él. Te dejamos la inteligencia artificial montada para tu forma de trabajar, la tenemos funcionando en nuestro servidor y la mejoramos cada día con lo que nos vas diciendo.</p>
-      <ul class="dossier-lista">
-        <li><strong>Si algo no sale como tú lo harías,</strong> nos lo dices con tus palabras y lo corregimos, para ese trabajo y para los siguientes.</li>
-        <li><strong>Te atiende el equipo, por escrito:</strong> nos cuentas lo que necesitas cuando te venga bien y te contestamos, sin llamadas ni horarios.</li>
-        <li><strong>Funciona con el modelo de inteligencia artificial más avanzado que hay hoy</strong>, Claude, de Anthropic, y de mantenerlo al día nos ocupamos nosotros.</li>
-      </ul>
+      <h2 id="preguntas-t" class="at-entra">Lo que suele preguntar un tasador</h2>
+      <div class="at-preguntas">
+        <details class="at-entra">
+          <summary>¿Tengo que cambiar de programa?</summary>
+          <p>No. Sigues con tu programa de tasación y con la plataforma de cada sociedad. Lo que prepara te lo deja en archivos de siempre (PDF, DXF, Word y Excel), y la tasación en una hoja para que la teclees tú, porque todavía no la mete en tu programa.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Qué ve de mi ordenador?</summary>
+          <p>Solo las carpetas que acordemos contigo, y solo para leer: no cambia ni borra nada tuyo, y lo que prepara lo deja en una carpeta aparte. Mientras no la unamos a tu cuenta, la app instalada se queda quieta y no mira ni envía nada. La pausas o la quitas cuando quieras desde su icono, junto al reloj de Windows.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Quién firma la tasación?</summary>
+          <p>Tú, siempre. AutonomIA no firma ni presenta nada, ni envía nada en tu nombre: lo dudoso sale señalado para que lo decidas tú, y el valor lo pones tú.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Y los datos de mis clientes?</summary>
+          <p>Para empezar nos basta un croquis a mano o unas referencias catastrales, sin ningún dato de tu cliente. Lo que nos dejes leer lo trabaja Claude, de Anthropic, el modelo de inteligencia artificial más avanzado que hay hoy, con su servicio para empresas, cuyas condiciones no le permiten entrenar sus modelos con tus archivos.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Y si algo no sale como lo haría yo?</summary>
+          <p>Nos lo dices con tus palabras y lo corregimos, para ese trabajo y para los siguientes. Te atiende el equipo por escrito, cuando te venga bien, sin llamadas ni horarios.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Cuánto cuesta?</summary>
+          <p>Instalarla es gratis. Para que trabaje para ti empiezas con un mes de prueba, sin contrato y sin permanencia: las condiciones te las contamos por escrito antes de empezar, y al acabar el mes decides si sigues.</p>
+        </details>
+        <details class="at-entra">
+          <summary>¿Funciona en un Mac o en el móvil?</summary>
+          <p>La app de la Microsoft Store es para ordenadores con Windows 10 o más nuevo. En un Mac también funciona, pero ahí la instalación te la preparamos nosotros. En el móvil no se instala: lo que te prepara lo encuentras en tu ordenador.</p>
+        </details>
+      </div>
     </div>
   </section>
 
-  <section class="seccion seccion-pestana of-c2 of-px-5" id="guias" data-pestana="Guías" aria-labelledby="guias-t">
+  <section class="seccion seccion-pestana of-c0 of-px-6 capitulo-final" id="contacto" data-pestana="Empezar" aria-labelledby="contacto-t">
     <div class="ancho of-hoja">
-      <h2 id="guias-t">Guías para el trabajo de cada día</h2>
-      <p class="of-entrada">Las hemos escrito para cualquier tasador, seas cliente o no, con las normas y las fuentes oficiales enlazadas.</p>
-      <ul class="dossier-lista">
-        <li><a href="guia-croquis-a-escala">Del croquis a mano al plano a escala</a>: qué planos pide la Orden ECO/805/2003 y cómo medir en la visita para que las superficies cuadren.</li>
-        <li><a href="guia-testigos">Testigos con su fuente según la Orden ECM/599/2025</a>: qué tiene que aparecer de cada comparable en el informe, con una plantilla para apuntarlo.</li>
-        <li><a href="guia-catastro-en-lote">El Catastro en lote, sin que te bloqueen</a>: las vías oficiales para sacar muchas referencias de golpe.</li>
-        <li><a href="calculadoras">Calculadoras para tasadores</a>: homogeneización de testigos, depreciación de Ross-Heidecke y valor residual, con la norma citada.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="seccion seccion-pestana of-c1 of-px-6 capitulo-final" id="contacto" data-pestana="Contacto" aria-labelledby="contacto-t">
-    <div class="ancho of-hoja">
-      <h2 id="contacto-t">Cómo se empieza</h2>
+      <h2 id="contacto-t" class="at-entra">Cómo se empieza</h2>
       <div class="capitulo-con-dibujo">
         <div>
+          <ol class="at-que-pasa at-entra">
+            <li>Pulsas «Descargar AutonomIA para Windows» y se abre su ficha en la Microsoft Store. La instalas desde ahí, gratis y sin tarjeta.</li>
+            <li>Al abrirla, te dice cómo pedirnos tu cuenta. Te la preparamos y te mandamos un enlace para unir tu ordenador, con las carpetas que tú digas.</li>
+            <li>Tu mes de prueba, sin contrato y sin permanencia, empieza el día que unes tu ordenador, no antes. Para el primer encargo nos basta un croquis a mano o unas referencias catastrales.</li>
+          </ol>
+          <div class="at-descarga at-final-descarga">
+            <a class="boton boton-principal" href="descargar?desde=tasadores">Descargar AutonomIA para Windows</a>
+            <p class="at-descarga-nota">Gratis en la Microsoft Store, para Windows 10 o más nuevo.</p>
+          </div>
+          <div class="at-otra-via">
+            <h3>¿Prefieres preguntarnos antes?</h3>
           
-          <p data-sin-formulario><strong>Todavía no puedes escribirnos desde esta página.</strong> Antes de pedirte tu nombre o tu correo tenemos que decirte quién es el responsable de tus datos, y eso todavía lo estamos dejando por escrito en el aviso legal. En cuanto esté, aquí mismo aparecerá un formulario para que nos cuentes cómo trabajas, y el equipo te contestará por escrito. Mientras tanto puedes hacer tus números con la calculadora de arriba y ver la sesión grabada, porque ninguna de las dos nos manda nada tuyo.</p>
+          <p data-sin-formulario><strong>Si te ha llegado un correo nuestro, contesta a ese mismo correo</strong> y te respondemos por escrito. Todavía no puedes escribirnos desde esta página. Antes de pedirte tu nombre o tu correo tenemos que decirte quién es el responsable de tus datos, y eso lo estamos dejando por escrito en el aviso legal. Mientras tanto puedes hacer tus números con la calculadora y ver la sesión grabada, porque ninguna de las dos nos manda nada tuyo.</p>
           
           
-          <p><strong>Si encaja, empiezas con un mes de prueba, sin contrato y sin permanencia.</strong> Para empezar nos basta un croquis a mano o unas referencias catastrales, sin ningún dato de tu cliente. Las condiciones te las contamos por escrito antes de empezar, y al acabar el mes decides si sigues.</p>
-          
+          </div>
           <p class="dossier-nota tz-aviso-ia">AutonomIA funciona con inteligencia artificial (Claude, de Anthropic). En esta página no hay ningún chat automático: la respuesta te la prepara el equipo con ayuda de la IA, y no sale sin que una persona la apruebe.</p>
         </div>
+        <figure class="dossier-dibujo tz-dibujo">
+          <svg class="dossier-ilu ilu tz-croquis ilu-papel-claro" viewBox="0 0 320 232" aria-hidden="true" focusable="false">
+            <g class="tz-hoja-mano"><g transform="rotate(-5 74 92)">
+              <path class="cl-ma" d="M14 34c40-2 80-3 119-1l2 113c-40 2-81 2-121 0z" transform="translate(3.5 3)"/>
+              <path class="cl-ho cl-t" d="M14 34c40-2 80-3 119-1l2 113c-40 2-81 2-121 0z"/>
+              <path class="cl-bo" d="M30 54c20-2 51 1 84-1M114 52c2 25-1 50 1 77M115 128c-29 2-57-1-84 1M31 130c-2-26 1-51-1-77M72 53c1 17-1 29 1 41M30 95c15 1 27-2 41 0M88 128c0-10 7-16 16-16"/>
+              <path class="cl-bo tz-garabato" d="M40 70c3-5 6 4 9-1s6 4 9-1M84 108c3-5 6 4 9-1"/>
+            </g></g>
+            <g class="tz-hoja-escala"><g transform="rotate(3 246 88)">
+              <path class="cl-ma" d="M186 28c40-1.5 80-1.5 120 0l-1 114c-40 1.5-80 1.5-120 0z" transform="translate(3.5 3)"/>
+              <path class="cl-ho cl-t" d="M186 28c40-1.5 80-1.5 120 0l-1 114c-40 1.5-80 1.5-120 0z"/>
+              <path class="cl-t cl-f" d="M202 50h86v76h-86v-75.5M245 50v42M202 92h43M262 126c0-9 7-14 15-14"/>
+              <path class="cl-t cl-f tz-cota" pathLength="100" d="M202 41h86M202 37.5v7M288 37.5v7M296 50v76M292.5 50h7M292.5 126h7"/>
+            </g></g>
+            <path class="cl-bo tz-flecha" pathLength="100" d="M126 66c20-17 42-19 60-8"/>
+            <path class="cl-bo tz-punta" d="M178 52l9 6.5-10 3"/>
+            <g class="es-suelo"><path class="cl-ma" d="M96 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z" transform="translate(3.5 3)"/><path class="cl-ho cl-t" d="M96 219c42-2.5 84-3.5 126-2l1 7.5c-42 2-85 2-127 .5z"/></g>
+            <g transform="translate(121 130) scale(.64)"><g class="mn-cuerpo">
+              <path class="cl-t" d="M42 120 39 141h-8M80 120l3 21h8"/>
+              <g class="cl-respira">
+                <path class="cl-ma" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104 17 106z" transform="translate(3.5 3)"/>
+                <path class="cl-t" d="M19 47 23 31c.5-2 1.5-3 3.5-3l23-.5 5 10.5 47-1.5c2.5 0 3.5 1.5 3.5 4L103 104"/>
+                <path class="cl-ho cl-t cl-f" d="M34 56 36 33.5 85 36.5 81 58z"/>
+                <path class="cl-am" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z" transform="translate(3.5 3)"/>
+                <path class="cl-t" d="M10 58c33-3 66-5 101-7.5L107 119c-31 1.5-62 1.5-93 .5z"/>
+                <g class="mn-ojos"><g class="cl-ojos"><path class="cl-sa mn-ojo" d="M44 80.5v12M69 79.5v12"/></g>
+                <path class="cl-sa mn-boca" d="M46 104c6.6 4.5 16 4.1 22-1.6"/></g>
+                <path class="cl-t" d="M11 86c-4 3-7 8-8 13M12 96c-3 6-6 14-8 25"/>
+                <g class="tz-brazo"><path class="cl-t" d="M110 80c9-3 13.5-11 13.5-23"/><path class="cl-t mn-palma" d="M123.5 58.5v-5.4"/><path class="cl-t mn-pulgar" d="M120.3 59.4l-5.4-2.6"/></g>
+              </g>
+            </g></g>
+          </svg>
+          <figcaption>Tu croquis de la visita, a escala y con cotas.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -277,6 +340,7 @@
 <footer class="dossier-pie">
   <div class="ancho dossier-pie-fila">
     <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p>Guías para cualquier tasador: <a href="guia-croquis-a-escala">del croquis a mano al plano a escala</a> · <a href="guia-testigos">testigos con su fuente (Orden ECM/599/2025)</a> · <a href="guia-catastro-en-lote">el Catastro en lote</a> · <a href="calculadoras">calculadoras para tasadores</a></p>
     <p><a href="./">Ir a la portada</a> · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="baja">No quiero recibir nada</a></p>
   </div>
 </footer>

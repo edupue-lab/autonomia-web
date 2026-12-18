@@ -23,6 +23,7 @@
 
 .tz-lista { margin-top: 1.75rem; }
 .tz-lista li { font-size: 1.1875rem; }
+.tz-lista li p { font-size: 1rem; line-height: 1.6; max-width: 62ch; margin: 0.5rem 0 0.25rem; }
 .tz-luego { margin-top: 2rem; max-width: 46rem; }
 
 .tz-video-hueco { margin-top: 2rem; }

@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="v5/escenas.css?v=660">
 <link rel="stylesheet" href="v5/dossier.css?v=833">
 <link rel="stylesheet" href="v5/oficinas.css?v=833">
-<link rel="stylesheet" href="tasadores.css?v=2217">
+<link rel="stylesheet" href="tasadores.css?v=2262">
 <link rel="stylesheet" href="aterrizaje.css?v=2217">
 <script src="tema.js?v=833"></script>
 <script src="v5/tema-v5.js?v=585" defer></script>
@@ -99,12 +99,12 @@
           <ol class="tz-pasos">
             <li>
               <h3>Dejas el encargo en su carpeta</h3>
-              <p>El croquis que dibujaste a mano en la visita, la nota simple y las referencias catastrales, como haces siempre.</p>
+              <p>El croquis que dibujaste a mano en la visita, la nota simple y las referencias catastrales, como haces siempre. Si al principio prefieres no pasarle nada con el nombre de tu cliente, empieza solo con el croquis y las referencias.</p>
               <img src="tasadores/croquis-a-mano.webp" width="1100" height="669" loading="lazy" decoding="async" alt="El croquis a mano de la vivienda inventada, con sus cotas.">
             </li>
             <li>
               <h3>El croquis vuelve a escala</h3>
-              <p>Estancia por estancia, con las cotas y las superficies útil y construida, y comparado con la superficie de la nota simple. Si una cota no cuadra, la corriges y el plano se rehace.</p>
+              <p>Estancia por estancia, con las cotas y las superficies útil y construida, y comparado con la superficie de la nota simple. Cada número del plano es una cota tuya; si una no cuadra con las demás, sale en rojo, la corriges y el plano se rehace.</p>
               <img src="tasadores/croquis-a-escala.webp" width="1100" height="705" loading="lazy" decoding="async" alt="El croquis a escala en PDF, con la superficie de cada estancia.">
             </li>
             <li>
@@ -114,7 +114,7 @@
             </li>
             <li>
               <h3>Los datos del Catastro, en un Excel</h3>
-              <p>Una fila por referencia, con su dirección, su clase, su uso y su superficie, sacados de los servicios del Catastro que están abiertos para cualquiera.</p>
+              <p>Todas las referencias del encargo de una vez, una fila por cada una, con su dirección, su clase, su uso, su superficie y su año, la fecha de la consulta y el enlace directo a su ficha en la Sede.</p>
               <img src="tasadores/catastro-en-excel.webp" width="1100" height="421" loading="lazy" decoding="async" alt="Una hoja de Excel con nueve referencias catastrales, una por fila, con su dirección, clase y uso.">
             </li>
           </ol>
@@ -139,13 +139,17 @@
     <div class="ancho of-hoja">
       <h2 id="hoy-t" class="at-entra">Qué te deja preparado hoy</h2>
       <ul class="dossier-lista tz-lista at-entra">
-        <li><strong>El croquis que dibujas a mano en la visita,</strong> a escala, en PDF y en DXF, con sus cotas y las superficies útil y construida.</li>
+        <li><strong>El croquis que dibujas a mano en la visita,</strong> a escala, en PDF y en DXF, con sus cotas y las superficies útil y construida.
+          <p>El plano no mide nada por su cuenta: se levanta con tus cotas, una por pared, así que es tan preciso como tu cinta o tu medidor láser. Antes de dártelo se comprueba que cada fila de cotas sume lo mismo por los dos lados de la vivienda, y la que no cierra te sale en rojo con las dos cifras para que decidas tú; nunca se cuadra a escondidas. La útil de cada estancia sale de tus cotas interiores, con dos decimales, y la construida sigue la Orden ECO/805/2003 con los gruesos de muro que le digas. No te damos un margen de error porque todavía no lo hemos medido.</p></li>
         <li><strong>El borrador del informe,</strong> escrito como lo escribes tú, porque aprende de tus informes anteriores en Word.</li>
-        <li><strong>Los datos del Catastro</strong> de cada referencia, ordenados en un Excel.</li>
+        <li><strong>El Catastro de todas las fincas del encargo, de una vez.</strong>
+          <p>Los datos son los mismos que consultas gratis en la Sede, pero no los buscas referencia por referencia: te queda un Excel con una fila para la vivienda, otra para el garaje y otra para el trastero, con su dirección, su uso, su superficie construida, su año y su coeficiente de participación, la fecha de la consulta y el enlace directo a su ficha. La superficie construida del croquis se compara con la del Catastro y con la de la nota simple, y si se alejan mucho te lo señala antes de que tases. Cuando la Sede dice que una finca no existe, lo comprueba tres veces, porque a veces es la web la que falla. Los titulares y el valor catastral, que exigen identificarte, los sigues sacando tú.</p></li>
         <li><strong>Los testigos que ya tienes,</strong> ordenados y comprobados en tu Excel, cada uno con su enlace y su fecha: los de la base de tu programa de tasación, los de tus notas y los de los PDF de anuncios que guardas tú.</li>
         <li><strong>La tasación en una hoja</strong> para que la teclees en tu programa de siempre.</li>
         <li><strong>Los PDF, las facturas y las minutas,</strong> con tus datos y tu formato.</li>
         <li><strong>Todo en una carpeta aparte.</strong> La conexión con tu ordenador es de solo lectura y no cambia ni borra nada tuyo.</li>
+        <li><strong>Los datos de tus clientes, solo hasta donde tú digas.</strong>
+          <p>Para el primer encargo te basta un croquis a mano o unas referencias catastrales, que no llevan el nombre de nadie. Cuando quieras pasarle más, la app lee solo las carpetas que marques al conectarla y apunta en tu ordenador todo lo que consulta, en una lista que abres desde su icono. Lo que lee se copia a un equipo nuestro en España, separado de los demás clientes, con las copias de seguridad cifradas con una clave solo tuya. Lo procesa Claude, de Anthropic, en sus servidores de Estados Unidos, con las cláusulas tipo que aprueba la Comisión Europea, y con su servicio para empresas sus condiciones no le permiten entrenar sus modelos con tus archivos. No se lo pasamos a nadie más sin tu permiso por escrito, y si quitas la app deja de tener acceso en ese momento.</p></li>
         <li><strong>La tasación la revisas y la firmas tú.</strong> Nosotros no firmamos ni presentamos nada.</li>
       </ul>
       <div class="puesto-luego tz-luego at-entra">
@@ -253,10 +257,6 @@
         <details class="at-entra">
           <summary>¿Quién firma la tasación?</summary>
           <p>Tú, siempre. AutonomIA no firma ni presenta nada, ni envía nada en tu nombre: lo dudoso sale señalado para que lo decidas tú, y el valor lo pones tú.</p>
-        </details>
-        <details class="at-entra">
-          <summary>¿Y los datos de mis clientes?</summary>
-          <p>Para empezar nos basta un croquis a mano o unas referencias catastrales, sin ningún dato de tu cliente. Lo que nos dejes leer lo trabaja Claude, de Anthropic, el modelo de inteligencia artificial más avanzado que hay hoy, con su servicio para empresas, cuyas condiciones no le permiten entrenar sus modelos con tus archivos.</p>
         </details>
         <details class="at-entra">
           <summary>¿Y si algo no sale como lo haría yo?</summary>

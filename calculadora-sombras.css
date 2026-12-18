@@ -1,0 +1,49 @@
+
+.cs-form .cc-campos { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); max-width: 48rem; }
+.cs-trampa { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.cs-form .cc-estado { font-size: var(--s-texto); }
+.cs-form button[disabled] { opacity: 0.6; cursor: progress; }
+
+.cs-resultado { margin: 0 0 3rem; }
+.cs-resultado > h2 { margin: 0 0 0.75rem; }
+.cs-resultado > p { max-width: 66ch; line-height: 1.5; }
+.cs-cabeza { display: grid; gap: 1.5rem 2.5rem; align-items: start; margin: 1.5rem 0 2rem; }
+@media (min-width: 52rem) { .cs-cabeza { grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); } }
+.cs-plano { margin: 0; padding: 1rem; background: var(--hoja); color: var(--tinta);
+  box-shadow: var(--calco-x, 6px) var(--calco-y, 6px) 0 var(--carpeta-3);   }
+:root[data-theme="dark"] .cs-plano { background: var(--carpeta-1); color: var(--sobre-carpeta-1); }
+.cs-plano svg { display: block; width: 100%; height: auto; max-height: 22rem; }
+.cs-plano figcaption { margin-top: 0.75rem; font-size: var(--s-pequeno); line-height: 1.4; color: var(--gris); }
+.cs-acciones { display: flex; flex-wrap: wrap; gap: 0.75rem; align-content: start; }
+.cs-acciones .boton { min-height: 48px; padding: 0.6rem 1.2rem; font-size: 1rem; }
+.cs-acciones .cc-estado, .cs-acciones .cc-avisos { flex-basis: 100%; }
+
+.cs-huella { fill: var(--amarillo); stroke: var(--tinta); stroke-width: 0.6; }
+.cs-vecino { fill: rgb(29 27 22 / 0.12); stroke: rgb(29 27 22 / 0.35); stroke-width: 0.3; }
+:root[data-theme="dark"] .cs-vecino { fill: rgb(255 255 255 / 0.1); stroke: rgb(255 255 255 / 0.3); }
+:root[data-theme="dark"] .cs-huella { stroke: var(--sobre-carpeta-1); }
+.cs-marca { fill: var(--tinta); }
+.cs-marca-n { fill: var(--hoja); font-family: var(--t-titulo); font-weight: 750; }
+:root[data-theme="dark"] .cs-marca { fill: var(--sobre-carpeta-1); }
+:root[data-theme="dark"] .cs-marca-n { fill: var(--carpeta-1); }
+.cs-norte { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.cs-norte-t { fill: currentColor; font-family: var(--t-titulo); font-weight: 750; }
+
+.cs-fachada { padding: 1.75rem 0 0.5rem; border-top: 2px solid rgb(29 27 22 / 0.2); max-width: 52rem; }
+:root[data-theme="dark"] .cs-fachada { border-top-color: rgb(255 255 255 / 0.14); }
+.cs-fachada h3 { margin: 0 0 0.5rem; font-size: clamp(1.35rem, 1.1rem + 0.9vw, 1.7rem); }
+.cs-fachada > p { margin: 0 0 1rem; max-width: 66ch; line-height: 1.5; }
+.cs-grafico { display: block; width: 100%; height: auto; margin: 0 0 1rem; color: var(--tinta); }
+:root[data-theme="dark"] .cs-grafico { color: var(--sobre-carpeta-1); }
+.cs-rejilla { stroke: currentColor; stroke-opacity: 0.15; stroke-width: 1; }
+.cs-eje { fill: currentColor; font-size: 12px; font-variant-numeric: tabular-nums; }
+.cs-plano-area { fill: var(--amarillo); fill-opacity: 0.75; stroke: var(--tinta); stroke-width: 1.2; }
+.cs-perfil { fill: none; stroke: var(--boli-trazo, currentColor); stroke-width: 1.6; stroke-linejoin: round; }
+.cs-tabla { max-width: 30rem; }
+.cs-tabla th { font-weight: 650; }
+
+@media print {
+  .cs-form, .cs-acciones .boton { display: none; }
+  .cs-plano { box-shadow: none; }
+  .cs-fachada { break-inside: avoid; }
+}

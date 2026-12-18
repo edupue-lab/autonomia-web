@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BC3 a Excel gratis, con los errores del presupuesto marcados · AutonomIA</title>
+<meta name="description" content="Convierte un presupuesto BC3 (FIEBDC-3) de Presto, Arquímedes o CYPE a Excel por capítulos y partidas, con las partidas sin precio, las mediciones que no cuadran y los capítulos vacíos marcados. Gratis y sin subir el archivo.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/bc3-a-excel">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tu presupuesto BC3 a Excel, con lo que no cuadra marcado">
+<meta property="og:description" content="Capítulos, partidas, mediciones e importes en Excel, con cada partida dudosa en rojo y su motivo al lado. El archivo no sale de tu ordenador.">
+<meta property="og:url" content="https://www.autonomia-ia.es/bc3-a-excel">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="bc3-a-excel.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="bc3-lector.js?v=1" defer></script>
+<script src="bc3-xlsx.js?v=1" defer></script>
+<script src="bc3-a-excel.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "BC3 a Excel con los errores marcados", "url": "https://www.autonomia-ia.es/bc3-a-excel",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Pasa un presupuesto BC3 (FIEBDC-3) a Excel por capítulos y partidas y marca las partidas sin precio, los precios y las mediciones que no cuadran, los capítulos vacíos y los códigos sin definir. El archivo se lee en el navegador y no se envía.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "BC3 a Excel", "item": "https://www.autonomia-ia.es/bc3-a-excel"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="aparejadores">Para aparejadores</a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Tu presupuesto BC3 a Excel, con lo que no cuadra marcado</h1>
+    <p>Para aparejadores, arquitectos técnicos y estudios de arquitectura. Elige el BC3 que exporta Presto, Arquímedes
+      o tu programa de mediciones y te lo devuelve en Excel, por capítulos y partidas, con cada partida dudosa en rojo
+      y el motivo al lado. El archivo se lee aquí, en tu navegador, y no se envía a ningún sitio.</p>
+  </div>
+
+  <form class="cc-calc bc-calc" novalidate>
+    <div class="bc-entrada">
+      <label class="bc-zona" for="bc-archivo" data-zona>
+        <span class="bc-zona-t">Elige tu archivo .bc3</span>
+        <span class="bc-zona-s">o arrástralo aquí. Hasta 25 MB.</span>
+        <input class="oculto-visual" id="bc-archivo" name="archivo" type="file" accept=".bc3,.BC3">
+      </label>
+      <div class="cc-acciones bc-ejemplo">
+        <button class="boton boton-secundario" type="button" data-ejemplo>Volver al presupuesto de ejemplo</button>
+        <button class="bc-enlace" type="button" data-bajar-ejemplo>Descargar el BC3 de ejemplo</button>
+      </div>
+      <fieldset class="bc-pct">
+        <legend>Gastos generales, beneficio industrial e IVA (si quieres el total con ellos)</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="bc-gg">Gastos generales (%)</label>
+            <input id="bc-gg" name="gg" type="text" inputmode="decimal" autocomplete="off" placeholder="13">
+          </div>
+          <div class="cc-campo">
+            <label for="bc-bi">Beneficio industrial (%)</label>
+            <input id="bc-bi" name="bi" type="text" inputmode="decimal" autocomplete="off" placeholder="6">
+          </div>
+          <div class="cc-campo">
+            <label for="bc-iva">IVA (%)</label>
+            <input id="bc-iva" name="iva" type="text" inputmode="decimal" autocomplete="off" placeholder="21">
+          </div>
+        </div>
+        <p class="bc-nota" data-nota-pct>Solo se aplican si los escribes. Sin ellos, el resumen se queda en la ejecución material.</p>
+      </fieldset>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t">Presupuesto de ejecución material</p>
+      <p class="cc-cifra" data-sale="pem">—</p>
+      <dl class="cc-lineas">
+        <dt>Capítulos</dt><dd data-sale="capitulos">—</dd>
+        <dt>Partidas</dt><dd data-sale="partidas">—</dd>
+        <dt>Para revisar</dt><dd data-sale="avisos">—</dd>
+      </dl>
+      <dl class="cc-lineas bc-total" data-con-pct hidden>
+        <dt>Gastos generales</dt><dd data-sale="gastos_generales">—</dd>
+        <dt>Beneficio industrial</dt><dd data-sale="beneficio_industrial">—</dd>
+        <dt>Ejecución por contrata</dt><dd data-sale="ejecucion_por_contrata">—</dd>
+        <dt>IVA</dt><dd data-sale="iva">—</dd>
+        <dt class="cc-total">Total</dt><dd class="cc-total" data-sale="total">—</dd>
+      </dl>
+      <div class="bc-avisos" data-avisos></div>
+      <div class="cc-acciones">
+        <button class="boton boton-principal" type="button" data-excel disabled>Descargar el Excel</button>
+      </div>
+      <p class="cc-estado" data-estado role="status" aria-live="polite">Elige tu BC3 para verlo aquí.</p>
+    </div>
+    <noscript><p>Esta herramienta necesita JavaScript, porque lee el archivo en tu navegador sin enviarlo.</p></noscript>
+  </form>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Qué comprueba</h2>
+    <p>Recalcula el presupuesto entero desde lo que trae el propio BC3 y lo compara con lo que tu programa dejó
+      escrito. Marca lo que no cuadra y lo deja como está, para que decidas tú. Comprueba:</p>
+    <ul>
+      <li>El precio de cada partida frente a la suma de su descomposición (mano de obra, maquinaria, materiales y los
+        porcentajes de medios auxiliares y costes indirectos).</li>
+      <li>Las partidas sin precio, las que tienen precio cero y las que tienen medición cero.</li>
+      <li>Las mediciones cuyas líneas (uds. × longitud × anchura × altura, con sus subtotales) no suman el total
+        escrito, o cuyo total no coincide con la cantidad que lleva la partida en su capítulo.</li>
+      <li>Los capítulos vacíos y los conceptos que no cuelgan de ningún capítulo.</li>
+      <li>Los códigos que una partida usa y que no están definidos en el archivo.</li>
+      <li>El total escrito del presupuesto frente a la suma de sus capítulos.</li>
+    </ul>
+    <p>Redondea como un programa de mediciones: el precio de cada partida y cada importe a céntimos, con los decimales
+      que el propio BC3 declara. Por eso el total sale igual que el que ves en tu programa y una diferencia de un
+      céntimo no se marca como error. Lo hemos comprobado con BC3 públicos: el proyecto de un colegio de la Junta de
+      Castilla y León hecho con Arquímedes da su presupuesto de ejecución material al céntimo, capítulo a capítulo, y
+      las más de 30.000 partidas descompuestas de la Base de la Construcción de Extremadura 2026, exportada con Presto,
+      recalculan al céntimo su precio.</p>
+
+    <h2>El Excel que descargas</h2>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Las tres hojas del Excel</caption>
+      <tbody>
+        <tr><th scope="row">Presupuesto</th><td>Capítulos y partidas con código, unidad, resumen, medición, precio e importe. Las filas con algo que revisar van en rojo, con el motivo en la última columna, y la tabla lleva filtros.</td></tr>
+        <tr><th scope="row">Revisar</th><td>La lista de todo lo que no cuadra, primero lo que cambia dinero.</td></tr>
+        <tr><th scope="row">Resumen</th><td>La ejecución material y, si escribiste los porcentajes, los gastos generales, el beneficio industrial, la ejecución por contrata, el IVA y el total.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Lo que no hace</h2>
+    <p>No cambia tu BC3 ni escribe nada en tu programa: solo lee y te da un Excel nuevo. No lee presupuestos en PDF ni
+      en Excel, y las líneas de medición con fórmula no se recalculan (se toma su total y se avisa). Los porcentajes
+      que guarda el archivo se enseñan, pero no se aplican si no los escribes, porque el IVA de una obra puede ser del
+      10 o del 21 % según el caso.</p>
+
+    <h2>Tu archivo no sale de tu ordenador</h2>
+    <p>La página lee el BC3 en tu navegador y prepara el Excel ahí mismo. No se envía a ningún servidor, no se guarda
+      en ningún sitio y desaparece al cerrar la pestaña. Por eso funciona igual con presupuestos que todavía no son
+      públicos. El tamaño máximo es de 25 MB, que da para una base de precios entera.</p>
+
+    <section class="cc-sigue" aria-labelledby="cc-sigue-t">
+      <h2 id="cc-sigue-t">Si cuadrar presupuestos te quita las tardes</h2>
+      <p>AutonomIA aprende cómo trabajas y te deja preparado lo que se repite en cada encargo: el borrador del
+        dictamen o del informe con tu estructura y tus frases, las fotos en su sitio y el presupuesto ya cuadrado, en
+        Word y en Excel, con lo dudoso señalado. Tú lo revisas y lo firmas. Puedes probarlo un mes sin contrato.</p>
+      <p><a class="boton boton-principal" href="aparejadores">Ver qué le prepara a un aparejador</a></p>
+      <p><a href="./#contacto">O cuéntanos a qué te dedicas</a></p>
+      
+    </section>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li>El formato FIEBDC-3, el estándar público de intercambio de bases de datos de la construcción que exportan
+        Presto, Arquímedes y los demás programas de mediciones.</li>
+      <li><a href="https://www.educa.jcyl.es/en/informacion/obras-equipamientos/obra-construccion-centro-educacion-infantil-primaria-barrio">Obra
+        del CEIP del barrio de Villimar (Burgos), Junta de Castilla y León</a>, con su BC3 y su proyecto publicados.</li>
+      <li><a href="https://www.juntaex.es/w/base-precios-construccion-2026">Base de Precios de la Construcción de
+        Extremadura 2026, Junta de Extremadura</a>, en BC3.</li>
+    </ul>
+    <p class="gu-pie">Comprobado el 10 de diciembre de 2026. Esta herramienta revisa que las cuentas del BC3 cuadren
+      consigo mismas; no revisa los precios de mercado ni el proyecto.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras calculadoras: <a href="calculadora-factura-autonomo">factura con IVA y retención</a>,
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito judicial</a> y
+        <a href="calculadora-valor-residual">valor residual estático</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

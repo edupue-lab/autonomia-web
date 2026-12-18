@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrón de sombras para CE3X desde la referencia catastral · AutonomIA</title>
+<meta name="description" content="Pon la referencia catastral y saca, fachada por fachada, los obstáculos remotos de CE3X por puntos (α1, α2, β1 y β2), con las alturas del LiDAR del IGN. Gratis y sin registro.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-patron-sombras-ce3x">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Patrón de sombras para CE3X desde la referencia catastral">
+<meta property="og:description" content="Los obstáculos remotos de cada fachada en el formato por puntos de CE3X, con el Catastro y el LiDAR del IGN.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-patron-sombras-ce3x">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="calculadora-sombras.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadora-sombras.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Patrón de sombras para CE3X desde la referencia catastral", "url": "https://www.autonomia-ia.es/calculadora-patron-sombras-ce3x",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Obstáculos remotos de cada fachada de un edificio en el formato por puntos de CE3X (α1, α2, β1 y β2), calculados con la huella del Catastro y las alturas del LiDAR del PNOA.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Patrón de sombras para CE3X", "item": "https://www.autonomia-ia.es/calculadora-patron-sombras-ce3x"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="aparejadores">Para técnicos</a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Patrón de sombras para CE3X desde la referencia catastral</h1>
+    <p>Si haces certificados energéticos, ya sabes lo que cuesta medir los obstáculos remotos de cada fachada. Escribe
+      la referencia catastral del edificio y te damos los planos de cada fachada en el formato por puntos de CE3X, con
+      α1, α2, β1 y β2, listos para copiarlos. Las alturas de los edificios de alrededor salen del vuelo LiDAR del
+      Instituto Geográfico Nacional y la planta del edificio, del Catastro.</p>
+  </div>
+
+  <form class="cc-calc cc-ancha cs-form" data-sombras data-api="https://pc-salon.tail9a0eeb.ts.net/autonomia/api/sombras-ce3x" action="#" novalidate>
+    <div class="cc-campos">
+      <div class="cc-campo">
+        <label for="cs-rc">Referencia catastral</label>
+        <input id="cs-rc" name="rc" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="30" placeholder="5629101YJ2752H" required>
+        <small>Los 14 primeros caracteres bastan. Si pegas los 20, también vale.</small>
+      </div>
+      <div class="cc-campo">
+        <label for="cs-altura">Altura del punto sobre la calle, en metros (si lo sabes)</label>
+        <input id="cs-altura" name="altura" type="text" inputmode="decimal" autocomplete="off" maxlength="6">
+        <small>Para una vivienda, la mitad de la altura de su planta. Si lo dejas en blanco, usamos la mitad de la altura del edificio.</small>
+      </div>
+      <p class="cs-trampa" aria-hidden="true"><label>No rellenes esto <input name="web" type="text" tabindex="-1" autocomplete="off"></label></p>
+    </div>
+    <div class="cc-acciones">
+      <button class="boton boton-principal" type="submit" data-calcular>Calcular las sombras</button>
+      <button class="boton boton-secundario" type="button" data-ejemplo="5629101YJ2752H">Probar con la Lonja de Valencia</button>
+    </div>
+    <p class="cc-estado" data-estado role="status" aria-live="polite"></p>
+    <noscript><p>La calculadora necesita JavaScript para pedir el cálculo y dibujar las fachadas.</p></noscript>
+  </form>
+
+  <section class="cs-resultado" data-resultado hidden aria-labelledby="cs-res-t">
+    <h2 id="cs-res-t" data-titulo>Las fachadas del edificio</h2>
+    <p data-resumen></p>
+    <div class="cs-cabeza">
+      <figure class="cs-plano">
+        <svg data-plano role="img" aria-label="Planta del edificio con sus fachadas numeradas y el norte arriba"></svg>
+        <figcaption>La planta del edificio según el Catastro, con el norte arriba. Los números son las fachadas que no son medianeras, y en gris quedan los edificios pegados.</figcaption>
+      </figure>
+      <div class="cs-acciones">
+        <button class="boton boton-secundario" type="button" data-copiar>Copiar todos los planos</button>
+        <button class="boton boton-secundario" type="button" data-csv>Descargar en CSV</button>
+        <p class="cc-estado" data-estado-res role="status" aria-live="polite"></p>
+        <ul class="cc-avisos" data-avisos></ul>
+      </div>
+    </div>
+    <div data-fachadas></div>
+    <p class="gu-pie" data-fuentes></p>
+  </section>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Cómo se pasa a CE3X</h2>
+    <p>En CE3X, el patrón de sombras de cada fachada se mete por puntos: cada fila es un plano que tapa el sol, con sus
+      dos extremos. El acimut α es el ángulo en horizontal respecto al sur, negativo hacia el este y positivo hacia el
+      oeste, y la elevación β es la altura angular del borde del obstáculo vista desde el centro de la fachada. Cada
+      plano que te damos va con α1 y α2 de izquierda a derecha, mirando desde la fachada hacia fuera, y con β1 y β2 en
+      esos mismos extremos. Los puntos de abajo, α3, α4, β3 y β4, los completa el programa, porque cada plano baja hasta
+      el suelo.</p>
+    <p>Cuando un plano cruza el norte, lo partimos en dos en el ±180°, porque CE3X no admite un plano que pase de 180°
+      a −180°. Junto a cada fachada sale también el error máximo: lo que se separa el perfil medido grado a grado de los
+      planos que te proponemos. Con un grado o dos de error, los planos siguen el perfil de cerca.</p>
+
+    <h2>De dónde salen los datos</h2>
+    <p>La planta del edificio y la de sus vecinos salen del Catastro, del mismo conjunto de datos de edificios que
+      publica para INSPIRE. Con ella sabemos qué lados son medianeras y hacia dónde mira cada fachada. Las alturas salen
+      del Modelo Digital de Superficies del Instituto Geográfico Nacional, una rejilla de 2,5 metros con la altura sobre el
+      suelo de lo construido y de la vegetación, sacada de la primera cobertura del vuelo LiDAR del PNOA, que se voló
+      entre 2009 y 2015 según la zona. A eso se suma el terreno, del modelo de 5 metros del mismo instituto. Miramos
+      200 metros alrededor de cada fachada, así que un monte lejano queda fuera del cálculo.</p>
+    <p>No guardamos la referencia que escribes ni nada tuyo. Para calcular, solo pedimos a los servicios públicos del
+      Catastro y del Instituto Geográfico Nacional la referencia y las coordenadas del edificio.</p>
+
+    <h2>Lo que conviene que revises tú</h2>
+    <ul>
+      <li>La altura del punto. Para un edificio entero, la mitad de su altura está bien. Si certificas una vivienda,
+        pon la mitad de la altura de su planta sobre la calle, porque desde un primero los edificios de enfrente tapan
+        mucho más que desde un séptimo.</li>
+      <li>Los edificios nuevos. Si en el Catastro hay un edificio que el vuelo no recoge, porque se construyó después o
+        porque está bajo rasante, te lo señalamos con su dirección en α y su distancia para que lo añadas a mano si
+        existe.</li>
+      <li>Los árboles. No los metemos en los planos, porque un árbol de hoja caduca no da la misma sombra en invierno.
+        Te decimos dónde asoman por encima de los edificios y lo decides tú.</li>
+      <li>Los patios estrechos y las calles muy estrechas. Con una rejilla de 2,5 metros, un patio de luces de pocos
+        metros no se ve bien, y te avisamos en esas fachadas para que las mires en la visita.</li>
+      <li>Los vuelos, balcones y cornisas del propio edificio no cuentan, porque en CE3X son sombras propias y no
+        obstáculos remotos.</li>
+    </ul>
+    <p>En el País Vasco y en Navarra el catastro es foral y esta calculadora todavía no lo lee. Tampoco hay datos de
+      alturas del Instituto Geográfico Nacional en las islas Canarias con este servicio.</p>
+
+    <section class="cc-sigue" aria-labelledby="cc-sigue-t">
+      <h2 id="cc-sigue-t">Si cada certificado te come la tarde</h2>
+      <p>AutonomIA la ha montado Eduardo Puebla. Aprende cómo trabajas y te deja preparado en tu ordenador lo que se repite en cada encargo: la ficha del Catastro, el croquis a escala con
+        sus superficies, el informe en tu estilo y este mismo patrón de sombras en un Excel, con una hoja por fachada.
+        Tú lo revisas y lo firmas. Puedes probarlo un mes, sin contrato.</p>
+      <p><a class="boton boton-principal" href="aparejadores">Ver qué le prepara a un técnico</a></p>
+      <p><a href="./#contacto">O cuéntanos cómo trabajas</a></p>
+      
+    </section>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-9176">Real Decreto 390/2021, de 1 de junio, por el que
+        se aprueba el procedimiento básico para la certificación de la eficiencia energética de los edificios</a>, en el
+        BOE.</li>
+      <li><a href="https://www.miteco.gob.es/es/energia/eficiencia/certificacion-energetica/documentos-reconocidos.html">Documentos
+        reconocidos para la certificación energética</a>, del Ministerio para la Transición Ecológica, donde se descarga
+        CE3X con su manual de usuario. El convenio de α y β es el del apartado de obstáculos remotos de ese manual.</li>
+      <li><a href="https://datos.gob.es/es/catalogo/e00125901-spaignmds-normalizado">Modelo Digital de Superficies
+        normalizado de edificación, primera cobertura, de 2,5 metros</a>, del Instituto Geográfico Nacional.</li>
+      <li><a href="https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml">Edificios del Catastro
+        para INSPIRE</a>, de la Dirección General del Catastro.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 18 de diciembre de 2026. El certificado lo firmas tú, así que revisa los planos
+      antes de meterlos en CE3X.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras calculadoras: <a href="calculadora-homogeneizacion-testigos">homogeneización de testigos</a>,
+        <a href="calculadora-depreciacion-ross-heidecke">depreciación de Ross-Heidecke</a>,
+        <a href="calculadora-valor-residual">valor residual estático</a>,
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito</a> y
+        <a href="calculadora-factura-autonomo">factura con IVA y retención</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

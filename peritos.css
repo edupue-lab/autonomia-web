@@ -22,6 +22,7 @@
 
 .pe-lista { margin-top: 1.75rem; }
 .pe-lista li { font-size: 1.1875rem; }
+.pe-lista li p { font-size: 1rem; line-height: 1.6; max-width: 62ch; margin: 0.5rem 0 0.25rem; }
 .pe-luego { margin-top: 2rem; max-width: 46rem; }
 .pe-sigue { margin-top: 1.5rem; }
 .pe-aviso-ia { margin-top: 1.5rem; max-width: 52ch; }

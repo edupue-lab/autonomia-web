@@ -5441,3 +5441,5 @@ h3, .paso-par h3, .garantias h3, .etapa h3 { text-wrap: balance; }
   .ejemplo-fila .archivo:hover, .ejemplo-mas:hover { text-decoration-thickness: 2px; }
 }
 @media (max-width: 47.99rem) { .acciones-oficio > .boton { width: 100%; } }
+
+[data-para][hidden] { display: none !important; }

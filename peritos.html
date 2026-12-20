@@ -25,8 +25,10 @@
 <link rel="stylesheet" href="v5/dossier.css?v=833">
 <link rel="stylesheet" href="v5/oficinas.css?v=833">
 <link rel="stylesheet" href="peritos.css?v=2276">
+<link rel="stylesheet" href="aterrizaje.css?v=2331">
 <script src="tema.js?v=833"></script>
 <script src="v5/tema-v5.js?v=585" defer></script>
+<script src="aterrizaje.js?v=2331" defer></script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [
  {"@type": "WebPage", "name": "Un ayudante para peritos judiciales", "url": "https://www.autonomia-ia.es/peritos", "inLanguage": "es-ES",
@@ -39,7 +41,7 @@
 ]}
 </script>
 </head>
-<body class="dossier-cuerpo oficinas-cuerpo peritos-cuerpo">
+<body class="dossier-cuerpo oficinas-cuerpo peritos-cuerpo aterrizaje">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <header class="cabecera">
@@ -49,8 +51,9 @@
       <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
       <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
     </a>
+    <a class="cabecera-contacto" href="#hoy">Qué preparamos</a>
     <a class="cabecera-contacto" href="#provision">Provisión de fondos</a>
-    <a class="cabecera-contacto" href="#contacto">Contacto</a>
+    <a class="boton boton-principal at-cabecera-descargar" href="descargar?desde=peritos">Descargar</a>
     <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
       <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
       <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -67,10 +70,17 @@
         <h1 id="pe-titulo">Un ayudante para peritos judiciales</h1>
         <p class="of-frase">Tú peritas. El papeleo de cada designación te lo dejamos preparado.</p>
         <p>AutonomIA aprende de cómo trabajas. Cuando un juzgado te designa, te prepara la ficha con los plazos, el escrito de aceptación con la provisión de fondos y el presupuesto de tu factura. Después, el borrador del informe con el estilo de tus propios Word y la minuta. Lo revisas, lo presentas y lo firmas tú.</p>
-        <p class="of-acciones">
-          <a class="boton boton-principal" href="calculadora-provision-fondos-perito">Calcular mi provisión de fondos</a>
-          <a class="boton boton-secundario" href="#hoy">Qué te dejamos preparado</a>
-        </p>
+        <div class="at-descarga">
+          <a class="boton boton-principal" href="descargar?desde=peritos">Descargar AutonomIA para Windows</a>
+          <p class="at-descarga-nota">Se baja al momento el instalador de la Microsoft Store, gratis y sin tarjeta. Una vez instalada, no mira nada de tu ordenador hasta que la unimos a tu cuenta. Si prefieres, <a href="descargar?desde=peritos&amp;via=tienda">mira antes su ficha en la Store</a>.</p>
+        </div>
+        <div class="at-movil">
+          <p class="at-descarga-nota">¿Lo estás leyendo en el móvil? La app va en el ordenador, así que mándate esta página y ábrela allí cuando vuelvas al despacho.</p>
+          <button class="boton boton-secundario" type="button" data-al-ordenador hidden>Mandármela al ordenador</button>
+          <p class="at-descarga-nota" data-al-ordenador-aviso role="status"></p>
+        </div>
+        <p class="at-antes"><a href="calculadora-provision-fondos-perito">Antes, calcula tu provisión de fondos</a>, gratis y sin dejarnos ningún dato.</p>
+
       </div>
       <figure class="pe-hoja">
         <p class="pe-hoja-t">Provisión de fondos de un peritaje</p>
@@ -148,14 +158,23 @@
     </div>
   </section>
 
-  <section class="seccion seccion-pestana of-c1 of-px-6 capitulo-final" id="contacto" data-pestana="Contacto" aria-labelledby="contacto-t">
+  <section class="seccion seccion-pestana of-c1 of-px-6 capitulo-final" id="contacto" data-pestana="Empezar" aria-labelledby="contacto-t">
     <div class="ancho of-hoja">
       <h2 id="contacto-t">Cómo se empieza</h2>
-      <p class="of-entrada">Cuéntanos por escrito a qué te dedicas y qué papeleo te quita más tiempo. El equipo te contestará también por escrito, sin llamadas.</p>
-      <p><strong>Si encaja, empiezas con un mes de prueba, sin contrato.</strong> Para empezar nos basta un informe tuyo ya entregado, con los datos de las partes tapados.</p>
+      <ol class="at-que-pasa">
+        <li>Pulsas «Descargar AutonomIA para Windows» y se baja el instalador de la Microsoft Store, que ocupa menos de 1 MB. Lo abres y la app se instala sola, gratis y sin tarjeta.</li>
+        <li>Al abrirla, te dice cómo pedirnos tu cuenta. Te la preparamos y te mandamos un enlace para unir tu ordenador, con las carpetas que tú digas. Si ese día hay cola, te guardamos el sitio por orden de llegada y te avisamos cuando te toque.</li>
+        <li>Tu mes de prueba, sin contrato y sin permanencia, empieza el día en que descargas la app por primera vez en tu ordenador, no antes, y si te toca esperar turno, empieza cuando acaba la espera. Para el primer encargo nos basta un informe tuyo ya entregado, con los datos de las partes tapados.</li>
+      </ol>
       <p class="empezar-frase" data-sube><strong>El primer mes es de prueba y cuesta 22 €, sin permanencia.</strong> Después son 99 € al mes, y te das de baja cuando quieras.</p>
-      <p>El mes de prueba empieza a contar el día en que descargas la app por primera vez en tu ordenador.</p>
-      <p class="pe-sigue"><a class="boton boton-principal" href="./#contacto">Cuéntanos a qué te dedicas</a></p>
+      <div class="at-descarga at-final-descarga">
+        <a class="boton boton-principal" href="descargar?desde=peritos">Descargar AutonomIA para Windows</a>
+        <p class="at-descarga-nota">Para Windows 10 o más nuevo. También puedes <a href="descargar?desde=peritos&amp;via=tienda">ver su ficha en la Microsoft Store</a>.</p>
+      </div>
+      <div class="at-otra-via">
+        <h3>¿Prefieres preguntarnos antes?</h3>
+        <p>Si te hemos escrito, contesta a ese mismo correo o escríbenos a la dirección que venía en la carta, y te respondemos por escrito, sin llamadas.</p>
+      </div>
       <p class="dossier-nota pe-aviso-ia">AutonomIA funciona con inteligencia artificial (Claude, de Anthropic). Lo que prepara es un borrador y nada se presenta ni se firma sin ti.</p>
     </div>
   </section>

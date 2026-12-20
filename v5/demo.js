@@ -160,8 +160,11 @@
   demo.classList.add("activa");
   pestanas[0].parentNode.hidden = false;
   mandos.hidden = false;
-  bandejas.forEach(function (b, j) { b.hidden = j !== 0; });
-  abrir(correoDe(bandejas[0].querySelector(".demo-mensaje")), false);
+  var suyo = document.getElementById("demo-p-" + (document.documentElement.getAttribute("data-visitante") || ""));
+  oficio = Math.max(0, pestanas.indexOf(suyo));
+  pestanas.forEach(function (p, j) { p.setAttribute("aria-selected", j === oficio ? "true" : "false"); p.tabIndex = j === oficio ? 0 : -1; });
+  bandejas.forEach(function (b, j) { b.hidden = j !== oficio; });
+  abrir(correoDe(bandejas[oficio].querySelector(".demo-mensaje")), false);
   if (quieto) { paso = total; fin = true; pintar(false); }
 
   function reserva(grupo) {

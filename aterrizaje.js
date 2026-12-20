@@ -1,5 +1,25 @@
 (function (d, w) {
   "use strict";
+  [].forEach.call(d.querySelectorAll("[data-al-ordenador]"), function (boton) {
+    var canon = d.querySelector('link[rel="canonical"]');
+    var url = canon ? canon.href : w.location.href.split(/[?#]/)[0];
+    var aviso = boton.parentNode.querySelector("[data-al-ordenador-aviso]");
+    var puedeCompartir = !!w.navigator.share;
+    var puedeCopiar = !!(w.navigator.clipboard && w.navigator.clipboard.writeText);
+    if (!puedeCompartir && !puedeCopiar) return;
+    boton.hidden = false;
+    function decir(t) { if (aviso) aviso.textContent = t; }
+    boton.addEventListener("click", function () {
+      if (puedeCompartir) {
+        w.navigator.share({ title: d.title, text: "Para abrirla en el ordenador:", url: url }).catch(function () {});
+        return;
+      }
+      w.navigator.clipboard.writeText(url).then(function () {
+        decir("Enlace copiado. Pégatelo en un correo o en un WhatsApp y ábrelo en el ordenador.");
+      }, function () { decir("No se ha podido copiar. La dirección es " + url); });
+    });
+  });
+
   if (!("IntersectionObserver" in w) || !w.matchMedia) return;
   var raiz = d.documentElement;
   var quieto = false;

@@ -14,6 +14,10 @@
 .at-antes { margin: 1.25rem 0 0; font-size: var(--s-texto); }
 .at-movil { display: none; }
 @media (max-width: 48rem) and (hover: none) { .at-movil { display: block; } }
+.at-movil .boton { margin-top: 0.75rem; min-height: 48px; }
+.at-movil [data-al-ordenador-aviso] { margin: 0.5rem 0 0; }
+.at-movil [data-al-ordenador-aviso]:empty { display: none; }
+.at-descarga-nota a { color: inherit; text-underline-offset: 0.18em; }
 
 .at-trabajo { margin: 0; }
 .at-trabajo img { display: block; width: 100%; height: auto; background: var(--hoja); }

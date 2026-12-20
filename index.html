@@ -6,11 +6,11 @@
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AutonomIA · Aprende de cómo trabajas para trabajar para ti</title>
-<meta name="description" content="AutonomIA aprende de cómo trabajas para trabajar para ti. Le pides las tareas de tu trabajo y te las hace, desde tus tasaciones hasta tus informes, tus presupuestos o tus facturas, tal y como las harías tú. Para tasadores, peritos, arquitectos y arquitectos técnicos.">
+<meta name="description" content="AutonomIA aprende de cómo trabajas para trabajar para ti. Le pides las tareas de tu trabajo y te las hace, desde tus informes hasta tus presupuestos o tus facturas, tal y como las harías tú. Para arquitectos técnicos, gestorías, peritos, tasadores y cualquier profesional que trabaje por su cuenta.">
 <meta name="theme-color" content="#fafaf8">
 <meta name="color-scheme" content="only light">
 <meta property="og:title" content="AutonomIA aprende de cómo trabajas para trabajar para ti">
-<meta property="og:description" content="Le pides las tareas de tu trabajo y te las hace, desde tus tasaciones hasta tus informes, tus presupuestos o tus facturas, tal y como las harías tú.">
+<meta property="og:description" content="Le pides las tareas de tu trabajo y te las hace, desde tus informes hasta tus presupuestos o tus facturas, tal y como las harías tú.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:url" content="https://www.autonomia-ia.es/">
@@ -26,13 +26,14 @@
 <link rel="preload" href="fuentes/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="marca/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="marca/marca.css">
-<link rel="stylesheet" href="v5/hojas.css?v=819d872bdf04">
+<link rel="stylesheet" href="v5/hojas.css?v=b0dd882bc469">
 <script src="tema.js"></script>
 <script src="v5/tema-v5.js?v=585" defer></script>
 <script src="v5/movimiento.js?v=660"></script>
 <script src="v5/motor.js?v=660"></script>
 <script src="v5/v5.js?v=1505" defer></script>
-<script src="v5/demo.js?v=901" defer></script>
+<script src="v5/oficio-visitante.js?v=2313" defer></script>
+<script src="v5/demo.js?v=2313" defer></script>
 <script src="v5/ilustra.js?v=585" defer></script>
 <script src="v5/escenas.js?v=468" defer></script>
 <script src="v5/acompanante.js?v=v5a" defer></script>
@@ -71,7 +72,7 @@
     <div class="ancho escena-fija portada-historia" data-escena="e1" data-rango="contain">
     <div class="historia-cabeza portada-cabeza">
       <h1 class="portada-titulo">AutonomIA aprende de cómo trabajas para trabajar para&nbsp;ti</h1>
-      <p class="portada-frase">Con tu permiso entra en tu ordenador, mira cómo haces las tasaciones, los informes o las facturas, y te los hace como los harías tú.</p>
+      <p class="portada-frase">Con tu permiso entra en tu ordenador, mira cómo haces los informes, los presupuestos o las facturas, y te los hace como los harías tú.</p>
       
       
       <div class="acciones acciones-oficio">
@@ -83,15 +84,15 @@
               <li>
                 <span class="tipo">PDF</span>
                 <span class="ejemplo-fila">
-                  <a class="archivo" href="ejemplos/AutonomIA-ejemplo-informe-y-minuta.pdf" download>Tasadores y peritos: un informe de valoración y una minuta</a>
-                  <a class="ejemplo-mas" href="tasadores">Lo que hace para tasadores</a>
+                  <a class="archivo" href="ejemplos/AutonomIA-ejemplo-patologias-presupuesto.pdf" download>Aparejadores, arquitectos técnicos e ingenieros técnicos: un dictamen de patologías con su presupuesto</a>
+                  <a class="ejemplo-mas" href="aparejadores">Lo que hace para técnicos de la edificación</a>
                 </span>
               </li>
               <li>
                 <span class="tipo">PDF</span>
                 <span class="ejemplo-fila">
-                  <a class="archivo" href="ejemplos/AutonomIA-ejemplo-patologias-presupuesto.pdf" download>Aparejadores, arquitectos técnicos e ingenieros técnicos: un dictamen de patologías con su presupuesto</a>
-                  <a class="ejemplo-mas" href="aparejadores">Lo que hace para técnicos de la edificación</a>
+                  <a class="archivo" href="ejemplos/AutonomIA-ejemplo-informe-y-minuta.pdf" download>Tasadores y peritos: un informe de valoración y una minuta</a>
+                  <a class="ejemplo-mas" href="tasadores">Lo que hace para tasadores</a>
                 </span>
               </li>
             </ul>
@@ -175,9 +176,9 @@
             <p class="delantera-explica">Esto es lo que te encuentras en tu ordenador al empezar el día.</p>
             <figure class="entregas">
               <ul class="entregas-lista" data-ui aria-label="Archivos de ejemplo en la carpeta de entregas">
-                <li><span class="tipo">Word</span><span class="archivo">Borrador del informe de valoración</span></li>
-                <li><span class="tipo">Excel</span><span class="archivo">Tus testigos, en tu Excel, con su enlace</span></li>
-                <li><span class="tipo">PDF</span><span class="archivo">Nota simple comparada con el Catastro</span></li>
+                <li><span class="tipo">Word</span><span class="archivo" data-variantes><span data-para="defecto">Borrador del informe, con tu estilo</span><span data-para="tecnico" hidden>Borrador del informe de patologías</span><span data-para="perito" hidden>Borrador del dictamen</span><span data-para="tasador" hidden>Borrador del informe de valoración</span></span></li>
+                <li><span class="tipo">Excel</span><span class="archivo" data-variantes><span data-para="defecto">Tus gastos del mes, en tu Excel</span><span data-para="tecnico" hidden>Presupuesto de la reparación, en tu Excel</span><span data-para="perito" hidden>Provisión de fondos, con sus cuentas</span><span data-para="tasador" hidden>Tus testigos, en tu Excel, con su enlace</span></span></li>
+                <li><span class="tipo">PDF</span><span class="archivo" data-variantes><span data-para="defecto">Presupuesto para un cliente nuevo</span><span data-para="tecnico" hidden>Ficha del Catastro del edificio</span><span data-para="perito" hidden>Ficha de la designación, leída del PDF</span><span data-para="tasador" hidden>Nota simple comparada con el Catastro</span></span></li>
                 <li><span class="tipo">Nota</span><span class="archivo">Plazos de esta semana</span></li>
               </ul>
               <figcaption>Los archivos son un ejemplo con datos inventados.</figcaption>
@@ -254,10 +255,10 @@
 
       <div class="demo-elige">
         <div class="demo-pestanas" role="tablist" aria-label="Elige tu oficio" hidden>
-          <button type="button" role="tab" id="demo-p-tasador" aria-controls="demo-b-tasador" aria-selected="true">Tasador</button>
-          <button type="button" role="tab" id="demo-p-perito" aria-controls="demo-b-perito" aria-selected="false" tabindex="-1">Perito</button>
-          <button type="button" role="tab" id="demo-p-arquitecto" aria-controls="demo-b-arquitecto" aria-selected="false" tabindex="-1">Arquitecto</button>
+          <button type="button" role="tab" id="demo-p-arquitecto" aria-controls="demo-b-arquitecto" aria-selected="true">Arquitecto</button>
           <button type="button" role="tab" id="demo-p-tecnico" aria-controls="demo-b-tecnico" aria-selected="false" tabindex="-1">Arquitecto técnico</button>
+          <button type="button" role="tab" id="demo-p-perito" aria-controls="demo-b-perito" aria-selected="false" tabindex="-1">Perito</button>
+          <button type="button" role="tab" id="demo-p-tasador" aria-controls="demo-b-tasador" aria-selected="false" tabindex="-1">Tasador</button>
         </div>
 
         <div class="demo-bandeja" id="demo-b-tasador" role="tabpanel" aria-labelledby="demo-p-tasador" hidden>
@@ -1234,14 +1235,18 @@
             <p>Mira tus informes, tus hojas de Excel y tus plantillas para hacer las cosas como las haces tú. Al principio le enseñas, como a cualquier persona que empieza contigo.</p>
           </div>
           <figure class="panel-charla">
-            <div class="charla" data-ui aria-label="Ejemplo de una corrección">
-              <p class="burbuja burbuja-tu"><span class="quien">Tú</span>Los testigos, solo de los últimos doce meses y con la superficie construida, por favor.</p>
-              <p class="burbuja burbuja-ia"><span class="quien">AutonomIA</span>Entendido. A partir de ahora te los saco siempre así.</p>
+            <div class="charla" data-ui aria-label="Ejemplo de una corrección" data-variantes>
+              <p class="burbuja burbuja-tu" data-para="defecto perito"><span class="quien">Tú</span>Los presupuestos, válidos durante un mes y con la forma de pago al final, por favor.</p>
+              <p class="burbuja burbuja-ia" data-para="defecto perito"><span class="quien">AutonomIA</span>Entendido. A partir de ahora te los preparo siempre así.</p>
+              <p class="burbuja burbuja-tu" data-para="tecnico" hidden><span class="quien">Tú</span>Las fotos del informe, numeradas y cada una con su pie, por favor.</p>
+              <p class="burbuja burbuja-ia" data-para="tecnico" hidden><span class="quien">AutonomIA</span>Entendido. A partir de ahora te las pongo siempre así.</p>
+              <p class="burbuja burbuja-tu" data-para="tasador" hidden><span class="quien">Tú</span>Los testigos, solo de los últimos doce meses y con la superficie construida, por favor.</p>
+              <p class="burbuja burbuja-ia" data-para="tasador" hidden><span class="quien">AutonomIA</span>Entendido. A partir de ahora te los saco siempre así.</p>
             </div>
           </figure>
           <div class="panel-bloque">
             <h3>Llega enseñada para tu oficio</h3>
-            <p>Desde el primer día sabe hacer lo de tu oficio, como sacar la ficha del Catastro, ordenar tus testigos o preparar una factura, y después aprende cómo lo haces tú. Tus datos no se comparten: tus clientes, tus cifras y tus documentos son solo tuyos.</p>
+            <p data-variantes><span data-para="defecto">Desde el primer día sabe hacer lo de tu oficio, como preparar una factura, pasar a limpio unas notas o pasar los datos de un PDF a tu Excel, y después aprende cómo lo haces tú.</span><span data-para="tecnico" hidden>Desde el primer día sabe hacer lo de tu oficio, como sacar la ficha del Catastro, pasar a escala el croquis de la visita o cuadrar el presupuesto de la reparación, y después aprende cómo lo haces tú.</span><span data-para="perito" hidden>Desde el primer día sabe hacer lo de tu oficio, como preparar la provisión de fondos, la minuta o el borrador del dictamen, y después aprende cómo lo haces tú.</span><span data-para="tasador" hidden>Desde el primer día sabe hacer lo de tu oficio, como sacar la ficha del Catastro, ordenar tus testigos o preparar una factura, y después aprende cómo lo haces tú.</span> Tus datos no se comparten: tus clientes, tus cifras y tus documentos son solo tuyos.</p>
           </div>
           <div class="panel-bloque">
             <h3>Tu página, con tu propia IA</h3>
@@ -1403,8 +1408,8 @@
     <div class="ancho">
       <div class="escena-fija dia-historia" data-escena="e7" data-rango="contain">
       <div class="historia-cabeza dia-cabeza">
-        <h2 data-sube>Un martes de&nbsp;un tasador</h2>
-        <p data-sube>Mientras él duerme, Manila termina el trabajo del día, y por la mañana se lo encuentra hecho.</p>
+        <h2 data-sube data-variantes><span data-para="defecto">Un martes cualquiera</span><span data-para="tecnico" hidden>Un martes de&nbsp;un arquitecto técnico</span><span data-para="tasador" hidden>Un martes de&nbsp;un tasador</span></h2>
+        <p data-sube data-variantes><span data-para="defecto">Mientras duermes, Manila termina el trabajo del día, y por la mañana te lo encuentras hecho.</span><span data-para="tecnico tasador" hidden>Mientras él duerme, Manila termina el trabajo del día, y por la mañana se lo encuentra hecho.</span></p>
         <div class="dia-interruptor" role="group" aria-label="Qué día quieres ver" hidden data-sube>
           <button type="button" class="dia-modo" data-modo="antes" aria-pressed="false">Antes</button>
           <button type="button" class="dia-modo" data-modo="ahora" aria-pressed="true">Con AutonomIA</button>
@@ -1536,11 +1541,25 @@
               <span class="hora-cuando">7:30</span>
               <span class="hora-textos">
                 <span class="antes"><span class="oculto-sin-js">Antes: </span>Abres el correo y apuntas a mano el encargo nuevo.</span>
-                <span class="ahora"><span class="oculto-sin-js">Con AutonomIA: </span>El encargo ya está leído y la nota simple, comparada con el Catastro.</span>
+                <span class="ahora" data-variantes><span class="oculto-sin-js">Con AutonomIA: </span><span data-para="defecto">El encargo ya está leído y sus papeles, guardados en su carpeta.</span><span data-para="tecnico" hidden>El encargo ya está leído y la ficha del Catastro del edificio, en su carpeta.</span><span data-para="tasador" hidden>El encargo ya está leído y la nota simple, comparada con el Catastro.</span></span>
               </span>
             </button>
-            <div class="vista" id="vista-1">
-              <div class="ui-correo" data-ui aria-hidden="true">
+            <div class="vista" id="vista-1" data-variantes>
+              <div class="ui-correo" data-ui aria-hidden="true" data-para="defecto">
+                <p class="ui-correo-de">Marta Ruiz</p>
+                <p class="ui-correo-asunto">Te paso los papeles de lo que hablamos</p>
+                <p class="ui-etiqueta">Leído por AutonomIA</p>
+                <p class="ui-adjunto">Tres PDF guardados en la carpeta de Marta Ruiz</p>
+                <p class="ui-aviso">Falta la segunda página del contrato: te dejo preparado el correo para pedírsela.</p>
+              </div>
+              <div class="ui-correo" data-ui aria-hidden="true" data-para="tecnico" hidden>
+                <p class="ui-correo-de">Administración de fincas Duero</p>
+                <p class="ui-correo-asunto">Humedades en el portal de calle Mayor 14: ¿nos hacéis un informe?</p>
+                <p class="ui-etiqueta">Leído por AutonomIA</p>
+                <p class="ui-adjunto">Ficha del Catastro: edificio de 1978 con doce viviendas</p>
+                <p class="ui-aviso">Piden también el presupuesto de la reparación.</p>
+              </div>
+              <div class="ui-correo" data-ui aria-hidden="true" data-para="tasador" hidden>
                 <p class="ui-correo-de">Gestión de tasaciones</p>
                 <p class="ui-correo-asunto">Nuevo encargo: vivienda en calle Mayor 14, 3.º B, Valladolid</p>
                 <p class="ui-etiqueta">Leído por AutonomIA</p>
@@ -1553,12 +1572,26 @@
             <button type="button" class="hora-boton" aria-controls="vista-2">
               <span class="hora-cuando">9:00</span>
               <span class="hora-textos">
-                <span class="antes"><span class="oculto-sin-js">Antes: </span>Antes de salir, buscas los datos del Catastro para la visita.</span>
-                <span class="ahora"><span class="oculto-sin-js">Con AutonomIA: </span>Llevas en el móvil la hoja de la visita con lo que tienes que comprobar.</span>
+                <span class="antes" data-variantes><span class="oculto-sin-js">Antes: </span><span data-para="defecto">Antes de la reunión, buscas en tus carpetas lo que tienes de ese cliente.</span><span data-para="tecnico" hidden>Antes de salir, apuntas a mano lo que tienes que mirar en la visita.</span><span data-para="tasador" hidden>Antes de salir, buscas los datos del Catastro para la visita.</span></span>
+                <span class="ahora" data-variantes><span class="oculto-sin-js">Con AutonomIA: </span><span data-para="defecto">Llevas en el móvil una hoja con lo que tienes que preguntar y lo que falta.</span><span data-para="tecnico tasador" hidden>Llevas en el móvil la hoja de la visita con lo que tienes que comprobar.</span></span>
               </span>
             </button>
-            <div class="vista" id="vista-2">
-              <div class="ui-visita" data-ui aria-hidden="true">
+            <div class="vista" id="vista-2" data-variantes>
+              <div class="ui-visita" data-ui aria-hidden="true" data-para="defecto">
+                <p class="ui-visita-titulo">Reunión con Marta Ruiz, a las 10:00</p>
+                <p class="ui-casilla">Llevarle el presupuesto de octubre</p>
+                <p class="ui-casilla">Pedirle la segunda página del contrato</p>
+                <p class="ui-casilla">Preguntar la fecha de entrega</p>
+                <p class="ui-casilla">Lo que se habló en la última reunión, resumido</p>
+              </div>
+              <div class="ui-visita" data-ui aria-hidden="true" data-para="tecnico" hidden>
+                <p class="ui-visita-titulo">Visita: calle Mayor 14, portal</p>
+                <p class="ui-casilla">Fotos numeradas de cada mancha</p>
+                <p class="ui-casilla">Mirar la bajante del patio</p>
+                <p class="ui-casilla">Año de construcción: 1978, según el Catastro</p>
+                <p class="ui-casilla">Preguntar desde cuándo salen las manchas</p>
+              </div>
+              <div class="ui-visita" data-ui aria-hidden="true" data-para="tasador" hidden>
                 <p class="ui-visita-titulo">Visita: calle Mayor 14, 3.º B</p>
                 <p class="ui-casilla">Medir la superficie construida</p>
                 <p class="ui-casilla">Año de construcción: 1978, según el Catastro</p>
@@ -1571,12 +1604,36 @@
             <button type="button" class="hora-boton" aria-controls="vista-3">
               <span class="hora-cuando">12:00</span>
               <span class="hora-textos">
-                <span class="antes"><span class="oculto-sin-js">Antes: </span>Tienes testigos en tu base, en tus notas y en PDF de anuncios, y los pasas uno a uno a tu Excel.</span>
-                <span class="ahora"><span class="oculto-sin-js">Con AutonomIA: </span>Tus testigos ya están en tu Excel, cada uno con su enlace y su fecha, y tú eliges cuáles valen.</span>
+                <span class="antes" data-variantes><span class="oculto-sin-js">Antes: </span><span data-para="defecto">Tienes datos en correos, en notas y en PDF, y los pasas uno a uno a tu Excel.</span><span data-para="tecnico" hidden>Montas a mano en tu Excel el presupuesto de la reparación, partida a partida.</span><span data-para="tasador" hidden>Tienes testigos en tu base, en tus notas y en PDF de anuncios, y los pasas uno a uno a tu Excel.</span></span>
+                <span class="ahora" data-variantes><span class="oculto-sin-js">Con AutonomIA: </span><span data-para="defecto">Los datos ya están en tu Excel, cada uno con el documento del que sale, y tú revisas lo que no cuadra.</span><span data-para="tecnico" hidden>El presupuesto ya está en tu Excel, cada partida por su medición, y las que no cuadran van marcadas.</span><span data-para="tasador" hidden>Tus testigos ya están en tu Excel, cada uno con su enlace y su fecha, y tú eliges cuáles valen.</span></span>
               </span>
             </button>
-            <div class="vista" id="vista-3">
-              <div class="ui-excel" data-ui aria-hidden="true">
+            <div class="vista" id="vista-3" data-variantes>
+              <div class="ui-excel" data-ui aria-hidden="true" data-para="defecto">
+                <p class="ui-excel-titulo">Gastos de noviembre.xlsx</p>
+                <table>
+                  <thead><tr><th>Concepto</th><th>Fecha</th><th>Importe</th><th>Cuadra</th></tr></thead>
+                  <tbody>
+                    <tr><td>Factura de la luz</td><td>04/11</td><td>68,40</td><td class="ui-si">Sí</td></tr>
+                    <tr><td>Gasoil</td><td>11/11</td><td>55,00</td><td class="ui-si">Sí</td></tr>
+                    <tr><td>Material de oficina</td><td>18/11</td><td>23,95</td><td>No</td></tr>
+                    <tr><td>Teléfono</td><td>25/11</td><td>39,90</td><td class="ui-si">Sí</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="ui-excel" data-ui aria-hidden="true" data-para="tecnico" hidden>
+                <p class="ui-excel-titulo">Presupuesto calle Mayor 14.xlsx</p>
+                <table>
+                  <thead><tr><th>Partida</th><th>Ud.</th><th>Importe</th><th>Cuadra</th></tr></thead>
+                  <tbody>
+                    <tr><td>Picado de revestimiento</td><td>m²</td><td>640</td><td class="ui-si">Sí</td></tr>
+                    <tr><td>Impermeabilización del muro</td><td>m²</td><td>1.920</td><td class="ui-si">Sí</td></tr>
+                    <tr><td>Cambio de la bajante</td><td>m</td><td>780</td><td>No</td></tr>
+                    <tr><td>Enfoscado y pintura</td><td>m²</td><td>1.150</td><td class="ui-si">Sí</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="ui-excel" data-ui aria-hidden="true" data-para="tasador" hidden>
                 <p class="ui-excel-titulo">Testigos de calle Mayor.xlsx</p>
                 <table>
                   <thead><tr><th>Testigo</th><th>m²</th><th>Planta</th><th>Vale</th></tr></thead>
@@ -1598,8 +1655,20 @@
                 <span class="ahora"><span class="oculto-sin-js">Con AutonomIA: </span>Revisas el borrador, que ya está redactado como lo redactas tú, con las fotos ordenadas.</span>
               </span>
             </button>
-            <div class="vista" id="vista-4">
-              <div class="ui-word" data-ui aria-hidden="true">
+            <div class="vista" id="vista-4" data-variantes>
+              <div class="ui-word" data-ui aria-hidden="true" data-para="defecto">
+                <p class="ui-word-titulo">Borrador del informe para Marta Ruiz</p>
+                <p>El 12 de noviembre se revisó con la clienta cómo va el encargo y quedaron pendientes dos documentos.</p>
+                <p>Se acordó entregar el trabajo terminado antes del 30 de noviembre.</p>
+                <p class="ui-word-fotos">Anexos ordenados: contrato, presupuesto y notas de la reunión</p>
+              </div>
+              <div class="ui-word" data-ui aria-hidden="true" data-para="tecnico" hidden>
+                <p class="ui-word-titulo">Borrador del informe de patologías</p>
+                <p>Las manchas del portal se deben a la humedad que sube por el arranque del muro, sin daños estructurales a la vista.</p>
+                <p>Se propone impermeabilizar el muro y cambiar la bajante del patio, según el presupuesto adjunto.</p>
+                <p class="ui-word-fotos">Fotos numeradas: fachada, portal, muro y bajante</p>
+              </div>
+              <div class="ui-word" data-ui aria-hidden="true" data-para="tasador" hidden>
                 <p class="ui-word-titulo">Borrador del informe de valoración</p>
                 <p>La vivienda se encuentra en la tercera planta de un edificio residencial construido en 1978, en el centro de Valladolid.</p>
                 <p>Se ha comprobado en la visita que la superficie construida es de 88 m², la que figura en el Catastro.</p>
@@ -1618,7 +1687,7 @@
             <div class="vista" id="vista-5">
               <div class="ui-respuesta" data-ui aria-hidden="true">
                 <p class="ui-correo-de">Para: Lucía, particular</p>
-                <p>Buenas tardes, Lucía. Le adjunto el presupuesto para la tasación de su piso y le propongo hacer la visita el jueves o el viernes por la mañana.</p>
+                <p data-variantes><span data-para="defecto">Buenas tardes, Lucía. Le adjunto el presupuesto que me pidió y le propongo que lo veamos el jueves o el viernes por la mañana.</span><span data-para="tecnico" hidden>Buenas tardes, Lucía. Le adjunto el presupuesto del certificado energético de su piso y le propongo hacer la visita el jueves o el viernes por la mañana.</span><span data-para="tasador" hidden>Buenas tardes, Lucía. Le adjunto el presupuesto para la tasación de su piso y le propongo hacer la visita el jueves o el viernes por la mañana.</span></p>
                 <p class="ui-respuesta-pie"><span class="ui-boton-enviar">Enviar</span><span>Lo envías tú</span></p>
               </div>
             </div>
@@ -1627,14 +1696,14 @@
         <div class="vista-antes" aria-hidden="true">
           <div class="ui-libreta" data-ui>
             <p class="ui-libreta-titulo">Martes</p>
-            <p data-linea>Apuntar el encargo de calle Mayor</p>
-            <p data-linea>Sacar los datos del Catastro</p>
-            <p data-linea>Ordenar tus testigos en el Excel</p>
+            <p data-linea data-variantes><span data-para="defecto">Apuntar el encargo de Marta Ruiz</span><span data-para="tecnico" hidden>Apuntar el encargo del portal</span><span data-para="tasador" hidden>Apuntar el encargo de calle Mayor</span></p>
+            <p data-linea data-variantes><span data-para="defecto">Preparar la reunión</span><span data-para="tecnico" hidden>Preparar la visita de calle Mayor</span><span data-para="tasador" hidden>Sacar los datos del Catastro</span></p>
+            <p data-linea data-variantes><span data-para="defecto">Pasar los gastos al Excel</span><span data-para="tecnico" hidden>Cuadrar el presupuesto</span><span data-para="tasador" hidden>Ordenar tus testigos en el Excel</span></p>
             <p data-linea>Empezar el informe</p>
             <p data-linea>Facturas y presupuesto de Lucía</p>
           </div>
         </div>
-        <p class="pie-nota boli-pie">Toca cada hora para ver qué te encuentras hecho. Es un día cualquiera, con las tareas que ya hace hoy con un tasador.</p>
+        <p class="pie-nota boli-pie" data-variantes><span data-para="defecto">Toca cada hora para ver qué te encuentras hecho. Es un día de ejemplo: en tu página, el tuyo sale de tus propias tareas.</span><span data-para="tecnico" hidden>Toca cada hora para ver qué te encuentras hecho. Es un día de ejemplo, con trabajos de un técnico de la edificación.</span><span data-para="tasador" hidden>Toca cada hora para ver qué te encuentras hecho. Es un día cualquiera, con las tareas que ya hace hoy con un tasador.</span></p>
         <p class="saber-dossier"><a href="v5/dossier.html#que-es">Todo está explicado con más calma en el dossier.</a></p>
         </details>
       </div>
@@ -2105,7 +2174,7 @@
           </div>
           <div class="campo">
             <label for="f-actividad">¿A qué te dedicas? <span class="opcional">(opcional)</span></label>
-            <input id="f-actividad" name="actividad" type="text" maxlength="120" placeholder="Por ejemplo, tasador">
+            <input id="f-actividad" name="actividad" type="text" maxlength="120" placeholder="Por ejemplo, gestoría, perito o arquitecto técnico" data-placeholder-tecnico="Por ejemplo, arquitecto técnico" data-placeholder-perito="Por ejemplo, perito judicial" data-placeholder-tasador="Por ejemplo, tasador">
           </div>
           <div class="campo">
             <label for="f-mensaje">¿Qué te quita más tiempo? <span class="opcional">(opcional)</span></label>
@@ -2171,7 +2240,7 @@
     <div class="pie-fila">
       <p>© 2026 AutonomIA, de Eduardo Puebla Gallego. Hecho en España.</p>
       <p><button class="pie-movimiento" type="button" data-movimiento hidden>Menos movimiento</button></p>
-      <p class="pie-oficios"><a href="tasadores">Para tasadores</a> · <a href="peritos">Para peritos judiciales</a> · <a href="aparejadores">Para aparejadores</a></p>
+      <p class="pie-oficios"><a href="aparejadores">Para aparejadores</a> · <a href="peritos">Para peritos judiciales</a> · <a href="tasadores">Para tasadores</a></p>
       <p><a href="privacidad.html">Política de privacidad</a></p>
     </div>
   </div>

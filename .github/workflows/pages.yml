@@ -1,0 +1,38 @@
+name: Publicar la web
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Datos del titular
+        env:
+          TITULAR_NIF: ${{ secrets.TITULAR_NIF }}
+          TITULAR_DOMICILIO: ${{ secrets.TITULAR_DOMICILIO }}
+        run: python3 .github/rellenar.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+          retention-days: 1
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

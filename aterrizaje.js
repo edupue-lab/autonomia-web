@@ -1,5 +1,38 @@
 (function (d, w) {
   "use strict";
+  (function () {
+    var pagina = (d.body && d.body.getAttribute("data-pagina")) || "";
+    if (!pagina || d.visibilityState === "prerender") return;
+    var cuenta = d.body.getAttribute("data-cuenta") || "";
+    var origen = "", desde = "";
+    try {
+      var q = new URLSearchParams(w.location.search);
+      origen = (q.get("o") || q.get("utm_source") || "").toLowerCase();
+      desde = d.referrer ? new URL(d.referrer).hostname.toLowerCase() : "";
+    } catch (e) {   }
+    var url = (/^https:\/\//.test(cuenta) ? cuenta : "cuenta") + "?p=" + pagina + "&e=pagina" +
+      (/^[a-z0-9][a-z0-9-]{0,39}$/.test(origen) ? "&o=" + origen : "") +
+      (/^[a-z0-9][a-z0-9.-]{0,38}$/.test(desde) ? "&r=" + desde : "");
+    try {
+      if (!(w.navigator.sendBeacon && w.navigator.sendBeacon(url)) && w.fetch) {
+        w.fetch(url, { method: "POST", keepalive: true, mode: "no-cors" });
+      }
+    } catch (e) {   }
+  })();
+
+  d.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a[href^='descargar?']") : null;
+    if (!a) return;
+    var desde = (/[?&]desde=([a-z]+)/.exec(a.getAttribute("href")) || [])[1] || "otra";
+    var cuenta = (d.body && d.body.getAttribute("data-cuenta")) || "";
+    var url = (/^https:\/\//.test(cuenta) ? cuenta : "cuenta") + "?e=descarga&d=app-" + desde;
+    try {
+      if (!(w.navigator.sendBeacon && w.navigator.sendBeacon(url)) && w.fetch) {
+        w.fetch(url, { method: "POST", keepalive: true, mode: "no-cors" });
+      }
+    } catch (e) {   }
+  }, true);
+
   [].forEach.call(d.querySelectorAll("[data-al-ordenador]"), function (boton) {
     var canon = d.querySelector('link[rel="canonical"]');
     var url = canon ? canon.href : w.location.href.split(/[?#]/)[0];

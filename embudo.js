@@ -45,5 +45,9 @@
     if (href.indexOf("https://wa.me/") === 0) cuenta("whatsapp");
     else if (href.indexOf("sms:") === 0) cuenta("sms");
     else if (pagina !== "dossier" && /(^|\/)dossier\.html(#|$)/.test(href)) cuenta("dossier");
+    else {
+      var pdf = /(^|\/)ejemplos\/([A-Za-z0-9-]+\.pdf)$/.exec(href);
+      if (pdf) cuenta("descarga", "&d=" + pdf[2]);
+    }
   }, true);
 })(document, window);

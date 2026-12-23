@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método residual dinámico: calculadora y Excel · AutonomIA</title>
+<meta name="description" content="Calcula el valor residual dinámico de un suelo según la Orden ECO/805/2003: flujos mes a mes, prima mínima por uso y Excel con las fórmulas.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-residual-dinamico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora del método residual dinámico">
+<meta property="og:description" content="Cobros y pagos en su mes, prima de riesgo mínima por uso y descarga en Excel con las fórmulas vivas. Orden ECO/805/2003, artículos 34 a 39.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-residual-dinamico">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="residual-dinamico.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadoras-calculo.js?v=2" defer></script>
+<script src="residual-dinamico-calculo.js?v=1" defer></script>
+<script src="residual-dinamico-xlsx.js?v=1" defer></script>
+<script src="residual-dinamico.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora del método residual dinámico", "url": "https://www.autonomia-ia.es/calculadora-residual-dinamico",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Valor residual por el procedimiento dinámico de los artículos 34 a 39 de la Orden ECO/805/2003, con los flujos de caja por meses, las primas de riesgo mínimas de su disposición adicional sexta y descarga en Excel con las fórmulas.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Método residual dinámico", "item": "https://www.autonomia-ia.es/calculadora-residual-dinamico"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Calculadora del método residual dinámico</h1>
+    <p>Pon ventas, costes y plazos: cada cobro y cada pago se actualiza desde su mes, según la Orden ECO/805/2003. El cálculo
+      se descarga en un Excel con las fórmulas vivas.</p>
+  </div>
+
+  <form class="cc-calc rd" id="rd-form" autocomplete="off" novalidate>
+    <div class="rd-datos">
+      <fieldset class="rd-grupo">
+        <legend>Lo que se construye y se vende</legend>
+        <div class="rd-usos" data-usos>
+          <fieldset class="rd-uso">
+            <legend class="oculto-visual">Uso 1</legend>
+            <div class="cc-campo rd-doble"><label for="rd-uso-1-uso">Uso 1</label><select id="rd-uso-1-uso" data-campo="uso">
+              <option value="vivienda-primera" selected>Viviendas de primera residencia</option>
+              <option value="vivienda-segunda">Viviendas de segunda residencia</option>
+              <option value="oficinas">Edificios de oficinas</option>
+              <option value="comercial">Edificios comerciales</option>
+              <option value="industrial">Edificios industriales</option>
+              <option value="aparcamiento">Plazas de aparcamiento</option>
+              <option value="hotel">Hoteles</option>
+              <option value="residencia">Residencias de estudiantes y de la tercera edad</option>
+              <option value="otros">Otros</option>
+            </select></div>
+            <div class="cc-campo"><label for="rd-uso-1-cantidad">Cantidad</label><input id="rd-uso-1-cantidad" data-campo="cantidad" type="text" inputmode="decimal" value="3.000"></div>
+            <div class="cc-campo"><label for="rd-uso-1-unidad">Se vende por</label><select id="rd-uso-1-unidad" data-campo="unidad"><option value="m2" selected>m²</option><option value="ud">unidades</option></select></div>
+            <div class="cc-campo"><label for="rd-uso-1-precio" data-precio>Precio sin IVA (€/m²)</label><input id="rd-uso-1-precio" data-campo="precio" type="text" inputmode="decimal" value="2.500"></div>
+            <div class="cc-campo"><label for="rd-uso-1-superficie">Superficie construida (m²)</label><input id="rd-uso-1-superficie" data-campo="superficie" type="text" inputmode="decimal" value="3.000"></div>
+            <div class="cc-campo"><label for="rd-uso-1-contrata">Contrata (€/m²)</label><input id="rd-uso-1-contrata" data-campo="contrata" type="text" inputmode="decimal" value="1.250"></div>
+            <div class="cc-campo rd-quitar"><button type="button" data-quitar aria-label="Quitar el uso 1">Quitar</button></div>
+          </fieldset>
+          <fieldset class="rd-uso">
+            <legend class="oculto-visual">Uso 2</legend>
+            <div class="cc-campo rd-doble"><label for="rd-uso-2-uso">Uso 2</label><select id="rd-uso-2-uso" data-campo="uso">
+              <option value="vivienda-primera">Viviendas de primera residencia</option>
+              <option value="vivienda-segunda">Viviendas de segunda residencia</option>
+              <option value="oficinas">Edificios de oficinas</option>
+              <option value="comercial">Edificios comerciales</option>
+              <option value="industrial">Edificios industriales</option>
+              <option value="aparcamiento" selected>Plazas de aparcamiento</option>
+              <option value="hotel">Hoteles</option>
+              <option value="residencia">Residencias de estudiantes y de la tercera edad</option>
+              <option value="otros">Otros</option>
+            </select></div>
+            <div class="cc-campo"><label for="rd-uso-2-cantidad">Cantidad</label><input id="rd-uso-2-cantidad" data-campo="cantidad" type="text" inputmode="decimal" value="36"></div>
+            <div class="cc-campo"><label for="rd-uso-2-unidad">Se vende por</label><select id="rd-uso-2-unidad" data-campo="unidad"><option value="m2">m²</option><option value="ud" selected>unidades</option></select></div>
+            <div class="cc-campo"><label for="rd-uso-2-precio" data-precio>Precio sin IVA (€/ud)</label><input id="rd-uso-2-precio" data-campo="precio" type="text" inputmode="decimal" value="17.000"></div>
+            <div class="cc-campo"><label for="rd-uso-2-superficie">Superficie construida (m²)</label><input id="rd-uso-2-superficie" data-campo="superficie" type="text" inputmode="decimal" value="1.000"></div>
+            <div class="cc-campo"><label for="rd-uso-2-contrata">Contrata (€/m²)</label><input id="rd-uso-2-contrata" data-campo="contrata" type="text" inputmode="decimal" value="600"></div>
+            <div class="cc-campo rd-quitar"><button type="button" data-quitar aria-label="Quitar el uso 2">Quitar</button></div>
+          </fieldset>
+        </div>
+        <button class="boton boton-secundario rd-mas" type="button" data-mas>Añadir otro uso</button>
+      </fieldset>
+
+      <fieldset class="rd-grupo">
+        <legend>Plazos, en meses</legend>
+        <div class="rd-campos">
+          <div class="cc-campo">
+            <label for="rd-inicio">Hasta empezar la obra</label>
+            <input id="rd-inicio" name="inicio" type="text" inputmode="numeric" value="18">
+            <small>Gestión, proyecto y licencia.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="rd-obra">De obra</label>
+            <input id="rd-obra" name="obra" type="text" inputmode="numeric" value="20">
+          </div>
+          <div class="cc-campo">
+            <label for="rd-entrega">Del fin de obra a la primera entrega</label>
+            <input id="rd-entrega" name="entrega" type="text" inputmode="numeric" value="2">
+          </div>
+          <div class="cc-campo">
+            <label for="rd-venta">Que duran las entregas</label>
+            <input id="rd-venta" name="venta" type="text" inputmode="numeric" value="6">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="rd-grupo">
+        <legend>Cobros y comercialización</legend>
+        <p class="rd-nota">Los compradores pagan a cuenta la misma cantidad cada mes hasta el fin de la obra. El resto lo
+          pagan al escriturar, repartido por igual en los meses que duran las entregas.</p>
+        <div class="rd-campos">
+          <div class="cc-campo">
+            <label for="rd-aCuenta">Parte del precio a cuenta (%)</label>
+            <input id="rd-aCuenta" name="aCuenta" type="text" inputmode="decimal" value="20">
+          </div>
+          <div class="cc-campo">
+            <label for="rd-desde">Primer cobro, en el mes de obra</label>
+            <input id="rd-desde" name="desde" type="text" inputmode="numeric" value="1">
+          </div>
+          <div class="cc-campo">
+            <label for="rd-comercializacion">Comercia&shy;lización (% de las ventas)</label>
+            <input id="rd-comercializacion" name="comercializacion" type="text" inputmode="decimal" value="3">
+            <small>Con cada cobro.</small>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="rd-grupo">
+        <legend>Gastos, en % de la contrata</legend>
+        <div class="rd-campos">
+          <div class="cc-campo">
+            <label for="rd-proyecto">Proyecto</label>
+            <input id="rd-proyecto" name="proyecto" type="text" inputmode="decimal" value="4">
+            <small>Hasta empezar la obra.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="rd-licencia">Licencias y tasas</label>
+            <input id="rd-licencia" name="licencia" type="text" inputmode="decimal" value="4,5">
+            <small>Al empezarla.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="rd-direccion">Dirección de obra</label>
+            <input id="rd-direccion" name="direccion" type="text" inputmode="decimal" value="3">
+            <small>A la vez que la obra.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="rd-otros">Otros gastos necesarios</label>
+            <input id="rd-otros" name="otros" type="text" inputmode="decimal" value="5">
+            <small>Obra nueva, seguros y administración.</small>
+          </div>
+        </div>
+        <fieldset class="rd-eleccion">
+          <legend>La contrata se paga</legend>
+          <div class="cc-opciones">
+            <label><input type="radio" name="reparto" value="uniforme" checked> A partes iguales cada mes</label>
+            <label><input type="radio" name="reparto" value="s"> En S: menos al principio, más al final</label>
+          </div>
+        </fieldset>
+        <details class="rd-extra">
+          <summary>Derribo, urbanización pendiente y financiación</summary>
+          <div class="rd-campos">
+            <div class="cc-campo">
+              <label for="rd-urbanizacion">Derribo y urbanización (€)</label>
+              <input id="rd-urbanizacion" name="urbanizacion" type="text" inputmode="decimal" value="">
+              <small>A partes iguales hasta empezar la obra.</small>
+            </div>
+            <div class="cc-campo">
+              <label for="rd-financieros">Gastos financieros (%)</label>
+              <input id="rd-financieros" name="financieros" type="text" inputmode="decimal" value="">
+              <small>Obligan a subir la prima.</small>
+            </div>
+          </div>
+        </details>
+      </fieldset>
+
+      <fieldset class="rd-grupo">
+        <legend>Tipo de actualización</legend>
+        <fieldset class="rd-eleccion">
+          <legend class="oculto-visual">Cómo van los flujos</legend>
+          <div class="cc-opciones">
+            <label><input type="radio" name="modo" value="real" checked> Flujos en euros constantes</label>
+            <label><input type="radio" name="modo" value="nominal"> Flujos con inflación</label>
+          </div>
+        </fieldset>
+        <div class="rd-campos">
+          <div class="cc-campo">
+            <label for="rd-libre">Tipo libre de riesgo, nominal (%)</label>
+            <input id="rd-libre" name="libre" type="text" inputmode="decimal" value="3,49">
+            <small>Deuda a 5 años, media de sep. a nov. de 2026. Pon la de tu fecha.</small>
+          </div>
+          <div class="cc-campo" data-solo="real">
+            <label for="rd-inflacion">Inflación esperada (%)</label>
+            <input id="rd-inflacion" name="inflacion" type="text" inputmode="decimal" value="2">
+            <small>Para pasar el tipo libre a real.</small>
+          </div>
+          <div class="cc-campo" data-solo="nominal" hidden>
+            <label for="rd-evolucionVentas">Subida anual de las ventas (%)</label>
+            <input id="rd-evolucionVentas" name="evolucionVentas" type="text" inputmode="decimal" value="2">
+          </div>
+          <div class="cc-campo" data-solo="nominal" hidden>
+            <label for="rd-evolucionCostes">Subida anual de los costes (%)</label>
+            <input id="rd-evolucionCostes" name="evolucionCostes" type="text" inputmode="decimal" value="2">
+          </div>
+          <div class="cc-campo">
+            <label for="rd-prima">Prima de riesgo (%)</label>
+            <input id="rd-prima" name="prima" type="text" inputmode="decimal" value="8,25">
+            <small data-minima>Mínima con tus usos: 8,25 %.</small>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="rd-grupo">
+        <legend>Superficies para el valor unitario</legend>
+        <div class="rd-campos">
+          <div class="cc-campo">
+            <label for="rd-suelo">Suelo (m²)</label>
+            <input id="rd-suelo" name="suelo" type="text" inputmode="decimal" value="1.200">
+          </div>
+          <div class="cc-campo">
+            <label for="rd-techo">Techo edificable (m²)</label>
+            <input id="rd-techo" name="techo" type="text" inputmode="decimal" value="3.000">
+          </div>
+        </div>
+      </fieldset>
+      <p class="rd-barra" aria-hidden="true"><span>Valor residual</span> <strong data-sale="valor">1.692.295 €</strong></p>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t">Valor residual del suelo</p>
+      <p class="cc-cifra" data-sale="valor">1.692.295 €</p>
+      <dl class="cc-lineas">
+        <dt>Por m² de techo</dt><dd data-sale="porTecho">564,10 €</dd>
+        <dt>Por m² de suelo</dt><dd data-sale="porSuelo">1.410,25 €</dd>
+        <dt>Tipo de actualización</dt><dd data-sale="tipo">9,71 %</dd>
+        <dt>Valor actual de los cobros</dt><dd data-sale="vaCobros">5.977.342 €</dd>
+        <dt>Valor actual de los pagos</dt><dd data-sale="vaPagos">4.285.047 €</dd>
+        <dt class="cc-total">Por el estático</dt><dd class="cc-total" data-sale="estatico">1.328.490 €</dd>
+      </dl>
+      <p class="rd-porque" data-sale="porque">El estático resta de las ventas un margen fijo: el mínimo para tus usos es el 18,15 %. El dinámico lleva el beneficio en el tipo, y con tus plazos equivale a un margen del 13,67 %.</p>
+      <ul class="cc-avisos" data-avisos><li>La obra empieza a más de un año: el artículo 34.3 solo deja usar el estático en solares edificados. Su cifra queda para comparar.</li></ul>
+      <div class="cc-acciones"><button class="boton boton-principal" type="button" data-excel>Descargar el Excel</button></div>
+      <p class="cc-estado" data-estado></p>
+    </div>
+    <noscript><p>Sin JavaScript se queda el ejemplo: la calculadora no recalcula. La fórmula y el ejemplo resuelto están más abajo.</p></noscript>
+  </form>
+
+  <section class="gu-hoja rd-flujos" aria-labelledby="rd-flujos-t">
+    <h2 id="rd-flujos-t">Flujos de caja por trimestres</h2>
+    <p data-resumen>En euros. El detalle por meses va en el Excel.</p>
+    <div class="cc-tabla-marco" role="region" aria-labelledby="rd-flujos-t" tabindex="0">
+      <table class="cc-tabla rd-tabla">
+        <thead><tr>
+          <th scope="col">Trim.</th><th scope="col">Meses</th><th scope="col" class="cc-num">Cobros</th>
+          <th scope="col" class="cc-num">Obra</th><th scope="col" class="cc-num">Proyecto y dirección</th>
+          <th scope="col" class="cc-num">Licencias y otros gastos</th><th scope="col" class="cc-num">Comercia&shy;lización</th>
+          <th scope="col" class="cc-num">Total de pagos</th><th scope="col" class="cc-num">Neto</th><th scope="col" class="cc-num">Neto actualizado</th>
+        </tr></thead>
+        <tbody data-flujos></tbody>
+        <tfoot data-totales></tfoot>
+      </table>
+    </div>
+  </section>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Fórmula del valor residual del suelo por el método dinámico</h2>
+    <p class="cc-formula">F = Σ E<sub>j</sub> / (1 + i)<sup>t<sub>j</sub></sup> − Σ S<sub>k</sub> / (1 + i)<sup>t<sub>k</sub></sup></p>
+    <p>F es el valor del terreno o del inmueble a rehabilitar. E<sub>j</sub> es cada cobro y S<sub>k</sub>, cada pago. Cada t
+      es el número de periodos desde la fecha de la valoración hasta que ese dinero entra o sale, e i es el tipo de
+      actualización de cada periodo. Así lo escribe el <a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a39">artículo&nbsp;39</a> de la Orden ECO/805/2003.</p>
+    <p>Aquí el periodo es el mes. El tipo del artículo&nbsp;38 es anual, así que cada mes se actualiza con su equivalente,
+      (1 + i)<sup>1/12</sup> − 1. Dividirlo entre 12 da otro número.</p>
+
+    <h2>De dónde sale cada dato</h2>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Qué pide la Orden ECO/805/2003 para cada dato del cálculo dinámico</caption>
+      <thead><tr><th scope="col">Dato</th><th scope="col">Qué pide la orden</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Ventas</th><td>El valor en venta previsto para cuando se venda, con el edificio terminado. Sale del
+          valor de hoy, por comparación o por rentas, y de cómo esperas que evolucionen los precios (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a37">artículo&nbsp;37.2</a>).</td></tr>
+        <tr><th scope="row">Contrata</th><td>Ejecución material, gastos generales y beneficio industrial del constructor
+          (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a18">artículo&nbsp;18.3</a>).</td></tr>
+        <tr><th scope="row">Gastos necesarios</th><td>Impuestos no recuperables y aranceles de la obra nueva, honorarios técnicos,
+          licencias y tasas, seguros obligatorios y su inspección técnica, administración del promotor y otros estudios
+          (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a18">artículo&nbsp;18.4</a>).</td></tr>
+        <tr><th scope="row">Comercia&shy;lización</th><td>Lo normal para un promotor medio en una promoción parecida, igual que los gastos
+          financieros si los hay (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a37">artículo&nbsp;37.3</a>).</td></tr>
+        <tr><th scope="row">Plazos</th><td>Los más probables según el inmueble, el planeamiento, la gestión y la urbanización, y
+          según cómo se paga a los proveedores (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a37">artículo&nbsp;37.4</a>).</td></tr>
+        <tr><th scope="row">Tipo</th><td>Tipo libre de riesgo más prima de riesgo (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a38">artículo&nbsp;38.1</a>).</td></tr>
+      </tbody>
+    </table>
+    <p>El beneficio del promotor no es un gasto necesario (artículo&nbsp;18.4): va dentro del tipo. Las hipótesis se justifican
+      en el informe de forma razonada y explícita (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a36">artículo&nbsp;36.2</a>).</p>
+    <p>El reparto de los cobros que usa esta página es un criterio nuestro. Empieza con la obra porque, en vivienda, lo que se
+      cobra a cuenta tiene que estar garantizado desde que hay licencia
+      (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567">Ley 38/1999, disposición adicional primera</a>).</p>
+
+    <h2>El tipo de actualización: tipo libre de riesgo más prima</h2>
+    <p>El tipo libre de riesgo lo pones tú. El <a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a32">artículo&nbsp;32.2</a> no deja que baje de la rentabilidad media de la Deuda del
+      Estado a más de dos años, o a cinco o más si la tasación es para una garantía hipotecaria del
+      artículo&nbsp;2.a. La media se hace con un periodo seguido de entre tres meses y un año, anterior a la fecha de la
+      tasación, y con datos de un organismo público o de un mercado organizado.</p>
+    <p>El 3,49&nbsp;% del ejemplo es la media de septiembre (3,47), octubre (3,57) y noviembre de 2026 (3,44) de la deuda a
+      cinco años, en el <a href="https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/a2207.pdf">cuadro 22.7 del
+      Boletín Estadístico del Banco de España</a>. Para tu tasación, toma los meses anteriores a tu fecha.</p>
+    <p>El <a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a38">artículo&nbsp;38.2</a>, en su redacción vigente desde el 12 de agosto de 2025, manda tomar ese tipo como real si los flujos
+      van en euros constantes y como nominal si llevan la inflación. De nominal a real se pasa así:</p>
+    <p class="cc-formula">real = (1 + nominal) / (1 + inflación) − 1</p>
+    <p>Con un 3,49&nbsp;% y una inflación del 2&nbsp;% queda en un 1,46&nbsp;%. El 2&nbsp;% es el
+      <a href="https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.es.html">objetivo del BCE a medio plazo</a>; para
+      2027, el Banco de España prevé un
+      <a href="https://www.bde.es/wbe/es/publicaciones/analisis-economico-investigacion/proyecciones-macro-informe-trimestral/proyecciones-macroeconomicas-e-informe-trimestral-de-la-economia-espanola-cuarto-trimestre-2026.html">3,1&nbsp;%</a>.
+      La que uses la justificas tú (artículo&nbsp;32.3).</p>
+
+    <h2>Primas de riesgo y márgenes mínimos</h2>
+    <p>Los fija la <a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#dasexta-2">disposición adicional sexta</a>, sin financiación ajena ni impuesto de sociedades. La prima es para el
+      dinámico y el margen, para el estático.</p>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Prima de riesgo mínima y margen mínimo del promotor por tipo de inmueble</caption>
+      <thead><tr><th scope="col">Tipo de inmueble</th><th scope="col" class="cc-num">Prima (%)</th><th scope="col" class="cc-num">Margen (%)</th></tr></thead>
+      <tbody>
+        <tr><td>Viviendas de primera residencia</td><td class="cc-num">8</td><td class="cc-num">18</td></tr>
+        <tr><td>Viviendas de segunda residencia</td><td class="cc-num">12</td><td class="cc-num">24</td></tr>
+        <tr><td>Edificios de oficinas</td><td class="cc-num">10</td><td class="cc-num">21</td></tr>
+        <tr><td>Edificios comerciales</td><td class="cc-num">12</td><td class="cc-num">24</td></tr>
+        <tr><td>Edificios industriales</td><td class="cc-num">14</td><td class="cc-num">27</td></tr>
+        <tr><td>Plazas de aparcamiento</td><td class="cc-num">9</td><td class="cc-num">20</td></tr>
+        <tr><td>Hoteles</td><td class="cc-num">11</td><td class="cc-num">22</td></tr>
+        <tr><td>Residencias de estudiantes y de la tercera edad</td><td class="cc-num">12</td><td class="cc-num">24</td></tr>
+        <tr><td>Otros</td><td class="cc-num">12</td><td class="cc-num">24</td></tr>
+      </tbody>
+    </table>
+    <p>Con varios usos, la prima mínima se pondera por la superficie de cada uno: lo dice la propia disposición. Para el
+      margen no dice nada; aquí cada uso lleva el suyo sobre su propia venta, como en el ejercicio de La Laguna de más
+      abajo.</p>
+    <p>Son mínimos. La prima la decides tú según el tipo de inmueble, la ubicación, la liquidez, el plazo y la inversión
+      (artículo&nbsp;38.3). Si metes financiación ajena, tiene que subir según lo que se financie y los tipos hipotecarios
+      (artículo&nbsp;38.4).</p>
+
+    <h2>Residual estático o dinámico: cuándo toca cada uno</h2>
+    <p>El dinámico sirve para terrenos urbanos o urbanizables, edificados o no, y para edificios en proyecto, en
+      construcción o en rehabilitación, aunque la obra esté parada (<a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a34">artículo&nbsp;34.2</a>). El
+      <a href="calculadora-valor-residual">estático</a> solo cabe en solares e inmuebles en rehabilitación en los que la
+      obra pueda empezar en un año como mucho, y en solares edificados (artículo&nbsp;34.3). Para el dinámico hace falta además
+      información de los plazos de obra y de venta y, si los hay, de gestión y urbanización (artículo&nbsp;35.2).</p>
+    <p>No dan lo mismo porque cada uno cobra el beneficio a su manera. El estático quita de golpe un margen sobre las
+      ventas. El dinámico lo lleva en el tipo, así que pesa más cuanto más tarda la promoción. Con los datos del ejemplo,
+      el estático da siempre 1.328.490&nbsp;€, con un margen del 18,15&nbsp;%; el dinámico se mueve con el plazo:</p>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Valor residual dinámico del ejemplo según los meses que faltan para empezar la obra</caption>
+      <thead><tr><th scope="col">Meses hasta la obra</th><th scope="col" class="cc-num">Valor residual</th><th scope="col" class="cc-num">Margen equivalente</th></tr></thead>
+      <tbody>
+        <tr><td>12</td><td class="cc-num">1.776.516&nbsp;€</td><td class="cc-num">12,63&nbsp;%</td></tr>
+        <tr><td>18</td><td class="cc-num">1.692.295&nbsp;€</td><td class="cc-num">13,67&nbsp;%</td></tr>
+        <tr><td>24</td><td class="cc-num">1.611.945&nbsp;€</td><td class="cc-num">14,66&nbsp;%</td></tr>
+        <tr><td>36</td><td class="cc-num">1.462.158&nbsp;€</td><td class="cc-num">16,50&nbsp;%</td></tr>
+        <tr><td>48</td><td class="cc-num">1.325.835&nbsp;€</td><td class="cc-num">18,18&nbsp;%</td></tr>
+      </tbody>
+    </table>
+    <p>El margen equivalente es el que tendría que llevar el estático para dar la misma cifra. Si te sale muy por debajo del
+      que se mueve en tu zona, mira si la prima mínima se te queda corta.</p>
+
+    <h2>Ejemplo resuelto del método residual dinámico</h2>
+    <p>Un solar de 1.200&nbsp;m² en el que caben 3.000&nbsp;m² de viviendas de primera residencia, con un garaje de
+      1.000&nbsp;m² y 36 plazas. Es el ejemplo que trae la calculadora; los precios y los costes son inventados.</p>
+    <ol class="gu-pasos">
+      <li>Ventas: 3.000&nbsp;m² × 2.500&nbsp;€ + 36 plazas × 17.000&nbsp;€ = 8.112.000&nbsp;€.</li>
+      <li>Contrata: 3.000&nbsp;m² × 1.250&nbsp;€ + 1.000&nbsp;m² × 600&nbsp;€ = 4.350.000&nbsp;€. Con los gastos necesarios y la
+        comercialización, 5.311.110&nbsp;€.</li>
+      <li>Prima mínima, ponderada por superficie: (3.000 × 8 + 1.000 × 9) / 4.000 = 8,25&nbsp;%.</li>
+      <li>Tipo: 1,46&nbsp;% real + 8,25&nbsp;% = 9,71&nbsp;% al año, que es un 0,7753&nbsp;% al mes.</li>
+      <li>Calendario: la obra empieza a los 18 meses y dura 20. La primera entrega es dos meses después, y las entregas duran
+        seis. Cada partida se actualiza desde su mes:</li>
+    </ol>
+    <div class="cc-tabla-marco" role="region" aria-label="Partidas del ejemplo" tabindex="0">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Partidas del ejemplo, con sus meses, su importe y su valor actual</caption>
+        <thead><tr><th scope="col">Partida</th><th scope="col">Meses</th><th scope="col" class="cc-num">Importe</th><th scope="col" class="cc-num">Valor actual</th></tr></thead>
+        <tbody>
+          <tr><td>Cobros a cuenta, 20&nbsp;%</td><td>19 a 38</td><td class="cc-num">1.622.400&nbsp;€</td><td class="cc-num">1.303.156&nbsp;€</td></tr>
+          <tr><td>Cobros a la entrega, 80&nbsp;%</td><td>40 a 45</td><td class="cc-num">6.489.600&nbsp;€</td><td class="cc-num">4.674.186&nbsp;€</td></tr>
+          <tr><td>Contrata</td><td>19 a 38</td><td class="cc-num">4.350.000&nbsp;€</td><td class="cc-num">3.494.039&nbsp;€</td></tr>
+          <tr><td>Proyecto, 4&nbsp;%</td><td>1 a 18</td><td class="cc-num">174.000&nbsp;€</td><td class="cc-num">161.821&nbsp;€</td></tr>
+          <tr><td>Licencias y tasas, 4,5&nbsp;%</td><td>18</td><td class="cc-num">195.750&nbsp;€</td><td class="cc-num">170.344&nbsp;€</td></tr>
+          <tr><td>Dirección de obra, 3&nbsp;%</td><td>19 a 38</td><td class="cc-num">130.500&nbsp;€</td><td class="cc-num">104.821&nbsp;€</td></tr>
+          <tr><td>Otros gastos necesarios, 5&nbsp;%</td><td>19 a 38</td><td class="cc-num">217.500&nbsp;€</td><td class="cc-num">174.702&nbsp;€</td></tr>
+          <tr><td>Comercialización, 3&nbsp;%</td><td>con los cobros</td><td class="cc-num">243.360&nbsp;€</td><td class="cc-num">179.320&nbsp;€</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Los cobros valen hoy 5.977.342&nbsp;€ y los pagos, 4.285.047&nbsp;€. El suelo vale la diferencia:
+      1.692.295&nbsp;€, que son 564,10&nbsp;€ por metro cuadrado de techo y 1.410,25&nbsp;€ por metro cuadrado de suelo.</p>
+
+    <h2>Los fallos que más cambian el resultado</h2>
+    <p>Lo que se movería el ejemplo, que da 1.692.295&nbsp;€, con cada uno:</p>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Fallos frecuentes y cuánto cambian el valor residual del ejemplo</caption>
+      <thead><tr><th scope="col">Fallo</th><th scope="col" class="cc-num">Cambio</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Restar también el margen del promotor.</strong> El beneficio ya va en el tipo: así se cuenta dos veces.</td><td class="cc-num">−1.084.941&nbsp;€<br>−64&nbsp;%</td></tr>
+        <tr><td><strong>Pasarse un 5&nbsp;% en los precios de venta.</strong> El suelo es lo que sobra, así que se lleva el error
+          entero.</td><td class="cc-num">+289.901&nbsp;€<br>+17&nbsp;%</td></tr>
+        <tr><td><strong>Olvidar los 18 meses de gestión, proyecto y licencia.</strong> Se actualiza como si la obra empezara
+          hoy.</td><td class="cc-num">+264.349&nbsp;€<br>+16&nbsp;%</td></tr>
+        <tr><td><strong>Actualizar euros constantes con el tipo nominal.</strong> Se descuenta una inflación que los flujos no
+          llevan.</td><td class="cc-num">−172.037&nbsp;€<br>−10&nbsp;%</td></tr>
+        <tr><td><strong>Llevar cada flujo al final de su año.</strong> El artículo&nbsp;37.1 pide las fechas previstas, y aquí casi todo
+          se retrasa.</td><td class="cc-num">−77.728&nbsp;€<br>−5&nbsp;%</td></tr>
+        <tr><td><strong>Dividir el tipo anual entre 12.</strong> Sale un tipo mensual que al año es un 10,15&nbsp;%, y no un
+          9,71&nbsp;%.</td><td class="cc-num">−39.094&nbsp;€<br>−2&nbsp;%</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Comprobada con dos ejercicios resueltos y publicados</h2>
+    <p>El <a href="https://campusvirtual.ull.es/ocw/pluginfile.php/20553/mod_resource/content/6/TEMA_06_M%C3%89TODO%20RESIDUAL.pdf">tema
+      6 del curso de valoración inmobiliaria de la Universidad de La Laguna</a> resuelve un solar para 879,28&nbsp;m² de viviendas y
+      14 garajes. Su tipo es un 11,2678&nbsp;%: 2,926 de tipo libre y 8,3418 de prima, ponderada por superficie. Con sus
+      flujos por años, la fórmula de esta página da lo que publican, 59.179,75&nbsp;€. En cada fila, el valor actual son los
+      cobros menos los pagos, entre 1,112678 elevado al año:</p>
+    <div class="cc-tabla-marco" role="region" aria-label="Flujos del ejercicio de La Laguna" tabindex="0">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Flujos del ejercicio de la Universidad de La Laguna, en euros, y su valor actual</caption>
+        <thead><tr><th scope="col">Año</th><th scope="col" class="cc-num">Cobros</th><th scope="col" class="cc-num">Pagos</th><th scope="col" class="cc-num">Valor actual</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="cc-num">0,00</td><td class="cc-num">499.241,91</td><td class="cc-num">−448.684,99</td></tr>
+          <tr><td>2</td><td class="cc-num">0,00</td><td class="cc-num">295.567,60</td><td class="cc-num">−238.735,95</td></tr>
+          <tr><td>3</td><td class="cc-num">897.334,00</td><td class="cc-num">313.514,28</td><td class="cc-num">423.809,08</td></tr>
+          <tr><td>4</td><td class="cc-num">0,00</td><td class="cc-num">295.567,60</td><td class="cc-num">−192.831,88</td></tr>
+          <tr><td>5</td><td class="cc-num">897.334,00</td><td class="cc-num">17.946,68</td><td class="cc-num">515.623,49</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>También cuadra su estático, 94.028,68&nbsp;€. Hemos usado su calendario tal cual: la comercialización y la
+      financiación van en los gastos del año 1 y también en los años en que se pagan. Su tipo libre es el IRS a cinco años; la
+      orden habla de la Deuda del Estado.</p>
+    <p>El segundo es la <a href="https://ciberconta.unizar.es/ifinanzas/06-P-residualdinamico.htm">lección de la Universidad de
+      Zaragoza</a>: 348.991&nbsp;€ de urbanización en el año 2, 2.296.153&nbsp;€ de obra en el 4 y dos cobros de
+      2.263.444&nbsp;€ en el 5 y el 6, al 12,20&nbsp;%. Publica 681.361,37&nbsp;€ y la fórmula da 681.361,53&nbsp;€: los
+      céntimos son del redondeo de sus flujos.</p>
+
+    <h2>Qué lleva el Excel</h2>
+    <p>Cinco hojas: los datos y el resultado, los flujos por trimestres, los flujos por meses, las tablas de mínimos y las
+      notas con los artículos. Las celdas amarillas son tus datos. Cambia un precio, un plazo o el tipo y se recalcula
+      todo, también el estático y los avisos.</p>
+    <p>El <a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con#a75">artículo&nbsp;75.4</a> pide que el informe recoja los valores en venta, los costes, los plazos, la tasa y el detalle de los
+      flujos: están todos ahí. El archivo se hace en tu navegador, y lo que escribes no sale de tu ordenador.</p>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con">Orden ECO/805/2003, de 27 de marzo, texto
+        consolidado en el BOE</a>, artículos&nbsp;18, 32, 34 a 42 y 75 y disposición adicional sexta.</li>
+      <li><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-11815">Orden ECM/599/2025, de 10 de junio</a>, que dio al
+        artículo&nbsp;38.2 su redacción actual.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567">Ley 38/1999, de Ordenación de la Edificación</a>,
+        disposición adicional primera, sobre las cantidades a cuenta en vivienda.</li>
+      <li><a href="https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/a2207.pdf">Banco de España, Boletín
+        Estadístico, cuadro 22.7</a>, tipos medios mensuales de la Deuda del Estado por plazos.</li>
+      <li><a href="https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.es.html">Banco Central Europeo, objetivo de
+        inflación</a>, y <a href="https://www.bde.es/wbe/es/publicaciones/analisis-economico-investigacion/proyecciones-macro-informe-trimestral/proyecciones-macroeconomicas-e-informe-trimestral-de-la-economia-espanola-cuarto-trimestre-2026.html">Banco
+        de España, proyecciones del cuarto trimestre de 2026</a>.</li>
+      <li><a href="https://polired.upm.es/index.php/anales_de_edificacion/article/download/4456/4627">J. P. Ruiz Fernández y
+        otros, Anales de Edificación, vol. 6, n.º 1, 2020</a>, de donde sale el reparto en S: es la curva media de ocho
+        promociones de vivienda protegida.</li>
+      <li>Los ejercicios: <a href="https://campusvirtual.ull.es/ocw/pluginfile.php/20553/mod_resource/content/6/TEMA_06_M%C3%89TODO%20RESIDUAL.pdf">F.
+        J. Gutiérrez García, M. C. Expósito Martín y R. Pilo de Amuedo, Universidad de La Laguna</a>, y
+        <a href="https://ciberconta.unizar.es/ifinanzas/06-P-residualdinamico.htm">C. Serrano Cinca, Universidad de
+        Zaragoza</a>.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 23 de diciembre de 2026. La calculadora hace las cuentas; los precios, los costes, los
+      plazos y el tipo los decides tú y los justificas en tu informe, como pide el artículo&nbsp;36.2.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras calculadoras: <a href="calculadora-valor-residual">valor residual estático</a>,
+        <a href="calculadora-valor-reemplazamiento">valor de reemplazamiento bruto y neto</a>,
+        <a href="calculadora-homogeneizacion-testigos">homogeneización de testigos</a>,
+        <a href="calculadora-depreciacion-ross-heidecke">depreciación de Ross-Heidecke</a> y
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito judicial</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

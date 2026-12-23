@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valor de reemplazamiento bruto y neto: calculadora (ECO/805)</title>
+<meta name="description" content="Calcula el valor de reemplazamiento bruto y neto por el método del coste (Orden ECO/805) y copia en Word el texto y la tabla de tu informe de tasación.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-valor-reemplazamiento">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora del valor de reemplazamiento bruto y neto">
+<meta property="og:description" content="Suelo, construcción por contrata, gastos necesarios y depreciación con los artículos 17 a 19 de la Orden ECO/805/2003, y el texto para el informe.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-valor-reemplazamiento">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="reemplazamiento.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadoras-calculo.js?v=2" defer></script>
+<script src="reemplazamiento-calculo.js?v=1" defer></script>
+<script src="reemplazamiento-excel.js?v=1" defer></script>
+<script src="reemplazamiento.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora del valor de reemplazamiento bruto y neto", "url": "https://www.autonomia-ia.es/calculadora-valor-reemplazamiento",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Valor de reemplazamiento bruto y neto por el método del coste de los artículos 17 a 19 de la Orden ECO/805/2003, con el texto y la tabla para el informe de tasación.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Valor de reemplazamiento", "item": "https://www.autonomia-ia.es/calculadora-valor-reemplazamiento"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza vr-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Calculadora del valor de reemplazamiento bruto y neto</h1>
+    <p>El bruto es lo que costaría construir hoy otro inmueble igual, suelo incluido. El neto descuenta lo que el edificio
+      ha perdido por su antigüedad, su estado o su falta de adaptación al uso. Pon tus datos y llévate el texto y la tabla
+      para tu informe, con los artículos 17 a 19 de la Orden ECO/805/2003.</p>
+  </div>
+
+  <form class="cc-calc" data-reemplazamiento autocomplete="off" novalidate>
+    <div class="vr-datos">
+      <p class="vr-ejemplo" data-ejemplo>Los datos son un ejemplo. <button class="vr-enlace" type="button" data-vaciar>Vaciar para poner los tuyos</button></p>
+
+      <fieldset>
+        <legend>Suelo</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="vr-suelo">Valor de mercado del suelo (€)</label>
+            <input id="vr-suelo" name="suelo" type="text" inputmode="decimal" value="95.000">
+            <small data-sale="repercusion">Artículo 18.1.a</small>
+          </div>
+          <div class="cc-campo">
+            <label for="vr-metodo-suelo">Obtenido por</label>
+            <select id="vr-metodo-suelo" name="metodoSuelo">
+              <option value="comparacion">Comparación</option>
+              <option value="residual">Método residual</option>
+            </select>
+            <small>Los dos que admite el artículo 18.2. <a href="calculadora-valor-residual">Calcular el residual</a></small>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Construcción</legend>
+        <div class="cc-opciones">
+          <label><input type="radio" name="coste" value="contrata" checked> Coste por contrata</label>
+          <label><input type="radio" name="coste" value="pem"> Coste de ejecución material</label>
+        </div>
+        <table class="vr-tabla">
+          <caption class="oculto-visual">Superficies construidas y su coste por metro cuadrado</caption>
+          <thead><tr><th scope="col">Superficie construida</th><th scope="col">m²</th><th scope="col">€/m²</th><th scope="col" class="cc-num">Importe</th></tr></thead>
+          <tbody>
+            <tr data-superficie>
+              <td><input type="text" name="c1" value="Vivienda" aria-label="Nombre de la superficie 1"></td>
+              <td data-ud="m²"><input type="text" name="m1" inputmode="decimal" value="140" aria-label="m² de la superficie 1"></td>
+              <td data-ud="€/m²"><input type="text" name="p1" inputmode="decimal" value="1.250" aria-label="Coste en €/m² de la superficie 1"></td>
+              <td class="cc-num" data-importe>—</td>
+            </tr>
+            <tr data-superficie>
+              <td><input type="text" name="c2" value="Garaje" aria-label="Nombre de la superficie 2"></td>
+              <td data-ud="m²"><input type="text" name="m2" inputmode="decimal" value="30" aria-label="m² de la superficie 2"></td>
+              <td data-ud="€/m²"><input type="text" name="p2" inputmode="decimal" value="700" aria-label="Coste en €/m² de la superficie 2"></td>
+              <td class="cc-num" data-importe>—</td>
+            </tr>
+            <tr data-superficie hidden>
+              <td><input type="text" name="c3" value="Trastero" aria-label="Nombre de la superficie 3"></td>
+              <td data-ud="m²"><input type="text" name="m3" inputmode="decimal" aria-label="m² de la superficie 3"></td>
+              <td data-ud="€/m²"><input type="text" name="p3" inputmode="decimal" aria-label="Coste en €/m² de la superficie 3"></td>
+              <td class="cc-num" data-importe>—</td>
+            </tr>
+            <tr data-superficie hidden>
+              <td><input type="text" name="c4" value="Porche" aria-label="Nombre de la superficie 4"></td>
+              <td data-ud="m²"><input type="text" name="m4" inputmode="decimal" aria-label="m² de la superficie 4"></td>
+              <td data-ud="€/m²"><input type="text" name="p4" inputmode="decimal" aria-label="Coste en €/m² de la superficie 4"></td>
+              <td class="cc-num" data-importe>—</td>
+            </tr>
+          </tbody>
+        </table>
+        <button class="vr-enlace" type="button" data-mas>Añadir otra superficie</button>
+        <div data-pem hidden>
+          <div class="cc-campos">
+            <div class="cc-campo">
+              <label for="vr-gg">Gastos generales (%)</label>
+              <input id="vr-gg" name="gg" type="text" inputmode="decimal" value="13">
+            </div>
+            <div class="cc-campo">
+              <label for="vr-bi">Beneficio industrial (%)</label>
+              <input id="vr-bi" name="bi" type="text" inputmode="decimal" value="6">
+            </div>
+          </div>
+          <p class="vr-nota">Los decides tú. En la obra pública son del 13 al 17 % y el 6 % (artículo 131 del Real Decreto 1098/2001).</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Gastos necesarios</legend>
+        <div class="cc-opciones" data-pem hidden>
+          <label><input type="radio" name="base" value="contrata" checked> % sobre la contrata</label>
+          <label><input type="radio" name="base" value="pem"> % sobre la ejecución material</label>
+        </div>
+        <table class="vr-tabla vr-gastos">
+          <caption class="oculto-visual">Gastos necesarios del artículo 18.4, en porcentaje o en euros</caption>
+          <thead><tr><th scope="col">Los del artículo 18.4, en % o en €</th><th scope="col">%</th><th scope="col">€</th></tr></thead>
+          <tbody>
+            <tr data-gasto>
+              <th scope="row">Honorarios técnicos de proyecto y dirección de obra</th>
+              <td data-ud="%"><input type="text" name="t1" inputmode="decimal" value="8" aria-label="Honorarios técnicos, en %"></td>
+              <td data-ud="€"><input type="text" name="e1" inputmode="decimal" aria-label="Honorarios técnicos, en euros"></td>
+            </tr>
+            <tr data-gasto>
+              <th scope="row">Licencias y tasas de la construcción</th>
+              <td data-ud="%"><input type="text" name="t2" inputmode="decimal" value="4" aria-label="Licencias y tasas, en %"></td>
+              <td data-ud="€"><input type="text" name="e2" inputmode="decimal" aria-label="Licencias y tasas, en euros"></td>
+            </tr>
+            <tr data-gasto>
+              <th scope="row">Obra nueva: impuestos no recuperables y aranceles</th>
+              <td data-ud="%"><input type="text" name="t3" inputmode="decimal" value="2" aria-label="Obra nueva, en %"></td>
+              <td data-ud="€"><input type="text" name="e3" inputmode="decimal" aria-label="Obra nueva, en euros"></td>
+            </tr>
+            <tr data-gasto>
+              <th scope="row">Seguros obligatorios y su inspección técnica</th>
+              <td data-ud="%"><input type="text" name="t4" inputmode="decimal" value="1,5" aria-label="Seguros obligatorios, en %"></td>
+              <td data-ud="€"><input type="text" name="e4" inputmode="decimal" aria-label="Seguros obligatorios, en euros"></td>
+            </tr>
+            <tr data-gasto>
+              <th scope="row">Administración del promotor</th>
+              <td data-ud="%"><input type="text" name="t5" inputmode="decimal" value="3" aria-label="Administración del promotor, en %"></td>
+              <td data-ud="€"><input type="text" name="e5" inputmode="decimal" aria-label="Administración del promotor, en euros"></td>
+            </tr>
+            <tr data-gasto>
+              <th scope="row">Otros estudios necesarios</th>
+              <td data-ud="%"><input type="text" name="t6" inputmode="decimal" value="0,5" aria-label="Otros estudios, en %"></td>
+              <td data-ud="€"><input type="text" name="e6" inputmode="decimal" aria-label="Otros estudios, en euros"></td>
+            </tr>
+            <tr data-gasto>
+              <td><input type="text" name="otro" placeholder="Otro, con su nombre" aria-label="Nombre de otro gasto necesario" aria-describedby="vr-nota-gasto"></td>
+              <td data-ud="%"><input type="text" name="t7" inputmode="decimal" aria-label="Otro gasto, en %"></td>
+              <td data-ud="€"><input type="text" name="e7" inputmode="decimal" aria-label="Otro gasto, en euros"></td>
+            </tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Total de gastos necesarios</th><td data-sale="gastosPct">—</td><td data-sale="gastos">—</td></tr></tfoot>
+        </table>
+        <p class="vr-nota" id="vr-nota-gasto" data-nota-gasto>No entran el beneficio del promotor ni los gastos financieros o de comercialización (artículo 18.4).</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Depreciación</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="vr-metodo">Depreciación física por</label>
+            <select id="vr-metodo" name="metodo">
+              <option value="lineal">Amortización lineal (19.2.b)</option>
+              <option value="estimada">Vida útil estimada (19.2.a)</option>
+              <option value="ross">Ross-Heidecke (19.2.a)</option>
+              <option value="nuevo">Coste de dejarlo nuevo (19.2.c)</option>
+            </select>
+          </div>
+          <div class="cc-campo" data-con="lineal">
+            <label for="vr-uso">Uso del edificio</label>
+            <select id="vr-uso" name="uso">
+              <option value="residencial">Residencial, máximo 100 años</option>
+              <option value="oficinas">Oficinas, máximo 75 años</option>
+              <option value="comercial">Comercial, máximo 50 años</option>
+              <option value="industrial">Industrial o ligado a una explotación económica, máximo 35 años</option>
+              <option value="varios">Varios usos</option>
+            </select>
+          </div>
+          <fieldset class="vr-varios" data-con="lineal" data-varios hidden>
+            <legend>m² de cada uso, sobre rasante</legend>
+            <div class="cc-campos">
+              <div class="cc-campo"><label for="vr-u1">Residencial</label><input id="vr-u1" name="u-residencial" type="text" inputmode="decimal"></div>
+              <div class="cc-campo"><label for="vr-u2">Oficinas</label><input id="vr-u2" name="u-oficinas" type="text" inputmode="decimal"></div>
+              <div class="cc-campo"><label for="vr-u3">Comercial</label><input id="vr-u3" name="u-comercial" type="text" inputmode="decimal"></div>
+              <div class="cc-campo"><label for="vr-u4">Industrial o explotación</label><input id="vr-u4" name="u-industrial" type="text" inputmode="decimal"></div>
+            </div>
+          </fieldset>
+          <div class="cc-campo" data-con="lineal ross">
+            <label for="vr-edad">Antigüedad (años)</label>
+            <input id="vr-edad" name="edad" type="text" inputmode="decimal" value="35">
+            <small>Desde que se construyó o desde su última rehabilitación integral.</small>
+          </div>
+          <div class="cc-campo" data-con="lineal ross estimada">
+            <label for="vr-vida">Vida útil total (años)</label>
+            <input id="vr-vida" name="vida" type="text" inputmode="decimal" value="100">
+            <small data-sale="notaVida">La estimas tú, hasta el máximo del uso.</small>
+          </div>
+          <div class="cc-campo" data-con="estimada" hidden>
+            <label for="vr-residual">Vida útil residual (años)</label>
+            <input id="vr-residual" name="residual" type="text" inputmode="decimal">
+            <small>La que le queda desde la fecha de la tasación.</small>
+          </div>
+          <div class="cc-campo" data-con="ross" hidden>
+            <label for="vr-estado">Estado de conservación</label>
+            <select id="vr-estado" name="estado"></select>
+          </div>
+          <div class="cc-campo" data-con="nuevo" hidden>
+            <label for="vr-nuevo">Coste de dejarlo como nuevo (€)</label>
+            <input id="vr-nuevo" name="comoNuevo" type="text" inputmode="decimal">
+            <small>Obra y gastos necesarios.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="vr-funcional">Depreciación funcional (€)</label>
+            <input id="vr-funcional" name="funcional" type="text" inputmode="decimal" value="0">
+            <small>Lo que cuesta adaptarlo a su uso o corregir su diseño u obsolescencia (artículo 19.4).</small>
+          </div>
+        </div>
+      </fieldset>
+
+      <p class="vr-barra" aria-hidden="true" data-barra><span>Bruto <b data-sale="vrb">—</b></span> <span>Neto <b data-sale="vrn">—</b></span></p>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite" data-resultado>
+      <p class="cc-resultado-t">Valor de reemplazamiento bruto</p>
+      <p class="cc-cifra" data-sale="vrb">—</p>
+      <p class="cc-resultado-t">Valor de reemplazamiento neto</p>
+      <p class="cc-cifra" data-sale="vrn">—</p>
+      <dl class="cc-lineas">
+        <dt>Bruto por m² construido</dt><dd data-sale="vrbM2">—</dd>
+        <dt>Neto por m² construido</dt><dd data-sale="vrnM2">—</dd>
+        <dt data-sale="sueloT">Suelo</dt><dd data-sale="suelo">—</dd>
+        <dt data-sale="edificacionT">Edificación y gastos</dt><dd data-sale="edificacion">—</dd>
+        <dt data-sale="fisicaT">Depreciación física</dt><dd data-sale="fisica">—</dd>
+        <dt>Depreciación funcional</dt><dd data-sale="funcional">—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+      <div class="cc-acciones">
+        <button class="boton boton-principal" type="button" data-copiar>Copiar para Word</button>
+        <button class="boton boton-secundario" type="button" data-excel>Descargar en Excel</button>
+      </div>
+      <p class="cc-estado" data-estado></p>
+    </div>
+    <noscript><p>La calculadora necesita JavaScript. La fórmula para hacerlo a mano está justo debajo.</p></noscript>
+  </form>
+
+  <section class="cc-calc cc-ancha cc-texto vr-informe" aria-labelledby="vr-informe-t" data-informe hidden>
+    <div>
+      <h2 id="vr-informe-t">Texto y tabla para tu informe</h2>
+      <div data-parrafos></div>
+      <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Tabla para el informe">
+        <table class="cc-tabla">
+          <thead><tr><th scope="col">Concepto</th><th scope="col">Cálculo</th><th scope="col" class="cc-num">Importe (€)</th><th scope="col">Artículo</th></tr></thead>
+          <tbody data-filas></tbody>
+        </table>
+      </div>
+      <p class="vr-nota">Es lo que se lleva «Copiar para Word». Con los costes de construcción ya puestos, el artículo 75.5 te pide una cosa
+        más: la información del método con el que has valorado el suelo.</p>
+    </div>
+  </section>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Qué significa el valor de reemplazamiento en una tasación</h2>
+    <p>Es un valor técnico que sale del método del coste (artículo 17.2 de la Orden ECO/805/2003). Suma lo que cuesta tener un
+      inmueble como ese, así que no tiene por qué coincidir con lo que se paga por él en el mercado.</p>
+    <h3>Valor de reemplazamiento bruto (VRB)</h3>
+    <p>Es la suma de las inversiones necesarias para construir, en la fecha de la valoración, otro inmueble de las mismas
+      características con la tecnología y los materiales de hoy (artículo 4). También se llama coste de reposición bruto o a
+      nuevo.</p>
+    <h3>Valor de reemplazamiento neto (VRN)</h3>
+    <p>El valor de reemplazamiento neto es igual al bruto menos la depreciación física y la funcional del edificio (artículo
+      19.1). También se llama coste de reposición neto o actual.</p>
+    <h3>Si lo has visto en la tasación de tu vivienda</h3>
+    <p>Lo normal es que no sea la cifra que cuenta para la hipoteca. En una vivienda vacía o de uso propio, el valor de
+      tasación es el de comparación con otras parecidas. El neto solo hace de tope cuando no se puede calcular ese ni el de
+      actualización de rentas (artículo 45.2.c).</p>
+
+    <h2>Fórmula del valor de reemplazamiento bruto y neto</h2>
+    <p class="cc-formula">VRB = suelo + construcción por contrata + gastos necesarios</p>
+    <p class="cc-formula">VRN = VRB − depreciación física − depreciación funcional</p>
+    <p>El suelo se valora por comparación o por el <a href="calculadora-valor-residual">método residual</a> (artículo 18.2). En una
+      rehabilitación, su sitio lo ocupa el valor del edificio que se va a rehabilitar (artículo 18.1.a).</p>
+    <p>La contrata es la ejecución material más los gastos generales, en su caso, y el beneficio industrial del constructor
+      (artículo 18.3). Si tu base de costes da la ejecución material, márcalo en la calculadora y pon los dos porcentajes.</p>
+
+    <h2>Qué gastos necesarios entran y cuáles no</h2>
+    <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Gastos que entran en el valor de reemplazamiento bruto">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Qué suma en el valor de reemplazamiento bruto según el artículo 18</caption>
+        <thead><tr><th scope="col">Concepto</th><th scope="col">Entra</th><th scope="col">Artículo</th></tr></thead>
+        <tbody>
+          <tr><td>Honorarios técnicos por proyectos, dirección de obra u otros necesarios</td><td>Sí</td><td>18.4</td></tr>
+          <tr><td>Licencias y tasas de la construcción</td><td>Sí</td><td>18.4</td></tr>
+          <tr><td>Impuestos no recuperables y aranceles (notaría y registro) de la declaración de obra nueva</td><td>Sí</td><td>18.4</td></tr>
+          <tr><td>Primas de los seguros obligatorios de la edificación y la inspección técnica para calcularlas</td><td>Sí</td><td>18.4</td></tr>
+          <tr><td>Administración del promotor</td><td>Sí</td><td>18.4</td></tr>
+          <tr><td>Otros estudios necesarios</td><td>Sí</td><td>18.4</td></tr>
+          <tr><td>Beneficio del promotor</td><td>No</td><td>18.4</td></tr>
+          <tr><td>Gastos financieros, de cualquier clase</td><td>No</td><td>18.4</td></tr>
+          <tr><td>Gastos de comercialización</td><td>No</td><td>18.4</td></tr>
+          <tr><td>Elementos no esenciales que se desmontan con facilidad</td><td>No</td><td>18.3</td></tr>
+          <tr><td>Acabados e instalaciones no polivalentes, salvo en inmuebles ligados a una explotación económica</td><td>No</td><td>18.3</td></tr>
+          <tr><td>Acopios y mobiliario de una obra en curso</td><td>No</td><td>18.5</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La orden no da porcentajes. Pide los gastos medios del mercado según el inmueble, con los precios de la fecha de la
+      valoración y sin mirar quién haría la obra (artículo 18.4). En los dos casos publicados de más abajo suman un 13 % de
+      la ejecución material y un 20 % de la contrata.</p>
+
+    <h2>Depreciación física y vida útil máxima</h2>
+    <p>El artículo 19.2 admite tres formas de calcular la física, y las tres están en la calculadora:</p>
+    <ul class="gu-lista">
+      <li><strong>Amortización lineal (19.2.b).</strong> El bruto sin el suelo, por la antigüedad dividida entre la vida útil
+        total. La vida útil la estimas tú, con un máximo según el uso.</li>
+      <li><strong>Vida útil total y residual estimadas (19.2.a).</strong> Hay que justificar en el informe cómo las estimas. La
+        orden no escribe la cuenta: aquí se deprecia la parte de vida útil ya gastada, (total − residual) ÷ total.</li>
+      <li><strong>Coste de dejarlo como nuevo (19.2.c).</strong> Los costes y gastos necesarios para transformar el edificio en
+        uno nuevo de similares características.</li>
+    </ul>
+    <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Vida útil máxima según el uso">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Vida útil máxima por uso en la amortización lineal</caption>
+        <thead><tr><th scope="col">Uso del edificio</th><th scope="col" class="cc-num">Vida máxima (años)</th></tr></thead>
+        <tbody>
+          <tr><td>Residencial</td><td class="cc-num">100</td></tr>
+          <tr><td>Oficinas</td><td class="cc-num">75</td></tr>
+          <tr><td>Comercial</td><td class="cc-num">50</td></tr>
+          <tr><td>Industrial o ligado a una explotación económica</td><td class="cc-num">35</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Un edificio está destinado a un uso cuando ese uso ocupa al menos dos tercios de la superficie sobre rasante (artículo
+      4). Si ninguno llega, el máximo es la media ponderada por la superficie de cada uso (artículo 19.2.b). Un piso, un local
+      o una plaza de garaje siguen la depreciación del edificio en el que están (artículo 19.3).</p>
+    <p>La orden no nombra Ross-Heidecke. Si lo usas, entra como estimación tuya por el 19.2.a y tienes que justificarlo. Los
+      coeficientes de cada estado están en la <a href="calculadora-depreciacion-ross-heidecke">calculadora de depreciación de
+      Ross-Heidecke</a>.</p>
+
+    <h2>Ejemplo resuelto de valor de reemplazamiento</h2>
+    <p>Una vivienda unifamiliar de 35 años, con 140 m² de vivienda y 30 m² de garaje. Los importes y los porcentajes son
+      inventados para enseñar la cuenta.</p>
+    <ol class="gu-pasos">
+      <li>Construcción por contrata: 140 × 1.250 = 175.000&nbsp;€, y 30 × 700 = 21.000&nbsp;€. En total, 196.000&nbsp;€.</li>
+      <li>Gastos necesarios: 8 + 4 + 2 + 1,5 + 3 + 0,5 = 19&nbsp;% de 196.000, que son 37.240&nbsp;€.</li>
+      <li>Bruto: 95.000 de suelo + 196.000 + 37.240 = 328.240&nbsp;€. Entre 170&nbsp;m², 1.930,82&nbsp;€/m².</li>
+      <li>Depreciación física lineal: (328.240 − 95.000) × 35 ÷ 100 = 81.634&nbsp;€.</li>
+      <li>Neto: 328.240 − 81.634 = 246.606&nbsp;€. Entre 170&nbsp;m², 1.450,62&nbsp;€/m².</li>
+    </ol>
+    <h3>Comprobada con dos casos publicados</h3>
+    <ul class="gu-lista">
+      <li><a href="https://www.tinsa.es/blog/valor/valor-reemplazamiento-calcular/">Vivienda de 150&nbsp;m² y 30 años, de Tinsa</a>:
+        100.000&nbsp;€ de suelo, 1.200&nbsp;€/m² de contrata y un 20&nbsp;% de gastos. Salen los mismos 316.000&nbsp;€ de bruto y 251.200&nbsp;€ de
+        neto.</li>
+      <li><a href="https://campusvirtual.ull.es/ocw/pluginfile.php/20552/mod_resource/content/5/TEMA_05_M%C3%89TODO%20DEL%20COSTE.pdf">Primer
+        ejemplo del tema 5 de la Universidad de La Laguna</a>: salen 5.052.332,12&nbsp;€ de bruto y 5.003.872,57&nbsp;€ de neto. Es un
+        céntimo más que en el documento, que corta los decimales donde aquí se redondean.</li>
+    </ul>
+
+    <h2>En qué se diferencia de otros valores</h2>
+    <h3>Valor de mercado</h3>
+    <p>Es el precio al que podría venderse el inmueble en la fecha de la tasación, entre un vendedor voluntario y un comprador
+      independiente, sin impuestos ni gastos de comercialización (artículo 4). El de reemplazamiento suma costes.</p>
+    <h3>Valor hipotecario</h3>
+    <p>Sale de una tasación prudente de la posibilidad de vender el inmueble en el futuro, sin elementos especulativos (artículo
+      4). Para una hipoteca, en una obra en construcción o en rehabilitación el valor de tasación es el propio neto, salvo que
+      esté parada y no se prevea seguir pronto (artículo 45.1.a). En un inmueble ligado a una actividad económica es el menor
+      entre el de comparación, el de actualización y el neto (artículo 45.2.a).</p>
+    <h3>Valor a efectos de seguro</h3>
+    <p>El suelo no se asegura. Para el seguro de un inmueble hipotecado, la disposición adicional primera de la orden (apartado
+      2) pone como mínimo el bruto menos el suelo, pero se remite al Real Decreto 685/1982, que está derogado. El que lo
+      sustituyó, el Real Decreto 716/2009, pide en su artículo 10 que la suma asegurada coincida con el valor de tasación sin
+      el suelo.</p>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/eli/es/o/2003/03/27/eco805/con">Orden ECO/805/2003, de 27 de marzo, texto consolidado en
+        el BOE</a>, artículos 4, 17 a 19, 45 y 75 y disposición adicional primera.</li>
+      <li><a href="https://www.boe.es/eli/es/rd/2001/10/12/1098/con">Real Decreto 1098/2001</a>, artículo 131, gastos generales y
+        beneficio industrial en la obra pública.</li>
+      <li><a href="https://www.boe.es/eli/es/rd/2009/04/24/716/con">Real Decreto 716/2009</a>, artículo 10 y disposición
+        derogatoria, seguro de los inmuebles hipotecados.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 23 de diciembre de 2026. La calculadora hace las cuentas; el valor del suelo, los costes, los
+      gastos y la vida útil los decides tú y los justificas en tu informe. Nada de lo que escribas sale de tu navegador.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras calculadoras: <a href="calculadora-valor-residual">valor residual estático</a>,
+        <a href="calculadora-residual-dinamico">método residual dinámico</a>,
+        <a href="calculadora-depreciacion-ross-heidecke">depreciación de Ross-Heidecke</a>,
+        <a href="calculadora-homogeneizacion-testigos">homogeneización de testigos</a> y
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito judicial</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -6,6 +6,7 @@
     "peritos": "perito", "calculadora-provision-fondos-perito": "perito",
     "tasadores": "tasador", "calculadora-homogeneizacion-testigos": "tasador",
     "calculadora-depreciacion-ross-heidecke": "tasador", "calculadora-valor-residual": "tasador",
+    "calculadora-valor-reemplazamiento": "tasador", "calculadora-residual-dinamico": "tasador",
     "guia-croquis-a-escala": "tasador", "guia-testigos": "tasador", "guia-catastro-en-lote": "tasador"
   };
   var DE_CODIGO = [[/^c-tecnicos/, "tecnico"], [/^c-peritos/, "perito"]];

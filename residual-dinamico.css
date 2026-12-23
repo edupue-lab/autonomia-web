@@ -1,0 +1,55 @@
+@media (min-width: 56rem) { .cc-calc.rd { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); } }
+.rd-datos { display: grid; gap: 1.75rem; min-width: 0; }
+.rd .rd-grupo > legend { font: 740 1.4rem var(--t-titulo); font-stretch: 86%; margin-bottom: 0.75rem; }
+.rd-nota { margin: 0 0 1rem; max-width: 62ch; line-height: 1.5; }
+
+.rd-campos, .rd-uso { display: grid; grid-template-columns: repeat(auto-fill, minmax(clamp(22%, 8.25rem, 42%), 1fr)); column-gap: 1.25rem; }
+.rd-campos > .cc-campo, .rd-uso > .cc-campo { display: grid; grid-template-columns: minmax(0, 1fr); grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; margin-bottom: 1.1rem; }
+.rd .cc-campo[hidden] { display: none; }
+.rd .cc-campo label { align-self: end; font-weight: 800; }
+.rd input[type="text"], .rd select { font-size: 1.3rem; min-height: 44px; }
+.rd select { font-size: 1.1rem; }
+.rd-doble { grid-column: span 2; }
+
+.rd-usos { display: grid; gap: 1rem; }
+.rd-quitar button {
+  grid-row: 2; justify-self: start; min-height: 44px; padding: 0 0.25rem; border: 0; background: none; color: inherit;
+  font: 600 1rem var(--t-texto); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer;
+}
+.rd-quitar button:focus-visible, .rd-extra summary:focus-visible, .cc-tabla-marco:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+.rd-mas { min-height: 48px; padding: 0.6rem 1.2rem; font-size: 1rem; }
+.rd .rd-eleccion { margin-bottom: 0.75rem; }
+.rd-extra summary { display: list-item; width: fit-content; padding: 0.6rem 0; font-weight: 600; }
+.rd-extra .rd-campos { margin-top: 0.5rem; }
+
+.rd .rd-porque { margin: 0.5rem 0 0; line-height: 1.45; }
+.rd .cc-resultado .boton-principal { background: var(--sobre-amarillo); color: var(--amarillo); }
+@media (hover: hover) and (pointer: fine) { .rd .cc-resultado .boton-principal:hover { background: var(--tinta-encima); color: var(--amarillo); } }
+.rd .boton:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.rd-barra { display: none; }
+@media (max-width: 55.99rem) {
+  .rd-barra {
+    position: sticky; bottom: 0; z-index: 2; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+    margin: 0; padding: 0.6rem 1rem; background: var(--amarillo); color: var(--sobre-amarillo); font-variant-numeric: tabular-nums;
+  }
+  .rd-barra strong { font: 800 1.4rem var(--t-titulo); font-stretch: 80%; }
+}
+
+.gu-hoja.rd-flujos { max-width: none; margin: 0 0 2.5rem; }
+.rd-flujos h2 { margin-top: 0; }
+.rd-flujos p { margin: 0 0 0.75rem; }
+.rd-tabla { min-width: 61rem; margin: 0; font-size: 1rem; }
+.rd-tabla thead th, .rd-tabla thead th.cc-num { vertical-align: bottom; line-height: 1.25; white-space: normal; }
+.rd-tabla td:nth-child(2) { white-space: nowrap; }
+.rd-tabla .cc-num { padding-left: 1.1rem; }
+.rd-tabla th:first-child, .rd-tabla td:first-child { position: sticky; left: 0; background: var(--hoja); }
+:root[data-theme="dark"] .rd-tabla th:first-child, :root[data-theme="dark"] .rd-tabla td:first-child { background: var(--carpeta-1); }
+.rd-tabla tfoot th, .rd-tabla tfoot td { font-weight: 700; }
+.rd-atrasada { opacity: 0.45; }
+.gu-hoja .cc-tabla-marco { margin-inline: 0; }
+.cc-texto .cc-tabla tbody th { font-weight: 600; }
+.cc-texto .cc-tabla thead th { vertical-align: bottom; line-height: 1.3; white-space: normal; }
+.cc-texto sub, .cc-texto sup { font-size: 0.75em; line-height: 0; }
+
+@media print { .rd-barra, .rd-mas, .rd-quitar, .rd .cc-acciones { display: none; } }

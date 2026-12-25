@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio de gestión de residuos de obra: cálculo y tablas para Word</title>
+<meta name="description" content="Estima los residuos de tu obra por código LER (RD 105/2008), mira qué fracciones hay que separar y copia en Word las tablas del estudio de gestión de residuos.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-residuos-obra">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de residuos de obra para el estudio de gestión">
+<meta property="og:description" content="Toneladas y metros cúbicos por código LER, fracciones que hay que separar y coste, con las tablas del estudio listas para pegar en Word.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-residuos-obra">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="calculadora-obra.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadora-obra.js?v=1" defer></script>
+<script src="calculadora-residuos-calculo.js?v=1" defer></script>
+<script src="calculadora-residuos.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora de residuos de obra para el estudio de gestión", "url": "https://www.autonomia-ia.es/calculadora-residuos-obra",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Estimación de los residuos de construcción y demolición por código LER, separación obligatoria y valoración del coste para el estudio de gestión de residuos del Real Decreto 105/2008.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Residuos de obra", "item": "https://www.autonomia-ia.es/calculadora-residuos-obra"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza to-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Residuos de obra para tu estudio de gestión</h1>
+    <p>Pon el tipo de obra y los metros construidos. Te da las toneladas y los metros cúbicos de cada residuo con su código LER, qué
+      fracciones tienes que separar y las tablas que pide el Real Decreto 105/2008, para pegarlas en Word.</p>
+  </div>
+
+  <form class="cc-calc" data-residuos autocomplete="off" novalidate>
+    <div class="to-datos">
+      <p class="to-ejemplo" data-ejemplo>Los datos son un ejemplo. <button class="to-enlace" type="button" data-vaciar>Vaciar para poner los tuyos</button></p>
+
+      <fieldset>
+        <legend>La obra</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="to-obra">Tipo de obra</label>
+            <select id="to-obra" name="obra"></select>
+          </div>
+          <div class="cc-campo">
+            <label for="to-m2">Superficie construida (m²)</label>
+            <input id="to-m2" name="m2" type="text" inputmode="decimal" value="180">
+          </div>
+          <div class="cc-campo">
+            <label for="to-ratio">Ratio (t por m² construido)</label>
+            <input id="to-ratio" name="ratio" type="text" inputmode="decimal">
+            <small data-sale="ratioM2"></small>
+          </div>
+          <div class="cc-campo">
+            <label for="to-fuente">Densidad para pasar a m³</label>
+            <select id="to-fuente" name="fuente">
+              <option value="aparente">Aparente, en el contenedor</option>
+              <option value="costumbre">La habitual en los estudios</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tierras de la excavación</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="to-excavado">Volumen excavado (m³)</label>
+            <input id="to-excavado" name="excavado" type="text" inputmode="decimal" value="120">
+            <small>Medido en el terreno. Vacío, cuenta las tierras del ratio.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="to-reutilizado">Se reutiliza (%)</label>
+            <input id="to-reutilizado" name="reutilizado" type="text" inputmode="decimal" value="25">
+            <small>Tierra limpia con el destino acreditado. No es residuo (artículo 3.1.a).</small>
+          </div>
+          <div class="cc-campo">
+            <label for="to-suelo">Terreno</label>
+            <select id="to-suelo" name="suelo"></select>
+          </div>
+          <div class="cc-campo">
+            <label for="to-contenedor">Contenedor de obra (m³)</label>
+            <input id="to-contenedor" name="contenedor" type="text" inputmode="decimal" value="7">
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t">Residuos previstos</p>
+      <p class="cc-cifra" data-sale="t">—</p>
+      <dl class="cc-lineas">
+        <dt>Volumen aparente</dt><dd data-sale="m3">—</dd>
+        <dt>Tierras y piedras</dt><dd data-sale="tierras">—</dd>
+        <dt>Todo lo demás</dt><dd data-sale="sinTierras">—</dd>
+        <dt>Peligrosos</dt><dd data-sale="peligrosos">—</dd>
+        <dt>Fracciones que superan el umbral del RD 105/2008</dt><dd data-sale="separar">—</dd>
+        <dt>Coste de la gestión</dt><dd data-sale="coste">—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+      <div class="cc-acciones">
+        <button class="boton boton-principal" type="button" data-copiar>Copiar para Word</button>
+        <button class="boton boton-secundario" type="button" data-excel>Descargar en Excel</button>
+      </div>
+      <p class="cc-estado" data-estado></p>
+    </div>
+
+    <details class="to-detalle">
+      <summary>Cambiar porcentajes, densidades y precios de cada residuo</summary>
+      <p class="to-nota">Los precios están vacíos a propósito. Pon el de tu gestor o el de tu base, con transporte y canon incluidos, y sale el
+        capítulo de coste.</p>
+      <table class="to-tabla">
+        <caption class="oculto-visual">Porcentaje, densidad y precio de cada residuo</caption>
+        <thead><tr><th scope="col">Residuo</th><th scope="col">% en peso</th><th scope="col">Densidad (t/m³)</th><th scope="col">Precio (€/t)</th><th scope="col" class="cc-num">Toneladas</th><th scope="col" class="cc-num">m³</th></tr></thead>
+        <tbody data-filas></tbody>
+        <tfoot><tr><th scope="row">Total</th><td data-sale="sumaPct">—</td><td></td><td data-sale="coste">—</td><td class="cc-num" data-sale="t">—</td><td class="cc-num" data-sale="m3">—</td></tr></tfoot>
+      </table>
+    </details>
+    <noscript><p>La calculadora necesita JavaScript. Los ratios y la cuenta para hacerla a mano están justo debajo.</p></noscript>
+  </form>
+
+  <section class="cc-calc cc-ancha to-informe" aria-labelledby="to-informe-t" data-informe hidden>
+    <div>
+      <h2 id="to-informe-t">Tu estudio, apartado por apartado</h2>
+      <p class="to-nota">Es lo que se lleva «Copiar para Word». Donde pone [Completar] falta lo que solo sabes tú de esa obra.</p>
+      <div data-bloques></div>
+    </div>
+  </section>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Cuándo hace falta un estudio de gestión de residuos</h2>
+    <p>Lo lleva el proyecto de ejecución de cualquier obra que genere residuos de construcción y demolición (artículo 4.1.a del Real
+      Decreto 105/2008). Quedan fuera las obras menores de reparación en una vivienda, un comercio o una oficina que no necesitan
+      proyecto firmado. Esas siguen la ordenanza del ayuntamiento (disposición adicional primera).</p>
+    <p>Si pides la licencia con un proyecto básico, ya tiene que llevar la estimación, la prevención, el destino, la separación y el coste.
+      En una demolición, una rehabilitación o una reforma se añade el inventario de residuos peligrosos (artículo 4.2).</p>
+    <p>El estudio lo encarga el promotor y va en el proyecto. El plan de gestión lo prepara después quien ejecuta la obra, y la dirección
+      facultativa lo aprueba (artículo 5.1).</p>
+
+    <h2>Cómo se calcula</h2>
+    <p class="cc-formula">Toneladas = m² construidos × ratio × % en peso ÷ 100</p>
+    <p class="cc-formula">Metros cúbicos = toneladas ÷ densidad aparente</p>
+    <p>El real decreto pide las cantidades en toneladas y en metros cúbicos, pero no da ningún ratio. Los de esta página son estadísticos y
+      salen del anexo I del Decreto 112/2012 del País Vasco, que publica un ratio y un reparto por tipo de obra. Fuera del País Vasco son
+      una referencia, y puedes cambiarlos todos. Si tienes mediciones del proyecto, úsalas antes que cualquier ratio.</p>
+    <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Ratios de residuos por tipo de obra">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Toneladas de residuos por metro cuadrado construido según el tipo de obra</caption>
+        <thead><tr><th scope="col">Tipo de obra</th><th scope="col" class="cc-num">t por m²</th><th scope="col" class="cc-num">Hormigón</th><th scope="col" class="cc-num">Cerámicos</th></tr></thead>
+        <tbody>
+          <tr><td>Obra nueva residencial</td><td class="cc-num">0,0841</td><td class="cc-num">23 %</td><td class="cc-num">37,6 %</td></tr>
+          <tr><td>Obra nueva industrial</td><td class="cc-num">0,0841</td><td class="cc-num">33,1 %</td><td class="cc-num">30 %</td></tr>
+          <tr><td>Reforma</td><td class="cc-num">0,903</td><td class="cc-num">5,25 %</td><td class="cc-num">51,78 %</td></tr>
+          <tr><td>Demolición residencial, hormigón</td><td class="cc-num">1,13</td><td class="cc-num">20,5 %</td><td class="cc-num">54 %</td></tr>
+          <tr><td>Demolición residencial, fábrica</td><td class="cc-num">0,71</td><td class="cc-num">7 %</td><td class="cc-num">54 %</td></tr>
+          <tr><td>Demolición residencial, madera</td><td class="cc-num">0,65</td><td class="cc-num">5 %</td><td class="cc-num">52 %</td></tr>
+          <tr><td>Demolición industrial, hormigón</td><td class="cc-num">0,835</td><td class="cc-num">46,5 %</td><td class="cc-num">25 %</td></tr>
+          <tr><td>Demolición industrial, fábrica</td><td class="cc-num">0,598</td><td class="cc-num">10,5 %</td><td class="cc-num">54 %</td></tr>
+          <tr><td>Demolición industrial, metal</td><td class="cc-num">1</td><td class="cc-num">27 %</td><td class="cc-num">15 %</td></tr>
+          <tr><td>Demolición industrial, mixta</td><td class="cc-num">0,9175</td><td class="cc-num">33,25 %</td><td class="cc-num">20,2 %</td></tr>
+          <tr><td>Demolición de viales</td><td class="cc-num">0,62</td><td class="cc-num">8,03 %</td><td class="cc-num">0 %</td></tr>
+          <tr><td>Urbanización</td><td class="cc-num">0,01875</td><td class="cc-num">16,7 %</td><td class="cc-num">3 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>El decreto da el papel con el código 03 03 08. Aquí va con el 15 01 01, el de los envases de papel y cartón, que es el que usa la guía
+      catalana.</p>
+
+    <h3>Qué densidad usar</h3>
+    <p>Muchos estudios usan 1,5 t/m³ para el hormigón, los ladrillos y los metales. Es una costumbre heredada de modelos antiguos y ningún
+      artículo la impone. En el contenedor el residuo va suelto y ocupa bastante más. Con las densidades aparentes de la guía de la
+      Agència de Residus de Catalunya, los residuos de 1.000&nbsp;m² de obra nueva pasan de 71 a 163&nbsp;m³. Por eso la página usa las
+      aparentes, y te deja elegir las otras. La guía no da la de los residuos municipales ni una para los peligrosos en general, y ahí hemos puesto 0,5&nbsp;t/m³.
+      Repasa la de los metales en un derribo: la guía da 4,44&nbsp;t/m³, que es chatarra muy compacta.</p>
+
+    <h2>Qué residuos hay que separar</h2>
+    <p>Hoy conviven dos normas. El Real Decreto 105/2008 obliga a separar una fracción cuando supera su cantidad. La Ley 7/2022 obliga
+      desde el 1 de julio de 2022 a clasificar varias fracciones, sin ninguna cantidad mínima y mejor en la propia obra.</p>
+    <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Fracciones que hay que separar">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Umbrales del Real Decreto 105/2008 y fracciones de la Ley 7/2022</caption>
+        <thead><tr><th scope="col">Fracción</th><th scope="col" class="cc-num">RD 105/2008, más de</th><th scope="col">Ley 7/2022</th></tr></thead>
+        <tbody>
+          <tr><td>Hormigón</td><td class="cc-num">80 t</td><td>Siempre (minerales)</td></tr>
+          <tr><td>Ladrillos, tejas y cerámicos</td><td class="cc-num">40 t</td><td>Siempre (minerales)</td></tr>
+          <tr><td>Metal</td><td class="cc-num">2 t</td><td>Siempre</td></tr>
+          <tr><td>Madera</td><td class="cc-num">1 t</td><td>Siempre</td></tr>
+          <tr><td>Vidrio</td><td class="cc-num">1 t</td><td>Siempre</td></tr>
+          <tr><td>Plástico</td><td class="cc-num">0,5 t</td><td>Siempre</td></tr>
+          <tr><td>Papel y cartón</td><td class="cc-num">0,5 t</td><td>No la nombra</td></tr>
+          <tr><td>Yeso</td><td class="cc-num">Sin umbral</td><td>Siempre</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La ley también manda apartar lo que se pueda reutilizar, como tejas, sanitarios o elementos estructurales. Y desde el 1 de enero de 2024
+      la demolición tiene que ser selectiva (artículo 30.3).</p>
+
+    <h2>Lo que cambia según la comunidad autónoma</h2>
+    <ul class="gu-lista">
+      <li>En el País Vasco los umbrales de separación son más bajos: 10&nbsp;t para el hormigón y para los cerámicos, y siempre para
+        madera, metal, plástico y yeso (Decreto 112/2012).</li>
+      <li>La fianza la fija cada comunidad y se pide con la licencia. Si la obra lleva estudio, se calcula sobre su presupuesto
+        (artículo 6.3), y por eso el capítulo de coste tiene que ser realista. Mira la norma de tu comunidad y la ordenanza de tu ayuntamiento.</li>
+      <li>Hay comunidades y ayuntamientos con su propio impreso. Las tablas de aquí te sirven para rellenarlo.</li>
+    </ul>
+
+    <h2>Ejemplo resuelto</h2>
+    <p>Una vivienda unifamiliar nueva de 180&nbsp;m², con 120&nbsp;m³ de excavación en tierra vegetal de la que se reutiliza el 25&nbsp;% en la parcela.</p>
+    <ol class="gu-pasos">
+      <li>Residuos de la obra: 180 × 0,0841 = 15,14&nbsp;t.</li>
+      <li>Madera: 15,14 × 9,5&nbsp;% = 1,44&nbsp;t. Con 0,25&nbsp;t/m³ ocupa 5,76&nbsp;m³. Supera la tonelada del real decreto.</li>
+      <li>Cerámicos: 15,14 × 37,6&nbsp;% = 5,69&nbsp;t y 6,32&nbsp;m³. No llegan a 40&nbsp;t, pero la Ley 7/2022 los manda clasificar igual.</li>
+      <li>Tierras: 120 × 75&nbsp;% × 1,7 = 153&nbsp;t. Sueltas, a 1,41&nbsp;t/m³, son 108,51&nbsp;m³.</li>
+      <li>Total: 167,37&nbsp;t y 137,39&nbsp;m³. Las tierras medidas sustituyen a las del ratio, para no contarlas dos veces.</li>
+    </ol>
+
+    <h3>Contrastada con otras fuentes</h3>
+    <ul class="gu-lista">
+      <li>La guía de la Agència de Residus de Catalunya, hecha con los colegios de arquitectos y de aparejadores, da 84,13&nbsp;kg/m² en obra nueva,
+        710 en el derribo de una vivienda de fábrica y 1.130 en una de hormigón. Aquí salen 84,1, 710 y 1.130. El reparto entre materiales sí cambia
+        de una guía a otra.</li>
+      <li>Con los porcentajes, las densidades y el ratio de un estudio de gestión publicado para una obra pública de 5.444&nbsp;m², salen sus mismas
+        toneladas y sus mismos metros cúbicos, con una diferencia de una centésima.</li>
+    </ul>
+
+    <h2>Lo que te queda por escribir</h2>
+    <p>Las medidas de prevención, los planos de las instalaciones, el pliego y, si hay derribo o reforma, el inventario de peligrosos. El texto
+      copiado ya trae su apartado con lo que pide cada uno.</p>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2008-2486">Real Decreto 105/2008, texto consolidado en el BOE</a>, artículos 2 a 6 y
+        disposición adicional primera.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809">Ley 7/2022, de residuos y suelos contaminados</a>, artículo 30.</li>
+      <li><a href="https://www.euskadi.eus/bopv2/datos/2012/09/1203962a.pdf">Decreto 112/2012 del País Vasco</a>, anexo I: ratios y porcentajes. El
+        Gobierno Vasco sacó en 2026 a consulta su sustitución, así que confirma que sigue vigente si tu obra está allí.</li>
+      <li><a href="https://www.eic.cat/gfe/docs/5605.pdf">Guía para la redacción del estudio de gestión de residuos, de la Agència de Residus de
+        Catalunya</a> (en catalán): densidades aparentes y tierras.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 23 de diciembre de 2026. Los ratios son una estimación, y el estudio lo firma el técnico con los datos de su obra.
+      Nada de lo que escribas sale de tu navegador.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras herramientas para la obra: <a href="calculadora-lotes-hormigon">lotes y ensayos del hormigón</a>,
+        <a href="bc3-a-excel">abrir un BC3 y pasarlo a Excel</a> y
+        <a href="calculadora-patron-sombras-ce3x">patrón de sombras para CE3X</a>. También están la
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito judicial</a> y
+        <a href="calculadoras">todas las calculadoras</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -698,8 +698,9 @@ a.carpeta:focus-visible { outline-offset: -3px; }
 .pie-marca span:nth-child(9) { height: 100%; background: var(--marca-5); clip-path: polygon(0 1.25rem, 0.75rem 0, calc(100% - 0.75rem) 0, 100% 1.25rem, 100% 100%, 0 100%); }
 .pie-fila { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; color: var(--sobre-oscuro-suave); }
 .pie-fila p { margin: 0; }
-.pie-fila { row-gap: 0.75rem; }
+.pie-fila { row-gap: 0.75rem; align-items: center; }
 .pie-oficios { line-height: 2.75rem; }
+.pie-oficios a { white-space: nowrap; }
 .pie-calculadoras { max-width: 60ch; margin: 0 0 1.75rem; color: var(--sobre-oscuro); font-size: var(--s-texto); }
 .pie a { color: var(--sobre-oscuro); }
 .pie :focus-visible { outline-color: var(--sobre-oscuro); }

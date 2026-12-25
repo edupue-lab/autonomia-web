@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factura rectificativa: calculadora, ejemplo y Excel gratis</title>
+<meta name="description" content="Haz tu factura rectificativa por diferencias o por sustitución: importes con IVA y retención, texto que hay que poner, plazo y modelo 303. Descarga en Excel.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-factura-rectificativa">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Factura rectificativa: calculadora, ejemplo y Excel">
+<meta property="og:description" content="Pon la factura original y lo que ha pasado: te da los importes por diferencias o por sustitución, el texto, el plazo y el 303.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-factura-rectificativa">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="factura-herramientas.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadoras-calculo.js?v=2" defer></script>
+<script src="factura-rectificativa-calculo.js?v=2" defer></script>
+<script src="factura-excel.js?v=1" defer></script>
+<script src="factura-herramientas.js?v=2" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora de factura rectificativa", "url": "https://www.autonomia-ia.es/calculadora-factura-rectificativa",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Importes de la factura rectificativa por diferencias y por sustitución, texto con su artículo, plazo y declaración del IVA, con descarga en Excel.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Factura rectificativa", "item": "https://www.autonomia-ia.es/calculadora-factura-rectificativa"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza fh-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Factura rectificativa: calculadora y plantilla</h1>
+    <p>Di qué ha pasado con la factura y cómo tenía que ser. Salen los importes de la rectificativa, en negativo o en
+      positivo, el texto que hay que ponerle, el plazo que tienes y en qué modelo 303 va. Se descarga en Excel.</p>
+  </div>
+
+  <form class="cc-calc" data-factura="rectificativa" autocomplete="off" novalidate>
+    <div class="fh-datos">
+      <p class="fh-ejemplo" data-ejemplo>Los datos son un ejemplo. <button class="fh-enlace" type="button" data-vaciar>Vaciar para poner los tuyos</button></p>
+      <fieldset>
+        <legend>Qué ha pasado</legend>
+        <div class="cc-campos">
+          <div class="cc-campo fh-ancho">
+            <label for="fh-motivo">Motivo</label>
+            <select id="fh-motivo" name="motivo"></select>
+          </div>
+          <fieldset class="cc-campo fh-ancho">
+            <legend>Tu cliente es</legend>
+            <div class="cc-opciones">
+              <label><input type="radio" name="particular" value="no" checked> Una empresa o un profesional</label>
+              <label><input type="radio" name="particular" value="si"> Un particular</label>
+            </div>
+          </fieldset>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>La factura original</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="fh-base">Base imponible (€)</label>
+            <input id="fh-base" name="base" type="text" inputmode="decimal" value="1.000">
+          </div>
+          <div class="cc-campo">
+            <label for="fh-iva">IVA</label>
+            <select id="fh-iva" name="iva">
+              <option value="21" selected>21 %, el general</option>
+              <option value="10">10 %, reducido</option>
+              <option value="4">4 %, superreducido</option>
+              <option value="0">Sin IVA (operación exenta)</option>
+            </select>
+          </div>
+          <div class="cc-campo">
+            <label for="fh-retencion">Retención del IRPF</label>
+            <select id="fh-retencion" name="retencion">
+              <option value="15" selected>15 %, la general</option>
+              <option value="7">7 %, el año de inicio y los dos siguientes</option>
+              <option value="0">Sin retención</option>
+            </select>
+          </div>
+          <div class="cc-campo">
+            <label for="fh-numero">Número</label>
+            <input id="fh-numero" name="numero" type="text" value="2026-031">
+          </div>
+          <div class="cc-campo">
+            <label for="fh-fecha-factura">Fecha de la factura</label>
+            <input id="fh-fecha-factura" name="fechaFactura" type="date" value="2026-10-15">
+          </div>
+          <div class="cc-campo">
+            <label for="fh-fecha" data-sale="fechaT">Fecha de la operación</label>
+            <input id="fh-fecha" name="fecha" type="date" value="2026-10-15">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Cómo tenía que ser</legend>
+        <div class="cc-campos">
+          <div class="cc-campo" data-con="base">
+            <label for="fh-base-nueva" data-sale="baseNuevaT">Base después del descuento (€)</label>
+            <input id="fh-base-nueva" name="baseNueva" type="text" inputmode="decimal" value="800">
+          </div>
+          <div class="cc-campo" data-con="iva" hidden>
+            <label for="fh-iva-nuevo">IVA correcto</label>
+            <select id="fh-iva-nuevo" name="ivaNuevo">
+              <option value="21">21 %, el general</option>
+              <option value="10" selected>10 %, reducido</option>
+              <option value="4">4 %, superreducido</option>
+              <option value="0">Sin IVA (operación exenta)</option>
+            </select>
+          </div>
+          <div class="cc-campo" data-con="retencion" hidden>
+            <label for="fh-retencion-nueva">Retención correcta</label>
+            <select id="fh-retencion-nueva" name="retencionNueva">
+              <option value="15">15 %, la general</option>
+              <option value="7" selected>7 %, el año de inicio y los dos siguientes</option>
+              <option value="0">Sin retención</option>
+            </select>
+          </div>
+          <div class="cc-campo" data-con="cuota" hidden>
+            <label for="fh-impagado">Lo que te deben de esa factura (€)</label>
+            <input id="fh-impagado" name="impagado" type="text" inputmode="decimal">
+            <small>Vacío si no te han pagado nada.</small>
+          </div>
+          <p class="fh-nota fh-ancho" data-con="nada" hidden>Los importes se quedan igual. En la factura nueva escribe bien el dato que estaba mal.</p>
+          <fieldset class="cc-campo fh-ancho">
+            <legend>La hago</legend>
+            <div class="cc-opciones">
+              <label><input type="radio" name="forma" value="diferencias" checked> Por diferencias</label>
+              <label><input type="radio" name="forma" value="sustitucion"> Por sustitución</label>
+            </div>
+          </fieldset>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t" data-sale="titulo">Tu cliente paga de menos</p>
+      <p class="cc-cifra" data-sale="cifra">—</p>
+      <p class="fh-subtitulo" data-sale="subtitulo">Lo que pones en la rectificativa</p>
+      <dl class="cc-lineas">
+        <dt>Base imponible</dt><dd data-sale="base">—</dd>
+        <dt>IVA</dt><dd data-sale="cuotaIva">—</dd>
+        <dt>Total de la factura</dt><dd data-sale="total">—</dd>
+        <dt>Retención del IRPF</dt><dd data-sale="cuotaRetencion">—</dd>
+        <dt class="cc-total">Total con la retención</dt><dd class="cc-total" data-sale="cobrar">—</dd>
+        <dt data-sustitucion hidden>Rectificación de la base</dt><dd data-sustitucion data-sale="rectBase" hidden>—</dd>
+        <dt data-sustitucion hidden>Rectificación del IVA</dt><dd data-sustitucion data-sale="rectIva" hidden>—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+      <div class="cc-acciones">
+        <button class="boton boton-principal" type="button" data-excel>Descargar en Excel</button>
+        <button class="boton boton-secundario" type="button" data-copiar>Copiar el texto</button>
+      </div>
+      <p class="cc-estado" data-estado role="status" aria-live="polite"></p>
+    </div>
+    <noscript><p>La calculadora necesita JavaScript. Más abajo está el ejemplo hecho a mano.</p></noscript>
+  </form>
+
+  <section class="gu-hoja cc-texto fh-hoja" data-hoja hidden aria-label="Tu rectificativa">
+    <div data-si-rectifica>
+      <h2>El texto para la factura nueva</h2>
+      <p class="fh-texto" data-texto></p>
+      <h2>Qué hacer con ella</h2>
+      <ul class="gu-lista" data-pasos></ul>
+    </div>
+    <h2>Antes y después</h2>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Importes de la factura original, de la correcta y su diferencia, en euros</caption>
+      <thead><tr><th scope="col">En euros</th><th scope="col" class="cc-num">Original</th><th scope="col" class="cc-num">Correcta</th><th scope="col" class="cc-num">Diferencia</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Base</th><td class="cc-num" data-sale="antes-base">—</td><td class="cc-num" data-sale="despues-base">—</td><td class="cc-num" data-sale="dif-base">—</td></tr>
+        <tr><th scope="row">IVA</th><td class="cc-num" data-sale="antes-cuotaIva">—</td><td class="cc-num" data-sale="despues-cuotaIva">—</td><td class="cc-num" data-sale="dif-cuotaIva">—</td></tr>
+        <tr><th scope="row">Total</th><td class="cc-num" data-sale="antes-total">—</td><td class="cc-num" data-sale="despues-total">—</td><td class="cc-num" data-sale="dif-total">—</td></tr>
+        <tr><th scope="row">Retención</th><td class="cc-num" data-sale="antes-cuotaRetencion">—</td><td class="cc-num" data-sale="despues-cuotaRetencion">—</td><td class="cc-num" data-sale="dif-cuotaRetencion">—</td></tr>
+        <tr><th scope="row">A cobrar</th><td class="cc-num" data-sale="antes-cobrar">—</td><td class="cc-num" data-sale="despues-cobrar">—</td><td class="cc-num" data-sale="dif-cobrar">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Por diferencias o por sustitución</h2>
+    <p>El Reglamento de facturación admite las dos formas (artículo 15.5). Por diferencias pones solo lo que cambia, con su
+      signo. Por sustitución pones los importes correctos completos y, además, cuánto rectificas. Este es el ejemplo que
+      usa la Agencia Tributaria: una factura de 1.000 € de base que tenía que ser de 800 €.</p>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">La misma rectificación, por diferencias y por sustitución</caption>
+      <thead><tr><th scope="col">En la rectificativa</th><th scope="col" class="cc-num">Por diferencias</th><th scope="col" class="cc-num">Por sustitución</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Base imponible</th><td class="cc-num">−200,00 €</td><td class="cc-num">800,00 €</td></tr>
+        <tr><th scope="row">IVA del 21 %</th><td class="cc-num">−42,00 €</td><td class="cc-num">168,00 €</td></tr>
+        <tr><th scope="row">Total de la factura</th><td class="cc-num">−242,00 €</td><td class="cc-num">968,00 €</td></tr>
+        <tr><th scope="row">Importe de la rectificación</th><td class="cc-num">es la propia factura</td><td class="cc-num">−200 € y −42 €</td></tr>
+      </tbody>
+    </table>
+    <p>Con una retención del 15 %, la diferencia de retención son 30 €, así que el cliente paga 212 € menos, o se los devuelves si ya te había pagado.</p>
+
+    <h2>Qué tiene que llevar</h2>
+    <p>Los mismos datos que cualquier factura y, además, estos:</p>
+    <ul class="gu-lista">
+      <li>Un número de una serie propia, solo para rectificativas (artículo 6.1.a del Reglamento de facturación).</li>
+      <li>Que es una factura rectificativa, y por qué se hace.</li>
+      <li>El número y la fecha de la factura que corrige. Una sola rectificativa puede corregir varias si las nombra todas.</li>
+      <li>La base y el IVA de la rectificación, en una de las dos formas de arriba.</li>
+    </ul>
+
+    <h2>Cuándo no hace falta</h2>
+    <ul class="gu-lista">
+      <li>Si te has equivocado en la retención del IRPF. No es un dato obligatorio de la factura, y Tributos dice que no
+        obliga a rectificar (consulta V1269-25). Puedes cambiarla por otra factura, que no será una rectificativa.</li>
+      <li>Si te devuelven mercancía y le haces otra venta al mismo cliente con el mismo IVA. Puedes restar la
+        devolución en esa factura (artículo 15.2).</li>
+      <li>Si cambias un tique por una factura completa y el tique estaba bien (artículo 15.6).</li>
+    </ul>
+
+    <h2>Recuperar el IVA de una factura que no te pagan</h2>
+    <p>La base se queda igual y lo que baja es el IVA. En el ejemplo de 1.000 €, la rectificativa por diferencias lleva base
+      0 € y cuota −210 €. Estas son las condiciones del artículo 80.Cuatro de la Ley del IVA:</p>
+    <ul class="gu-lista">
+      <li>Han pasado seis meses o un año desde la operación. Quien facturó hasta 6.010.121,04 € el año anterior elige
+        entre los dos plazos; los demás esperan el año.</li>
+      <li>La haces en los seis meses siguientes. Si se te pasa, pierdes ese IVA por esta vía.</li>
+      <li>La factura está en tu libro de emitidas y has reclamado el pago de una forma que se pueda probar.</li>
+      <li>El cliente es una empresa o un profesional. Si es un particular, la base tiene que pasar de 50 €.</li>
+      <li>Se lo comunicas a Hacienda en un mes, por su sede electrónica.</li>
+    </ul>
+    <p>Si te han pagado una parte, la ley entiende que lo cobrado ya llevaba su parte de IVA, en la misma proporción (artículo
+      80.Cinco.4.ª). La ley no dice cómo se hace ese reparto cuando la factura lleva además retención, así que la calculadora
+  no lo calcula. Consúltalo con tu gestor.</p>
+    <p>No vale para lo que esté cubierto por una hipoteca u otra garantía real, un aval bancario o un seguro de crédito, ni entre empresas vinculadas, ni en general con clientes de fuera de España. En un
+      concurso de acreedores el camino es otro: el artículo 80.Tres. El plazo acaba a los tres meses de que
+  se publique en el BOE, según el Manual de IVA de la Agencia Tributaria: el mes que tienen los acreedores para comunicar sus créditos y dos más.</p>
+
+    <h2>La plantilla de Excel y VERI*FACTU</h2>
+    <p>El Excel lleva fórmulas sencillas y ninguna macro. La Agencia Tributaria dice que una hoja de cálculo usada solo para
+  hacer, imprimir y guardar facturas queda fuera del reglamento de VERI*FACTU; si con ella generas tus libros de IVA o
+  de IRPF, entra.</p>
+  <p>Quien factura con un programa y está obligado por ese reglamento tiene que tenerlo adaptado antes del 6 de octubre de
+  2028. El plazo es el mismo para las sociedades y para los autónomos. Sale de la <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840#df-4">disposición
+  final cuarta del Real Decreto 1007/2023</a>, que cambió por última vez el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-24701">Real Decreto-ley 43/2026</a>, y
+  son 24 meses desde que entró en vigor la <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-20587">Orden HAC/1028/2026</a>, el 6 de octubre de 2026. Lo miramos en
+  el BOE el 23 de diciembre de 2026. Esta fecha ya se ha movido antes, así que vuelve a mirarla antes de contar con ella.</p>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696#a15">Reglamento de facturación, Real Decreto 1619/2012</a>, artículos 6, 15 y 18: la serie propia, cuándo y cómo se
+    rectifica y hasta cuándo se manda. En el BOE.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a80">Ley 37/1992 del IVA</a>, artículos 80, 89, 90 y 91: el impago, el concurso, los
+    errores y los tipos del 21, el 10 y el 4 %. Y <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925#a24">Reglamento del IVA</a>, artículo 24: el aviso a Hacienda en un mes.</li>
+    <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a95">Reglamento del IRPF</a>, artículo 95.1: el 15 % de retención, o el 7 % el año en que empiezas y los
+    dos siguientes, si el año anterior no ejercías ninguna actividad profesional.</li>
+    <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#a28">Ley Concursal</a>, artículo 28: el mes de los acreedores, desde que el concurso sale en el BOE.</li>
+      <li><a href="https://sede.agenciatributaria.gob.es/Sede/iva.html">Agencia Tributaria, página del IVA</a>. En su apartado de sistemas informáticos de
+        facturación, las preguntas frecuentes sobre procedimientos de facturación traen las claves R1 a R4 y los ejemplos.</li>
+      <li><a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2026/capitulo-10-obligac-formales-suj-registro/obligaciones-materia-facturacion/facturas-rectificacion.html">Manual
+        práctico de IVA 2026</a>, facturas de rectificación, y
+    <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2026/capitulo-04-sujetos-pasivos-repercusion-impositivo/importe-sobre-que-se-aplica-bi/entregas-bienes-prestaciones-servicios/modificacion-base-imponible.html">modificación
+    de la base imponible</a>, con el plazo del concurso.</li>
+      <li><a href="https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1269-25">Consulta V1269-25</a> de la Dirección General de Tributos, sobre la retención mal puesta.</li>
+      <li>En ese mismo apartado están las preguntas frecuentes sobre las hojas de cálculo y la nota con el plazo de 2028.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 23 de diciembre de 2026. Las cuentas y la información son orientativas. Si dudas, que tu
+      gestor revise la factura antes de mandarla o de tocar un 303: esta página no le sustituye. Sirve para el IVA de la Península y Baleares; Canarias, Ceuta y
+      Melilla tienen su impuesto.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras calculadoras: <a href="calculadora-factura-suplidos">factura con suplidos</a>,
+        <a href="calculadora-factura-autonomo">factura con IVA y retención</a> y
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito judicial</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

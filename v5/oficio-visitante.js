@@ -1,15 +1,16 @@
 (function (d, w) {
   "use strict";
-  var OFICIOS = ["tecnico", "perito", "tasador", "arquitecto"];
+  var OFICIOS = ["tecnico", "perito", "tasador", "arquitecto", "gestor"];
   var DE_PAGINA = {
     "aparejadores": "tecnico", "bc3-a-excel": "tecnico", "calculadora-patron-sombras-ce3x": "tecnico",
+    "calculadora-residuos-obra": "tecnico", "calculadora-lotes-hormigon": "tecnico",
     "peritos": "perito", "calculadora-provision-fondos-perito": "perito",
     "tasadores": "tasador", "calculadora-homogeneizacion-testigos": "tasador",
     "calculadora-depreciacion-ross-heidecke": "tasador", "calculadora-valor-residual": "tasador",
     "calculadora-valor-reemplazamiento": "tasador", "calculadora-residual-dinamico": "tasador",
     "guia-croquis-a-escala": "tasador", "guia-testigos": "tasador", "guia-catastro-en-lote": "tasador"
   };
-  var DE_CODIGO = [[/^c-tecnicos/, "tecnico"], [/^c-peritos/, "perito"]];
+  var DE_CODIGO = [[/^c-tecnicos/, "tecnico"], [/^c-peritos/, "perito"], [/^c-gestor/, "gestor"]];
 
   function delVisitante() {
     var q = new URLSearchParams(w.location.search);

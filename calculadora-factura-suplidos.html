@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factura con suplidos: calculadora y plantilla en Excel</title>
+<meta name="description" content="Calcula una factura con suplidos: honorarios con IVA y retención, y los gastos pagados por el cliente aparte y sin IVA. Con ejemplo, asiento y Excel gratis.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-factura-suplidos">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Factura con suplidos: calculadora y plantilla en Excel">
+<meta property="og:description" content="Qué gasto es un suplido, qué va en la base y cuánto te tiene que pagar el cliente, con la factura en Excel.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-factura-suplidos">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="factura-herramientas.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadoras-calculo.js?v=2" defer></script>
+<script src="factura-suplidos-calculo.js?v=1" defer></script>
+<script src="factura-excel.js?v=1" defer></script>
+<script src="factura-herramientas.js?v=2" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora de factura con suplidos", "url": "https://www.autonomia-ia.es/calculadora-factura-suplidos",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Factura de profesional con honorarios, IVA, retención del IRPF y suplidos del artículo 78.Tres.3.º de la Ley del IVA, con descarga en Excel.",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Factura con suplidos", "item": "https://www.autonomia-ia.es/calculadora-factura-suplidos"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza fh-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Factura con suplidos: calculadora y plantilla</h1>
+    <p>Un suplido es dinero que adelantas por tu cliente, como la tasa del registro o la notaría. Se lo cobras por lo que
+      costó, sin IVA y sin retención. Pon tus honorarios y los gastos, y verás cuánto te tiene que pagar. La factura se
+      descarga en Excel.</p>
+  </div>
+
+  <form class="cc-calc" data-factura="suplidos" autocomplete="off" novalidate>
+    <div class="fh-datos">
+      <p class="fh-ejemplo" data-ejemplo>Los datos son un ejemplo. <button class="fh-enlace" type="button" data-vaciar>Vaciar para poner los tuyos</button></p>
+      <fieldset>
+        <legend>Tu trabajo</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="fh-honorarios">Honorarios, sin IVA (€)</label>
+            <input id="fh-honorarios" name="honorarios" type="text" inputmode="decimal" value="600">
+          </div>
+          <div class="cc-campo">
+            <label for="fh-iva">IVA</label>
+            <select id="fh-iva" name="iva">
+              <option value="21" selected>21 %, el general</option>
+              <option value="10">10 %, reducido</option>
+              <option value="4">4 %, superreducido</option>
+              <option value="0">Sin IVA (operación exenta)</option>
+            </select>
+          </div>
+          <div class="cc-campo">
+            <label for="fh-retencion">Retención del IRPF</label>
+            <select id="fh-retencion" name="retencion">
+              <option value="15" selected>15 %, la general</option>
+              <option value="7">7 %, el año de inicio y los dos siguientes</option>
+              <option value="0">Sin retención</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Lo que has pagado</legend>
+        <table class="fh-gastos">
+          <caption class="oculto-visual">Gastos pagados, con su importe y a nombre de quién va el justificante</caption>
+          <thead><tr><th scope="col">Concepto</th><th scope="col">Importe con IVA (€)</th><th scope="col">Factura o recibo a nombre</th><th scope="col">IVA del recibo</th></tr></thead>
+          <tbody>
+            <tr data-gasto>
+              <td data-et="Concepto"><input type="text" name="c1" value="Tasa del registro" aria-label="Concepto del gasto 1"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i1" inputmode="decimal" value="48,50" aria-label="Importe del gasto 1, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q1" aria-label="A nombre de quién va el gasto 1"><option value="cliente" selected>Del cliente</option><option value="mio">A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v1" aria-label="IVA que lleva el recibo del gasto 1"><option value="21" selected>21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+            <tr data-gasto>
+              <td data-et="Concepto"><input type="text" name="c2" value="Copia en la notaría" aria-label="Concepto del gasto 2"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i2" inputmode="decimal" value="92,30" aria-label="Importe del gasto 2, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q2" aria-label="A nombre de quién va el gasto 2"><option value="cliente" selected>Del cliente</option><option value="mio">A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v2" aria-label="IVA que lleva el recibo del gasto 2"><option value="21" selected>21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+            <tr data-gasto>
+              <td data-et="Concepto"><input type="text" name="c3" value="Taxi para ir a la notaría" aria-label="Concepto del gasto 3"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i3" inputmode="decimal" value="22" aria-label="Importe del gasto 3, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q3" aria-label="A nombre de quién va el gasto 3"><option value="cliente">Del cliente</option><option value="mio" selected>A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v3" aria-label="IVA que lleva el recibo del gasto 3"><option value="21">21 %</option><option value="10" selected>10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+            <tr data-gasto hidden>
+              <td data-et="Concepto"><input type="text" name="c4" value="" aria-label="Concepto del gasto 4"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i4" inputmode="decimal" value="" aria-label="Importe del gasto 4, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q4" aria-label="A nombre de quién va el gasto 4"><option value="cliente" selected>Del cliente</option><option value="mio">A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v4" aria-label="IVA que lleva el recibo del gasto 4"><option value="21" selected>21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+            <tr data-gasto hidden>
+              <td data-et="Concepto"><input type="text" name="c5" value="" aria-label="Concepto del gasto 5"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i5" inputmode="decimal" value="" aria-label="Importe del gasto 5, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q5" aria-label="A nombre de quién va el gasto 5"><option value="cliente" selected>Del cliente</option><option value="mio">A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v5" aria-label="IVA que lleva el recibo del gasto 5"><option value="21" selected>21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+            <tr data-gasto hidden>
+              <td data-et="Concepto"><input type="text" name="c6" value="" aria-label="Concepto del gasto 6"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i6" inputmode="decimal" value="" aria-label="Importe del gasto 6, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q6" aria-label="A nombre de quién va el gasto 6"><option value="cliente" selected>Del cliente</option><option value="mio">A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v6" aria-label="IVA que lleva el recibo del gasto 6"><option value="21" selected>21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+            <tr data-gasto hidden>
+              <td data-et="Concepto"><input type="text" name="c7" value="" aria-label="Concepto del gasto 7"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i7" inputmode="decimal" value="" aria-label="Importe del gasto 7, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q7" aria-label="A nombre de quién va el gasto 7"><option value="cliente" selected>Del cliente</option><option value="mio">A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v7" aria-label="IVA que lleva el recibo del gasto 7"><option value="21" selected>21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+            <tr data-gasto hidden>
+              <td data-et="Concepto"><input type="text" name="c8" value="" aria-label="Concepto del gasto 8"></td>
+              <td data-et="Importe con IVA (€)"><input type="text" name="i8" inputmode="decimal" value="" aria-label="Importe del gasto 8, con IVA"></td>
+              <td data-et="Factura o recibo a nombre"><select name="q8" aria-label="A nombre de quién va el gasto 8"><option value="cliente" selected>Del cliente</option><option value="mio">A mi nombre</option></select></td>
+              <td data-et="IVA del recibo"><small data-entero>Va entero</small><span data-recibo hidden><select name="v8" aria-label="IVA que lleva el recibo del gasto 8"><option value="21" selected>21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0">0 %</option></select></span></td>
+            </tr>
+          </tbody>
+        </table>
+        <button class="fh-enlace" type="button" data-mas>Añadir otro gasto</button>
+        <p class="fh-nota">Solo es un suplido si la factura o el recibo va a nombre del cliente y él te encargó pagarlo. Lo que está a tu
+          nombre se suma a la base sin el IVA del recibo, porque ese te lo deduces tú. Si es un tique sin tus datos fiscales no te lo deduces: pon 0 %.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Adelanto</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="fh-adelanto">Dinero que ya te dio para esos gastos (€)</label>
+            <input id="fh-adelanto" name="adelanto" type="text" inputmode="decimal" value="100">
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t" data-sale="titulo">Te tiene que pagar</p>
+      <p class="cc-cifra" data-sale="cifra">—</p>
+      <dl class="cc-lineas">
+        <dt data-sale="baseT">Base: tus honorarios</dt><dd data-sale="base">—</dd>
+        <dt data-sale="ivaT">IVA</dt><dd data-sale="cuotaIva">—</dd>
+        <dt data-sale="retT">Retención del IRPF</dt><dd data-sale="cuotaRetencion">—</dd>
+        <dt>Honorarios que te llegan</dt><dd data-sale="cobrar">—</dd>
+        <dt>Suplidos, sin IVA</dt><dd data-sale="suplidos">—</dd>
+        <dt class="cc-total">Total a pagar</dt><dd class="cc-total" data-sale="aPagar">—</dd>
+      </dl>
+      <dl class="cc-lineas" data-con-adelanto hidden><dt>Adelanto recibido</dt><dd data-sale="adelanto">—</dd></dl>
+      <ul class="cc-avisos" data-avisos></ul>
+      <div class="cc-acciones">
+        <button class="boton boton-principal" type="button" data-excel>Descargar en Excel</button>
+        <button class="boton boton-secundario" type="button" data-copiar>Copiar las líneas</button>
+      </div>
+      <p class="cc-estado" data-estado role="status" aria-live="polite"></p>
+    </div>
+    <noscript><p>La calculadora necesita JavaScript. Más abajo está el ejemplo hecho a mano.</p></noscript>
+  </form>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Cuándo un gasto es un suplido</h2>
+    <p>La Ley del IVA deja fuera de la base «las sumas pagadas en nombre y por cuenta del cliente en virtud de mandato
+      expreso del mismo» (artículo 78.Tres.3.º). La Dirección General de Tributos pide que se cumpla todo esto a la vez:</p>
+    <ul class="gu-lista">
+      <li>La factura o el recibo del gasto está a nombre del cliente.</li>
+      <li>El cliente te encargó hacer ese pago. Puede ser de palabra, aunque un correo te ahorra discusiones.</li>
+      <li>Puedes justificar cuánto costó, y es esa cantidad la que le cobras. Lo que añadas por la gestión es ingreso
+        tuyo y va en la base.</li>
+    </ul>
+    <p>El IVA que lleve ese gasto no te lo deduces tú, porque la factura es del cliente. Dale el original.</p>
+
+    <h2>Suplido o gasto tuyo</h2>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Gastos frecuentes y cómo van en la factura</caption>
+      <thead><tr><th scope="col">Gasto</th><th scope="col">Cómo va en la factura</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Tasas, registro o notaría a nombre del cliente</th><td>Suplido, por lo que costó.</td></tr>
+        <tr><th scope="row">Envíos que contratas a nombre del cliente</th><td>Suplido (consulta V0484-26).</td></tr>
+        <tr><th scope="row">Tu taxi, tu tren, tu hotel o tu kilometraje</th><td>En la base, con IVA y retención. El viaje lo haces tú para
+          trabajar, y Tributos lo cuenta como ingreso tuyo (consulta V2776-14).</td></tr>
+        <tr><th scope="row">Material o copias con la factura a tu nombre</th><td>En la base, con IVA y retención. Tú te deduces el IVA de la compra.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Ejemplo de factura con suplidos</h2>
+    <p>Cobras 600 € de honorarios. Has pagado 48,50 € de tasa del registro y 92,30 € de notaría, las dos cosas a nombre
+      del cliente, y un taxi de 22 € a tu nombre, que sin su IVA del 10 % son 20 €.</p>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Factura de ejemplo con suplidos</caption>
+      <tbody>
+        <tr><th scope="row">Base imponible: 600 € y 20 € del taxi</th><td class="cc-num">620,00 €</td></tr>
+        <tr><th scope="row">IVA del 21 %</th><td class="cc-num">130,20 €</td></tr>
+        <tr><th scope="row">Retención del 15 %</th><td class="cc-num">−93,00 €</td></tr>
+        <tr><th scope="row">Suplidos: 48,50 € y 92,30 €</th><td class="cc-num">140,80 €</td></tr>
+        <tr><th scope="row">Total a pagar</th><td class="cc-num">798,00 €</td></tr>
+      </tbody>
+    </table>
+    <p>Si el cliente ya te había dado 100 € para los gastos, le quedan 698 € por pagar.</p>
+
+    <h2>Por qué los suplidos van sin retención</h2>
+    <p>La retención se calcula sobre los ingresos íntegros del profesional (artículo 95.1 del Reglamento del IRPF), que en el
+      ejemplo son los 620 €. Dos procuradores preguntaron a Tributos si la retención alcanza también a los suplidos, y contestó
+  que no, que solo se aplica a los honorarios (consultas 0897-99 y 1048-99). Son de 1999, con el reglamento de entonces, que
+  también la calculaba sobre los rendimientos de la actividad profesional.</p>
+
+    <h2>Cómo se contabiliza</h2>
+    <p>El asiento de esa factura cuadra en 891 €. En los suplidos, usa la misma cuenta en la que apuntaste el pago cuando lo
+      hiciste, y así queda a cero.</p>
+    <table class="cc-tabla">
+      <caption class="oculto-visual">Asiento de la factura de ejemplo</caption>
+      <thead><tr><th scope="col">Cuenta</th><th scope="col" class="cc-num">Debe</th><th scope="col" class="cc-num">Haber</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">430 Clientes</th><td class="cc-num">798,00</td><td></td></tr>
+        <tr><th scope="row">473 Retenciones y pagos a cuenta</th><td class="cc-num">93,00</td><td></td></tr>
+        <tr><th scope="row">705 Prestaciones de servicios</th><td></td><td class="cc-num">620,00</td></tr>
+        <tr><th scope="row">477 IVA repercutido</th><td></td><td class="cc-num">130,20</td></tr>
+        <tr><th scope="row">La cuenta donde anotaste los suplidos</th><td></td><td class="cc-num">140,80</td></tr>
+      </tbody>
+    </table>
+    <p>Si llevas libros de autónomo, tu ingreso son los 620 € de la base. Los suplidos no son ingreso ni gasto tuyo.</p>
+
+    <h2>Si solo quieres cobrar los suplidos</h2>
+    <p>Cuando no hay honorarios se usa una nota de cargo con copia de los justificantes. Tributos aclaró en marzo de 2026 que
+      esa nota no tiene la condición de factura si solo recoge suplidos (consulta V0484-26). En cuanto cobras algo por tu
+      trabajo, hace falta factura, con los suplidos separados de tus servicios.</p>
+
+    <h2>El adelanto del cliente</h2>
+    <p>El dinero que te da para pagar suplidos no lleva IVA. Si parte del adelanto es por tus honorarios, el IVA de esa parte
+      se debe desde que la cobras (artículo 75.Dos de la Ley del IVA), así que tienes que hacerle una factura por ella.</p>
+
+    <h2>La plantilla de Excel y VERI*FACTU</h2>
+    <p>El Excel lleva fórmulas sencillas y ninguna macro. La Agencia Tributaria dice que una hoja de cálculo usada solo para
+  hacer, imprimir y guardar facturas queda fuera del reglamento de VERI*FACTU; si con ella generas tus libros de IVA o
+  de IRPF, entra.</p>
+  <p>Quien factura con un programa y está obligado por ese reglamento tiene que tenerlo adaptado antes del 6 de octubre de
+  2028. El plazo es el mismo para las sociedades y para los autónomos. Sale de la <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840#df-4">disposición
+  final cuarta del Real Decreto 1007/2023</a>, que cambió por última vez el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-24701">Real Decreto-ley 43/2026</a>, y
+  son 24 meses desde que entró en vigor la <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-20587">Orden HAC/1028/2026</a>, el 6 de octubre de 2026. Lo miramos en
+  el BOE el 23 de diciembre de 2026. Esta fecha ya se ha movido antes, así que vuelve a mirarla antes de contar con ella.</p>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a78">Ley 37/1992 del IVA</a>, artículos 75, 78, 90 y 91: los suplidos, el adelanto y los tipos del 21, el 10 y el 4 %. En el BOE.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a95">Reglamento del IRPF</a>, artículo 95.1: el 15 % sobre los ingresos íntegros, o el 7 % el año
+    en que empiezas y los dos siguientes, si el año anterior no ejercías ninguna actividad profesional.</li>
+      <li><a href="https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2776-14">Consulta V2776-14</a>, sobre los viajes del profesional; <a href="https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=0897-99">0897-99</a> y
+    <a href="https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=1048-99">1048-99</a>, sobre la retención y los suplidos;
+        y <a href="https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0484-26">consulta V0484-26</a>, sobre las notas de cargo. Dirección General de Tributos.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-19884">Plan General de Contabilidad</a>, cuentas 430, 473, 477 y 705.</li>
+      <li><a href="https://sede.agenciatributaria.gob.es/Sede/iva.html">Agencia Tributaria, página del IVA</a>. En su apartado de sistemas informáticos de facturación
+        están las preguntas frecuentes sobre las hojas de cálculo y la nota con el plazo de 2028.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 23 de diciembre de 2026. Las cuentas y la información son orientativas. Si dudas, que tu
+      gestor revise la factura antes de mandarla: esta página no le sustituye. Sirve para el IVA de la Península y Baleares; Canarias, Ceuta y Melilla tienen su impuesto.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras calculadoras: <a href="calculadora-factura-rectificativa">factura rectificativa</a>,
+        <a href="calculadora-factura-autonomo">factura con IVA y retención</a> y
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito judicial</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

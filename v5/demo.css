@@ -279,7 +279,8 @@
 .demo .demo-escena.ultimo[data-fase="paso"] .dm-pila-visto { stroke-dashoffset: 0; opacity: 1; }
 
 .demo .dm-ilu .dm-o, .demo .dm-ilu .dm-prop { opacity: 0; }
-.demo .demo-escena:not([data-oficio]) :is(.dm-o-tasador, .dm-p-tasador),
+.demo .demo-escena:is(:not([data-oficio]), [data-oficio="gestor"], [data-oficio="otro"]) .dm-o-general,
+.demo .demo-escena[data-oficio="gestor"] .dm-p-perito,
 .demo .demo-escena[data-oficio="tasador"] :is(.dm-o-tasador, .dm-p-tasador),
 .demo .demo-escena[data-oficio="perito"] :is(.dm-o-perito, .dm-p-perito),
 .demo .demo-escena[data-oficio="arquitecto"] :is(.dm-o-arquitecto, .dm-p-arquitecto),

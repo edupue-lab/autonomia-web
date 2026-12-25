@@ -157,10 +157,22 @@
     elegirCorreo(elegido, true);
   }
 
+  [].forEach.call(document.querySelectorAll("a[data-demo]"), function (a) {
+    a.addEventListener("click", function () {
+      var b = demo.querySelector('.demo-mensaje[aria-controls="' + a.getAttribute("data-demo") + '"]');
+      if (!b) return;
+      toca();
+      [].forEach.call(b.closest(".demo-mensajes").querySelectorAll(".demo-mensaje"), function (o) {
+        o.setAttribute("aria-pressed", o === b ? "true" : "false");
+      });
+      elegirOficio(bandejas.indexOf(b.closest(".demo-bandeja")), false);
+    });
+  });
+
   demo.classList.add("activa");
   pestanas[0].parentNode.hidden = false;
   mandos.hidden = false;
-  var suyo = document.getElementById("demo-p-" + (document.documentElement.getAttribute("data-visitante") || ""));
+  var suyo = document.getElementById("demo-p-" + (document.documentElement.getAttribute("data-visitante") || "otro"));
   oficio = Math.max(0, pestanas.indexOf(suyo));
   pestanas.forEach(function (p, j) { p.setAttribute("aria-selected", j === oficio ? "true" : "false"); p.tabIndex = j === oficio ? 0 : -1; });
   bandejas.forEach(function (b, j) { b.hidden = j !== oficio; });

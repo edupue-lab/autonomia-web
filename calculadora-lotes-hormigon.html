@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://pc-salon.tail9a0eeb.ts.net; form-action 'self' https://pc-salon.tail9a0eeb.ts.net; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lotes de control del hormigón: calculadora del Código Estructural</title>
+<meta name="description" content="Calcula los lotes, las amasadas y las probetas del control del hormigón (artículo 57 del Código Estructural) y comprueba si un lote se acepta. Con tabla y Excel.">
+<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://www.autonomia-ia.es/calculadora-lotes-hormigon">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lotes y ensayos del hormigón según el Código Estructural">
+<meta property="og:description" content="Lotes de control, amasadas y probetas de cada elemento, la aceptación de la resistencia y un Excel para apuntar los resultados.">
+<meta property="og:url" content="https://www.autonomia-ia.es/calculadora-lotes-hormigon">
+<meta property="og:image" content="https://www.autonomia-ia.es/og.png">
+<link rel="icon" href="favicon.ico?v=614" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="marca/logo/manila-16.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marca/marca.css">
+<link rel="stylesheet" href="v5/v5.css?v=901">
+<link rel="stylesheet" href="v5/dossier.css?v=833">
+<link rel="stylesheet" href="guias.css?v=1203">
+<link rel="stylesheet" href="calculadoras.css?v=1">
+<link rel="stylesheet" href="calculadora-obra.css?v=1">
+<script src="tema.js?v=833"></script>
+<script src="v5/tema-v5.js?v=585" defer></script>
+<script src="calculadora-obra.js?v=1" defer></script>
+<script src="calculadora-lotes-calculo.js?v=1" defer></script>
+<script src="calculadora-lotes.js?v=1" defer></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "WebApplication", "name": "Calculadora de lotes y ensayos de control del hormigón", "url": "https://www.autonomia-ia.es/calculadora-lotes-hormigon",
+  "applicationCategory": "BusinessApplication", "operatingSystem": "Cualquiera con navegador", "inLanguage": "es-ES", "isAccessibleForFree": true,
+  "description": "Lotes de control, amasadas a ensayar, probetas y aceptación de la resistencia del hormigón en edificación según el artículo 57 del Código Estructural (Real Decreto 470/2021).",
+  "publisher": {"@type": "Organization", "name": "AutonomIA", "url": "https://www.autonomia-ia.es/"}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "AutonomIA", "item": "https://www.autonomia-ia.es/"},
+  {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://www.autonomia-ia.es/calculadoras"},
+  {"@type": "ListItem", "position": 3, "name": "Lotes de hormigón", "item": "https://www.autonomia-ia.es/calculadora-lotes-hormigon"}]}
+]}
+</script>
+</head>
+<body class="dossier-cuerpo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho cabecera-fila">
+    <a class="logo" href="./" aria-label="AutonomIA, ir a la portada">
+      <img class="logo-manila" src="marca/logo/manila-pequeno.svg" alt="" width="40" height="40">
+      <img class="am-solo-claro" src="marca/logo/autonomia-claro.svg" alt="AutonomIA" width="150" height="38">
+      <img class="am-solo-oscuro" src="marca/logo/autonomia-oscuro.svg" alt="AutonomIA" width="150" height="38">
+    </a>
+    <a class="cabecera-contacto" href="calculadoras">Calculadoras</a>
+    <button class="tema" type="button" data-tema aria-label="Cambiar a tema oscuro">
+      <svg class="icono-luna" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="tema-texto">Oscuro</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido" class="ancho">
+  <div class="cc-cabeza to-cabeza">
+    <p class="cc-migas"><a href="calculadoras">Todas las calculadoras</a></p>
+    <h1>Lotes y ensayos del hormigón según el Código Estructural</h1>
+    <p>Pon los elementos de la obra con su medición. Te da los lotes de control, las amasadas que hay que ensayar y las probetas del artículo
+      57, con la tabla para tu plan de control. Más abajo compruebas si un lote se acepta.</p>
+  </div>
+
+  <form class="cc-calc" data-lotes autocomplete="off" novalidate>
+    <div class="to-elementos">
+      <p class="to-ejemplo" data-ejemplo>Los datos son un ejemplo. <button class="to-enlace" type="button" data-vaciar>Vaciar para poner los tuyos</button></p>
+      <div class="cc-tabla-marco">
+        <table class="cc-testigos">
+          <caption class="oculto-visual">Elementos de hormigón de la obra y sus lotes de control</caption>
+          <thead><tr><th scope="col">Elemento</th><th scope="col">Fila de la tabla 57.5.4.1</th><th scope="col">fck</th><th scope="col">m³</th><th scope="col">m² construidos</th><th scope="col">Plantas o vertidos</th><th scope="col">Semanas de hormigonado</th><th scope="col">Lotes</th><th scope="col">Amasadas</th><th scope="col"><span class="oculto-visual">Quitar</span></th></tr></thead>
+          <tbody data-filas></tbody>
+        </table>
+      </div>
+      <button class="to-enlace" type="button" data-mas>Añadir otro elemento</button>
+    </div>
+
+    <div class="to-datos">
+      <fieldset>
+        <legend>El hormigón y los ensayos</legend>
+        <div class="cc-campos">
+          <div class="cc-campo">
+            <label for="to-hormigon">Hormigón</label>
+            <select id="to-hormigon" name="hormigon">
+              <option value="sin">Sin distintivo de calidad</option>
+              <option value="dispersion">Con la dispersión certificada</option>
+              <option value="distintivo">Con distintivo oficialmente reconocido</option>
+            </select>
+          </div>
+          <div class="cc-campo">
+            <label for="to-camion">Metros cúbicos por amasada</label>
+            <input id="to-camion" name="camion" type="text" inputmode="decimal" value="8">
+            <small>Lo que trae cada camión.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="to-probetas">Probetas por amasada</label>
+            <input id="to-probetas" name="probetas" type="text" inputmode="numeric" value="4">
+            <small>Cuatro como mínimo: dos a 28 días y dos de reserva.</small>
+          </div>
+          <div class="cc-campo">
+            <label for="to-precio">Precio de cada toma (€)</label>
+            <input id="to-precio" name="precio" type="text" inputmode="decimal">
+            <small>El de tu laboratorio. Es opcional.</small>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t">Lotes de control</p>
+      <p class="cc-cifra" data-sale="lotes">—</p>
+      <dl class="cc-lineas">
+        <dt>Amasadas a controlar</dt><dd data-sale="tomas">—</dd>
+        <dt>Probetas</dt><dd data-sale="probetas">—</dd>
+        <dt>Hormigón</dt><dd data-sale="m3">—</dd>
+        <dt>Coste de los ensayos</dt><dd data-sale="coste">—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+      <div class="cc-acciones">
+        <button class="boton boton-principal" type="button" data-copiar>Copiar para Word</button>
+        <button class="boton boton-secundario" type="button" data-excel>Descargar en Excel</button>
+      </div>
+      <p class="cc-estado" data-estado></p>
+    </div>
+    <noscript><p>La calculadora necesita JavaScript. La tabla para hacerlo a mano está más abajo.</p></noscript>
+  </form>
+
+  <section class="cc-calc cc-ancha to-informe" aria-labelledby="to-informe-t" data-informe hidden>
+    <div>
+      <h2 id="to-informe-t">Tabla para tu plan de control</h2>
+      <p class="to-nota">Es lo que se lleva «Copiar para Word». El Excel trae además una hoja con una fila por amasada, para apuntar las roturas y ver si
+        se acepta cada lote.</p>
+      <div data-bloques></div>
+    </div>
+  </section>
+
+  <form class="cc-calc to-comprobar" data-aceptar autocomplete="off" novalidate>
+    <div class="to-datos">
+      <div>
+        <h2>¿Se acepta el lote?</h2>
+        <p class="to-nota">Pega las resistencias a 28 días, con una amasada por línea. Si pones sus dos o tres probetas, saca la media y el
+          recorrido relativo.</p>
+      </div>
+      <div class="cc-campos">
+        <div class="cc-campo">
+          <label for="to-modo">Criterio</label>
+          <select id="to-modo" name="modo">
+            <option value="3">Caso 3: hasta la amasada 36</option>
+            <option value="2">Caso 2: más de 36 amasadas</option>
+            <option value="1">Caso 1: dispersión certificada</option>
+            <option value="identificacion">Identificación: con distintivo</option>
+            <option value="100">Control al 100 por 100</option>
+          </select>
+        </div>
+        <div class="cc-campo">
+          <label for="to-fck">fck de proyecto (N/mm²)</label>
+          <input id="to-fck" name="fck" type="text" inputmode="decimal" value="30">
+        </div>
+        <div class="cc-campo" data-con="1" hidden>
+          <label for="to-delta">Coeficiente de variación certificado (%)</label>
+          <input id="to-delta" name="delta" type="text" inputmode="decimal" value="8,3">
+        </div>
+        <div class="cc-campo" data-con="2" hidden>
+          <label for="to-s35">Desviación típica de las 35 anteriores</label>
+          <input id="to-s35" name="s35" type="text" inputmode="decimal" value="1,60">
+          <small>O pega debajo los 35 resultados y la calcula.</small>
+        </div>
+      </div>
+      <div class="cc-campo">
+        <label for="to-resultados">Resultados del lote (N/mm²)</label>
+        <textarea id="to-resultados" class="to-lista" name="datos" rows="5" spellcheck="false">34,9 35,3
+34,5 34,9
+35,6 34,2</textarea>
+      </div>
+      <div class="cc-campo" data-con="2" hidden>
+        <label for="to-previas">Resultados de las 35 amasadas anteriores</label>
+        <textarea id="to-previas" class="to-lista" name="previas" rows="5" spellcheck="false"></textarea>
+      </div>
+    </div>
+    <div class="cc-resultado" aria-live="polite">
+      <p class="cc-resultado-t" data-sale="titulo">Resultado del lote</p>
+      <p class="cc-cifra" data-sale="valor">—</p>
+      <p data-sale="cuenta"></p>
+      <dl class="cc-lineas">
+        <dt>Amasadas</dt><dd data-sale="n">—</dd>
+        <dt>Media</dt><dd data-sale="media">—</dd>
+        <dt>La más baja</dt><dd data-sale="minimo">—</dd>
+      </dl>
+      <ul class="cc-avisos" data-avisos></ul>
+    </div>
+  </form>
+
+  <article class="gu-hoja cc-texto">
+    <h2>Tamaño de los lotes en edificación</h2>
+    <p>Son las filas de edificación de la tabla 57.5.4.1 del Código Estructural. Cada elemento lleva tantos lotes como pida el límite más
+      exigente. La tabla tiene además filas para marcos, puentes y túneles, que esta herramienta no calcula.</p>
+    <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Tamaño máximo de los lotes de control">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Tamaño máximo de los lotes de control de la resistencia en edificación</caption>
+        <thead><tr><th scope="col">Tipo de elemento</th><th scope="col">Volumen</th><th scope="col">Tiempo</th><th scope="col">Dimensión</th><th scope="col">Amasadas por lote</th></tr></thead>
+        <tbody>
+          <tr><td>Cimentación con elementos de más de 200&nbsp;m³</td><td>El vertido de forma continua</td><td>1 semana</td><td>1 elemento</td><td>V/35, mínimo 3</td></tr>
+          <tr><td>Cimentación superficial con elementos de menos de 200&nbsp;m³</td><td>100&nbsp;m³</td><td>1 semana</td><td>Sin límite</td><td>3</td></tr>
+          <tr><td>Vigas, forjados, losas y otros a flexión</td><td>100&nbsp;m³</td><td>2 semanas</td><td>1.000&nbsp;m² y 2 plantas</td><td>3</td></tr>
+          <tr><td>Pilares y muros portantes</td><td>100&nbsp;m³</td><td>2 semanas</td><td>500&nbsp;m² y 2 plantas</td><td>3</td></tr>
+          <tr><td>Otros elementos a compresión</td><td>100&nbsp;m³</td><td>2 semanas</td><td>500&nbsp;m² y 2 plantas</td><td>3</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="gu-lista">
+      <li>En pilares, si el lote se hace con tres amasadas o menos, el límite de 500&nbsp;m² puede subir a 1.000. Tiene su propia opción en la lista.</li>
+      <li>Si un lote junta dos plantas, hacen falta resultados de las dos.</li>
+      <li>Ningún lote puede durar más de seis semanas.</li>
+      <li>Con fck de 50&nbsp;N/mm² o más, son seis amasadas por lote como mínimo.</li>
+      <li>Un lote no mezcla filas de la tabla, suministradores ni dosificaciones.</li>
+    </ul>
+
+    <h2>Hormigón con distintivo o con dispersión certificada</h2>
+    <p>Con un distintivo de calidad oficialmente reconocido, el tamaño del lote se multiplica por cinco y basta una amasada por lote. En las
+      cimentaciones de más de 200&nbsp;m³ es V/105. Si la central tiene la dispersión certificada, el tamaño se multiplica por dos y se
+      siguen ensayando tres amasadas.</p>
+    <p>En los dos casos la obra lleva al menos tres lotes. En edificación serían uno de cimentación, uno de elementos a compresión y uno de
+      elementos a flexión. En las cimentaciones de más de 200&nbsp;m³ mantenemos un lote por vertido continuo aunque haya distintivo, que es la
+      lectura prudente, porque ahí la tabla no da un volumen fijo que multiplicar.</p>
+    <p>Si un lote con distintivo no cumple, los seis siguientes se controlan sin esa ampliación.</p>
+
+    <h2>Cuándo se acepta un lote</h2>
+    <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Criterios de aceptación">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Criterios de aceptación de la resistencia del hormigón</caption>
+        <thead><tr><th scope="col">Caso</th><th scope="col">Se acepta si</th></tr></thead>
+        <tbody>
+          <tr><td>Con distintivo (identificación)</td><td>Cada amasada llega a fck</td></tr>
+          <tr><td>Caso 1, dispersión certificada</td><td>media × (1 − 1,66 × δ) ≥ fck</td></tr>
+          <tr><td>Caso 2, más de 36 amasadas controladas</td><td>media − 1,66 × desviación típica de las 35 últimas ≥ fck</td></tr>
+          <tr><td>Caso 3, hasta la amasada 36</td><td>la más baja × Kn ≥ fck</td></tr>
+          <tr><td>Control al 100 por 100</td><td>fc,real ≥ fck y la más baja ≥ 0,9 × fck</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>El coeficiente Kn depende de las amasadas del lote:</p>
+    <div class="cc-tabla-marco" tabindex="0" role="region" aria-label="Coeficiente Kn">
+      <table class="cc-tabla">
+        <caption class="oculto-visual">Valor de Kn según las amasadas controladas</caption>
+        <thead><tr><th scope="col">N</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th><th scope="col">10</th><th scope="col">Más de 10</th></tr></thead>
+        <tbody><tr><th scope="row">Kn</th><td>0,89</td><td>0,91</td><td>0,93</td><td>0,94</td><td>0,95</td><td>0,96</td><td>0,97</td><td>0,98</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+    <p>En el control al 100 por 100 se ensayan todas las amasadas y hay que decidirlo antes de que llegue el hormigón. Hasta 20 amasadas, fc,real es
+      la más baja. Con más de 20, es la que ocupa el lugar 0,05 × N, redondeado hacia arriba.</p>
+    <p>La resistencia de cada amasada es la media de sus probetas a 28 días. Con dos probetas, el recorrido relativo no puede pasar del
+      13&nbsp;%, y con tres, del 20&nbsp;% (artículo 57.3.2). Las cifras son de probeta cilíndrica de 150×300&nbsp;mm. Si el laboratorio rompe cubos,
+      pide los resultados ya convertidos.</p>
+
+    <h2>Ejemplo resuelto</h2>
+    <p>Tres plantas de 450&nbsp;m² en HA-30, con hormigón sin distintivo.</p>
+    <ol class="gu-pasos">
+      <li>Zapatas y riostras, 85&nbsp;m³ en una semana: caben en 100&nbsp;m³, así que es un lote.</li>
+      <li>Pilares, 81&nbsp;m³ y 1.350&nbsp;m²: por volumen bastaría uno, pero 1.350 entre 500 son 2,7. Salen tres lotes.</li>
+      <li>Forjados y vigas, 235&nbsp;m³: 235 entre 100 son 2,35. Salen tres lotes.</li>
+      <li>En total, 7 lotes, 21 amasadas y 84 probetas.</li>
+      <li>El mismo edificio con distintivo se queda en 3 lotes, 3 amasadas y 12 probetas.</li>
+    </ol>
+
+    <h3>Comprobada con casos publicados</h3>
+    <p>La Fundación MUSAAT publica <a href="https://fundacionmusaat.musaat.es/media/pdf/publicaciones/Ejemplos_de_aplicacion.pdf">ejemplos resueltos
+      del control del hormigón</a> con el Código Estructural. Hemos rehecho los seis de resistencia y coinciden los lotes, las amasadas y los
+      resultados, salvo en un lote. En el muro con dispersión certificada, el L-M-2 sale con 30,1&nbsp;N/mm² y se acepta. Con las tres resistencias
+      que trae impresas (34,8, 32,0 y 37,0) la cuenta da 29,8, que no llega a 30.</p>
+
+    <h2>Qué más pide el control</h2>
+    <ul class="gu-lista">
+      <li>La consistencia se ensaya siempre que se fabriquen probetas.</li>
+      <li>Sin distintivo y en ambientes XA, XS, XD, XF o XM, toca también la penetración de agua, al empezar y cada seis meses (artículo 57.5.7).</li>
+      <li>El control indirecto, sin probetas, solo vale con distintivo y en casos contados, como las viviendas de una o dos plantas con luces de menos
+        de 6&nbsp;m, en ambientes X0 o XC y con fcd de 15&nbsp;N/mm² como máximo (artículo 57.5.6).</li>
+    </ul>
+
+    <h2>Fuentes</h2>
+    <ul class="gu-fuentes">
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-13681">Código Estructural, Real Decreto 470/2021, texto consolidado en el BOE</a>,
+        artículos 57.3 a 57.7.</li>
+      <li><a href="https://fundacionmusaat.musaat.es/media/pdf/publicaciones/Ejemplos_de_aplicacion.pdf">Ejemplos de aplicación de los criterios de
+        control de recepción del hormigón y la ferralla, Fundación MUSAAT, 2023</a>.</li>
+    </ul>
+    <p class="gu-pie">Consultadas el 23 de diciembre de 2026. Los requisitos son estatales. Tu comunidad puede pedir además su propio libro o registro
+      de control de calidad. La formación final de los lotes la decide la dirección facultativa según cómo se hormigone. Nada de lo que escribas sale de
+      tu navegador.</p>
+
+    <nav class="gu-otras" aria-label="Otras calculadoras">
+      <p>Otras herramientas para la obra: <a href="calculadora-residuos-obra">residuos de obra y estudio de gestión</a>,
+        <a href="bc3-a-excel">abrir un BC3 y pasarlo a Excel</a> y
+        <a href="calculadora-patron-sombras-ce3x">patrón de sombras para CE3X</a>. También están la
+        <a href="calculadora-provision-fondos-perito">provisión de fondos del perito judicial</a> y
+        <a href="calculadoras">todas las calculadoras</a>.</p>
+    </nav>
+  </article>
+</main>
+
+<footer class="dossier-pie">
+  <div class="ancho dossier-pie-fila">
+    <p>© 2026 AutonomIA. Hecho en España.</p>
+    <p><a href="./">Ir a la portada</a> · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+</body>
+</html>

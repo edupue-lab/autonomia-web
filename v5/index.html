@@ -26,14 +26,14 @@
 <link rel="preload" href="../fuentes/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../marca/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../marca/marca.css">
-<link rel="stylesheet" href="hojas.css?v=0cd2f22f8c3b">
+<link rel="stylesheet" href="hojas.css?v=ce9b871c0530">
 <script src="../tema.js"></script>
 <script src="tema-v5.js?v=585" defer></script>
 <script src="movimiento.js?v=660"></script>
 <script src="motor.js?v=660"></script>
 <script src="v5.js?v=1505" defer></script>
-<script src="oficio-visitante.js?v=2504" defer></script>
-<script src="demo.js?v=2313" defer></script>
+<script src="oficio-visitante.js?v=2510" defer></script>
+<script src="demo.js?v=2504a" defer></script>
 <script src="ilustra.js?v=585" defer></script>
 <script src="escenas.js?v=468" defer></script>
 <script src="acompanante.js?v=v5a" defer></script>
@@ -79,8 +79,15 @@
         <details class="ejemplo-oficio">
           <summary class="boton boton-principal">Mira un trabajo hecho para tu oficio</summary>
           <div class="ejemplo-carpeta">
-            <p class="ejemplo-explica">Elige tu oficio y se descarga un ejemplo en PDF, sin dejarnos ningún dato. Los nombres, las direcciones y las cifras son inventados.</p>
+            <p class="ejemplo-explica">Elige tu oficio y mira un trabajo ya hecho, sin dejarnos ningún dato. Los nombres, las direcciones y las cifras son inventados.</p>
             <ul class="entregas-lista ejemplo-lista">
+              <li>
+                <span class="tipo">Aquí</span>
+                <span class="ejemplo-fila">
+                  <a class="archivo" href="#que-hace" data-demo="demo-c-ot2">Abogados: una demanda recién notificada, con su plazo contado</a>
+                  <a class="ejemplo-mas" href="dossier.html#abogados">Lo que hace para abogados</a>
+                </span>
+              </li>
               <li>
                 <span class="tipo">PDF</span>
                 <span class="ejemplo-fila">
@@ -89,10 +96,24 @@
                 </span>
               </li>
               <li>
+                <span class="tipo">Aquí</span>
+                <span class="ejemplo-fila">
+                  <a class="archivo" href="#que-hace" data-demo="demo-c-ge1">Gestorías y asesorías: las facturas de un cliente, registradas y con el IVA sumado</a>
+                  <a class="ejemplo-mas" href="dossier.html#gestorias">Lo que hace para gestorías</a>
+                </span>
+              </li>
+              <li>
                 <span class="tipo">PDF</span>
                 <span class="ejemplo-fila">
                   <a class="archivo" href="../ejemplos/AutonomIA-ejemplo-informe-y-minuta.pdf" download>Tasadores y peritos: un informe de valoración y una minuta</a>
                   <a class="ejemplo-mas" href="../tasadores">Lo que hace para tasadores</a>
+                </span>
+              </li>
+              <li>
+                <span class="tipo">Aquí</span>
+                <span class="ejemplo-fila">
+                  <a class="archivo" href="#que-hace" data-demo="demo-c-ot1">Cualquier otro oficio: el presupuesto de un electricista, con sus tarifas</a>
+                  <a class="ejemplo-mas" href="dossier.html#cualquier-oficio">Lo que hace en cualquier oficio</a>
                 </span>
               </li>
             </ul>
@@ -250,17 +271,35 @@
     <div class="ancho demo-rejilla">
       <div class="demo-cabeza">
         <h2 id="demo-titulo">Del correo al&nbsp;trabajo hecho</h2>
-        <p>Elige tu oficio y un correo, y mira paso a paso qué hace con él cuando se lo pasas desde tu página. Pronto, con tu permiso, podrá leerlo en tu correo.</p>
+        <p>Elige tu oficio y un correo, y mira paso a paso qué hace con él cuando se lo pasas desde tu página.</p>
       </div>
 
       <div class="demo-elige">
         <div class="demo-pestanas" role="tablist" aria-label="Elige tu oficio" hidden>
-          <button type="button" role="tab" id="demo-p-arquitecto" aria-controls="demo-b-arquitecto" aria-selected="true">Arquitecto</button>
+          <button type="button" role="tab" id="demo-p-arquitecto" aria-controls="demo-b-arquitecto" aria-selected="false" tabindex="-1">Arquitecto</button>
           <button type="button" role="tab" id="demo-p-tecnico" aria-controls="demo-b-tecnico" aria-selected="false" tabindex="-1">Arquitecto técnico</button>
+          <button type="button" role="tab" id="demo-p-gestor" aria-controls="demo-b-gestor" aria-selected="false" tabindex="-1">Gestoría</button>
           <button type="button" role="tab" id="demo-p-perito" aria-controls="demo-b-perito" aria-selected="false" tabindex="-1">Perito</button>
           <button type="button" role="tab" id="demo-p-tasador" aria-controls="demo-b-tasador" aria-selected="false" tabindex="-1">Tasador</button>
+          <button type="button" role="tab" id="demo-p-otro" aria-controls="demo-b-otro" aria-selected="true">Otro oficio</button>
         </div>
 
+        <div class="demo-bandeja" id="demo-b-gestor" role="tabpanel" aria-labelledby="demo-p-gestor" hidden>
+          <p class="demo-bandeja-titulo">Bandeja de entrada <span>Ejemplo con datos inventados</span></p>
+          <ul class="demo-mensajes" aria-label="Correos de la gestoría">
+            <li><button type="button" class="demo-mensaje" aria-controls="demo-c-ge1" aria-pressed="true"><span class="demo-m-de">Bar Los Olivos</span><span class="demo-m-hora">9:20</span><span class="demo-m-asunto">Las facturas del verano</span></button></li>
+            <li><button type="button" class="demo-mensaje" aria-controls="demo-c-ge2" aria-pressed="false"><span class="demo-m-de">Talleres Romero</span><span class="demo-m-hora">11:05</span><span class="demo-m-asunto">El extracto del banco</span></button></li>
+            <li><button type="button" class="demo-mensaje" aria-controls="demo-c-ge3" aria-pressed="false"><span class="demo-m-de">Nuria Campos</span><span class="demo-m-hora">16:30</span><span class="demo-m-asunto">¿Qué te tengo que mandar en octubre?</span></button></li>
+          </ul>
+        </div>
+        <div class="demo-bandeja" id="demo-b-otro" role="tabpanel" aria-labelledby="demo-p-otro" hidden>
+          <p class="demo-bandeja-titulo">Bandeja de entrada <span>Ejemplo con datos inventados</span></p>
+          <ul class="demo-mensajes" aria-label="Correos de otros oficios">
+            <li><button type="button" class="demo-mensaje" aria-controls="demo-c-ot1" aria-pressed="true"><span class="demo-m-de">Un electricista: Ana Molina</span><span class="demo-m-hora">8:50</span><span class="demo-m-asunto">Presupuesto para la tienda</span></button></li>
+            <li><button type="button" class="demo-mensaje" aria-controls="demo-c-ot2" aria-pressed="false"><span class="demo-m-de">Una abogada: su procuradora</span><span class="demo-m-hora">10:40</span><span class="demo-m-asunto">Traslado de la demanda</span></button></li>
+            <li><button type="button" class="demo-mensaje" aria-controls="demo-c-ot3" aria-pressed="false"><span class="demo-m-de">Una fisioterapeuta: Diego Marín</span><span class="demo-m-hora">19:10</span><span class="demo-m-asunto">¿Me haces la factura?</span></button></li>
+          </ul>
+        </div>
         <div class="demo-bandeja" id="demo-b-tasador" role="tabpanel" aria-labelledby="demo-p-tasador" hidden>
           <p class="demo-bandeja-titulo">Bandeja de entrada <span>Ejemplo con datos inventados</span></p>
           <ul class="demo-mensajes" aria-label="Correos del tasador">
@@ -327,6 +366,7 @@
             <path class="cl-t cl-f cl-en" d="M45 41.5l24 1.5"/>
             <g class="dm-dentro">
               <path class="cl-ho cl-t cl-f" d="M34 56 37.5 19 85 23.5 81 58z"/>
+              <path class="cl-t cl-f dm-o dm-o-general" d="M46 29h24M46 35h20M46 41h14"/>
               <path class="cl-t cl-f dm-o dm-o-tasador" d="M46 29 67 27 70 46 48 47zM55 28l2 19M48 38l21-2"/>
               <path class="cl-t cl-f dm-o dm-o-perito" d="M58 26c7 0 12 4 12 10 0 7-5 11-12 10-7 0-12-4-12-10 1-6 5-10 12-10zM51 34h14M53 39h10"/>
               <path class="cl-t cl-f dm-o dm-o-arquitecto" d="M45 28h26v18H45zM58 28v9M45 37h7M64 46v-5h7M52 37c0 3 2 5 6 5"/>
@@ -361,6 +401,230 @@
         </svg>
 
         <div class="demo-casos">
+          <article class="demo-caso" id="demo-c-ot1" data-oficio="otro" aria-labelledby="demo-c-ot1-t">
+            <h3 class="demo-caso-oficio" id="demo-c-ot1-t">Si tienes otro oficio: un electricista</h3>
+            <div class="demo-pantalla" data-ui>
+              <div class="demo-correo">
+                <p class="demo-de"><strong>Ana Molina</strong> <span>Hoy, 8:50</span></p>
+                <p class="demo-asunto">Presupuesto para la tienda</p>
+                <p class="demo-cuerpo">Hola, soy Ana, de la tienda que viste ayer. ¿Me pasas presupuesto de cambiar el cuadro y poner los seis puntos de luz?</p>
+              </div>
+              <p class="demo-rotulo">Lo que hace AutonomIA con este correo</p>
+              <ol class="demo-pasos">
+                <li><span>Separa el trabajo en partidas con lo que apuntaste.</span></li>
+                <li><span>Pone tus tarifas y te marca la partida que no tiene.</span></li>
+                <li><span>Hace las cuentas en un Excel que se recalcula solo.</span></li>
+                <li><span>Te deja el presupuesto en Word y la respuesta escrita.</span></li>
+              </ol>
+            </div>
+            <div class="demo-resultado" data-ui>
+              <p class="demo-carpeta-nombre">Para ti, de AutonomIA</p>
+              <div class="demo-carpeta-cuerpo">
+                <p class="demo-carpeta-de">Tienda de Ana Molina</p>
+                <ul class="demo-archivos">
+                  <li class="abierto"><span class="demo-tipo">Word</span> Presupuesto</li>
+                  <li><span class="demo-tipo">Excel</span> Las cuentas del presupuesto</li>
+                  <li><span class="demo-tipo">Correo</span> Respuesta a Ana</li>
+                </ul>
+                <div class="demo-doc">
+                  <p class="demo-doc-titulo">Cuadro y seis puntos de luz</p>
+                  <ul class="demo-doc-lista">
+                    <li>Cuadro nuevo y mano de obra, con tus tarifas.</li>
+                    <li>Seis puntos de luz, a tu tarifa por punto.</li>
+                    <li>Rematar la pared: <mark>falta tu tarifa</mark>.</li>
+                  </ul>
+                </div>
+                <p class="demo-nota"><span>Tú lo revisas y le das a enviar</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-caso" id="demo-c-ot2" data-oficio="otro" aria-labelledby="demo-c-ot2-t" hidden>
+            <h3 class="demo-caso-oficio" id="demo-c-ot2-t">Otro oficio: una abogada</h3>
+            <div class="demo-pantalla" data-ui>
+              <div class="demo-correo">
+                <p class="demo-de"><strong>Procuradora</strong> <span>Hoy, 10:40</span></p>
+                <p class="demo-asunto">Traslado de la demanda</p>
+                <p class="demo-cuerpo">Te paso la notificación de hoy, 1 de diciembre. Tenemos veinte días para contestar. El juzgado es el de Córdoba.</p>
+                <p class="demo-adjunto"><span class="demo-tipo">PDF</span> Decreto y demanda</p>
+              </div>
+              <p class="demo-rotulo">Lo que hace AutonomIA con este correo</p>
+              <ol class="demo-pasos">
+                <li><span>Lee la notificación y guarda los papeles en la carpeta del asunto.</span></li>
+                <li><span>Cuenta el plazo con los festivos de ese juzgado.</span></li>
+                <li><span>Te deja una nota con la fecha y con lo que pide la demanda.</span></li>
+              </ol>
+            </div>
+            <div class="demo-resultado" data-ui>
+              <p class="demo-carpeta-nombre">Para ti, de AutonomIA</p>
+              <div class="demo-carpeta-cuerpo">
+                <p class="demo-carpeta-de">Demanda notificada el 1 de diciembre</p>
+                <ul class="demo-archivos">
+                  <li class="abierto"><span class="demo-tipo">Nota</span> Plazo para contestar</li>
+                  <li><span class="demo-tipo">PDF</span> Decreto y demanda</li>
+                </ul>
+                <div class="demo-doc">
+                  <p class="demo-doc-titulo">Último día: 14 de enero de 2027</p>
+                  <ul class="demo-doc-lista">
+                    <li>Son <mark>veinte días hábiles</mark> desde la notificación.</li>
+                    <li>Del 24 de diciembre al 6 de enero no cuentan.</li>
+                    <li>Tampoco los festivos de Córdoba.</li>
+                  </ul>
+                </div>
+                <p class="demo-nota"><span>El plazo te llega contado y explicado para que lo compruebes. La estrategia y la firma son cosa tuya.</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-caso" id="demo-c-ot3" data-oficio="otro" aria-labelledby="demo-c-ot3-t" hidden>
+            <h3 class="demo-caso-oficio" id="demo-c-ot3-t">Otro oficio: una fisioterapeuta</h3>
+            <div class="demo-pantalla" data-ui>
+              <div class="demo-correo">
+                <p class="demo-de"><strong>Diego Marín</strong> <span>Hoy, 19:10</span></p>
+                <p class="demo-asunto">¿Me haces la factura?</p>
+                <p class="demo-cuerpo">Hola. ¿Me puedes hacer la factura de las cinco sesiones de este mes? Me la pide el seguro.</p>
+              </div>
+              <p class="demo-rotulo">Lo que hace AutonomIA con este correo</p>
+              <ol class="demo-pasos">
+                <li><span>Coge tu última factura y sigue su numeración.</span></li>
+                <li><span>Pone las cinco sesiones, exentas, como en las tuyas.</span></li>
+                <li><span>Te deja la factura en Word y la respuesta escrita.</span></li>
+              </ol>
+            </div>
+            <div class="demo-resultado" data-ui>
+              <p class="demo-carpeta-nombre">Para ti, de AutonomIA</p>
+              <div class="demo-carpeta-cuerpo">
+                <p class="demo-carpeta-de">Factura de Diego Marín</p>
+                <ul class="demo-archivos">
+                  <li class="abierto"><span class="demo-tipo">Word</span> Factura 2026/13</li>
+                  <li><span class="demo-tipo">Correo</span> Respuesta a Diego</li>
+                </ul>
+                <div class="demo-doc">
+                  <p class="demo-doc-titulo">Factura 2026/13</p>
+                  <ul class="demo-doc-lista">
+                    <li>Cinco sesiones de fisioterapia, a tu tarifa.</li>
+                    <li><mark>Asistencia sanitaria, exenta</mark>, como en las anteriores.</li>
+                    <li>El número sigue al de tu última factura.</li>
+                  </ul>
+                </div>
+                <p class="demo-nota"><span>Tú lo revisas y le das a enviar</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-caso" id="demo-c-ge1" data-oficio="gestor" aria-labelledby="demo-c-ge1-t">
+            <h3 class="demo-caso-oficio" id="demo-c-ge1-t">Si tienes una gestoría o una asesoría</h3>
+            <div class="demo-pantalla" data-ui>
+              <div class="demo-correo">
+                <p class="demo-de"><strong>Bar Los Olivos</strong> <span>Hoy, 9:20</span></p>
+                <p class="demo-asunto">Las facturas del verano</p>
+                <p class="demo-cuerpo">Buenos días. Te mando las facturas de julio a septiembre. Creo que están todas, pero échales un ojo por si acaso.</p>
+                <p class="demo-adjunto"><span class="demo-tipo">PDF</span> 31 facturas escaneadas</p>
+              </div>
+              <p class="demo-rotulo">Lo que hace AutonomIA con este correo</p>
+              <ol class="demo-pasos">
+                <li><span>Lee las 31 facturas y las pasa a tu Excel, con su base y su impuesto.</span></li>
+                <li><span>Suma los tres meses por tipo de impuesto y por proveedor.</span></li>
+                <li><span>Te marca las que no cuadran y las que no traen el NIF.</span></li>
+                <li><span>Te deja escrita la respuesta con lo que falta.</span></li>
+              </ol>
+            </div>
+            <div class="demo-resultado" data-ui>
+              <p class="demo-carpeta-nombre">Para ti, de AutonomIA</p>
+              <div class="demo-carpeta-cuerpo">
+                <p class="demo-carpeta-de">Bar Los Olivos, de julio a septiembre</p>
+                <ul class="demo-archivos">
+                  <li class="abierto"><span class="demo-tipo">Nota</span> Lo que falta por aclarar</li>
+                  <li><span class="demo-tipo">Excel</span> Facturas de julio a septiembre</li>
+                  <li><span class="demo-tipo">Correo</span> Respuesta al cliente</li>
+                </ul>
+                <div class="demo-doc">
+                  <p class="demo-doc-titulo">31 facturas: dos por revisar y una que falta</p>
+                  <ul class="demo-doc-lista">
+                    <li>La de la cervecera suma <mark>más que sus líneas</mark>.</li>
+                    <li>La del 14 de agosto no trae el NIF del bar.</li>
+                    <li>No está la factura de la luz de septiembre.</li>
+                  </ul>
+                </div>
+                <p class="demo-nota"><span>Tú lo revisas y le das a enviar</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-caso" id="demo-c-ge2" data-oficio="gestor" aria-labelledby="demo-c-ge2-t" hidden>
+            <h3 class="demo-caso-oficio" id="demo-c-ge2-t">Gestoría: el extracto del banco</h3>
+            <div class="demo-pantalla" data-ui>
+              <div class="demo-correo">
+                <p class="demo-de"><strong>Talleres Romero</strong> <span>Hoy, 11:05</span></p>
+                <p class="demo-asunto">El extracto del banco</p>
+                <p class="demo-cuerpo">Hola, te paso el extracto de septiembre que me ha descargado el banco. ¿Me dices si falta alguna factura?</p>
+                <p class="demo-adjunto"><span class="demo-tipo">N43</span> Extracto de septiembre</p>
+              </div>
+              <p class="demo-rotulo">Lo que hace AutonomIA con este correo</p>
+              <ol class="demo-pasos">
+                <li><span>Pasa el extracto a Excel y comprueba que cuadra el saldo.</span></li>
+                <li><span>Busca la factura de cada cobro y de cada pago.</span></li>
+                <li><span>Te separa los movimientos que se quedan sin factura.</span></li>
+                <li><span>Te deja escrita la respuesta con los que faltan.</span></li>
+              </ol>
+            </div>
+            <div class="demo-resultado" data-ui>
+              <p class="demo-carpeta-nombre">Para ti, de AutonomIA</p>
+              <div class="demo-carpeta-cuerpo">
+                <p class="demo-carpeta-de">Talleres Romero, septiembre</p>
+                <ul class="demo-archivos">
+                  <li class="abierto"><span class="demo-tipo">Excel</span> Extracto con sus facturas</li>
+                  <li><span class="demo-tipo">Correo</span> Respuesta al cliente</li>
+                </ul>
+                <div class="demo-doc">
+                  <p class="demo-doc-titulo">Tres movimientos sin factura</p>
+                  <ul class="demo-doc-lista">
+                    <li>Pago a Recambios del Sur, <mark>4 de septiembre</mark>.</li>
+                    <li>Pago con tarjeta en una gasolinera, 11 de septiembre.</li>
+                    <li>Cobro de un cliente sin número de factura, 22 de septiembre.</li>
+                  </ul>
+                </div>
+                <p class="demo-nota"><span>Tú lo revisas y le das a enviar</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-caso" id="demo-c-ge3" data-oficio="gestor" aria-labelledby="demo-c-ge3-t" hidden>
+            <h3 class="demo-caso-oficio" id="demo-c-ge3-t">Gestoría: los papeles que faltan</h3>
+            <div class="demo-pantalla" data-ui>
+              <div class="demo-correo">
+                <p class="demo-de"><strong>Nuria Campos</strong> <span>Hoy, 16:30</span></p>
+                <p class="demo-asunto">¿Qué te tengo que mandar en octubre?</p>
+                <p class="demo-cuerpo">Hola. Dime qué necesitas de mí en octubre y hasta cuándo tengo, que luego se me echa el tiempo encima.</p>
+              </div>
+              <p class="demo-rotulo">Lo que hace AutonomIA con este correo</p>
+              <ol class="demo-pasos">
+                <li><span>Mira en tu lista de clientes qué impuestos presenta Nuria.</span></li>
+                <li><span>Comprueba qué papeles suyos tienes ya en su carpeta.</span></li>
+                <li><span>Te deja escrita la respuesta con lo que falta y la fecha.</span></li>
+              </ol>
+            </div>
+            <div class="demo-resultado" data-ui>
+              <p class="demo-carpeta-nombre">Para ti, de AutonomIA</p>
+              <div class="demo-carpeta-cuerpo">
+                <p class="demo-carpeta-de">Nuria Campos, octubre</p>
+                <ul class="demo-archivos">
+                  <li class="abierto"><span class="demo-tipo">Nota</span> Lo suyo de octubre</li>
+                  <li><span class="demo-tipo">Correo</span> Respuesta a Nuria</li>
+                </ul>
+                <div class="demo-doc">
+                  <p class="demo-doc-titulo">Lo que le falta por mandar</p>
+                  <ul class="demo-doc-lista">
+                    <li>Las facturas emitidas de septiembre.</li>
+                    <li>El recibo del alquiler del local.</li>
+                    <li>El plazo acaba <mark>el 20 de octubre</mark>.</li>
+                  </ul>
+                </div>
+                <p class="demo-nota"><span>Tú lo revisas y le das a enviar</span></p>
+              </div>
+            </div>
+          </article>
+
           <article class="demo-caso" id="demo-c-ta1" data-oficio="tasador" aria-labelledby="demo-c-ta1-t">
             <h3 class="demo-caso-oficio" id="demo-c-ta1-t">Si eres tasador</h3>
             <div class="demo-pantalla" data-ui>
@@ -1812,7 +2076,7 @@
           <ul class="impreso-lista">
             <li>Las carpetas de informes y de facturas<span class="casilla" role="img" aria-label="Marcado"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M5 17c2.5 1.8 4.3 3.9 6 7 3.5-8 9-14.5 15-19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
             <li>Mis plantillas de Word y Excel<span class="casilla" role="img" aria-label="Marcado"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M5 16c2.8 2 4.4 4.2 6.2 7.4 3.2-7.6 8.7-14 14.8-18.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
-            <li>La sede electrónica del Catastro<span class="casilla" role="img" aria-label="Marcado"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M5.5 17.5c2.3 1.6 4 3.6 5.8 6.6 3.7-8.3 9-14.2 14.7-19.3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+            <li><span data-variantes><span data-para="defecto">Mi Excel de clientes y de tarifas</span><span data-para="tecnico tasador perito arquitecto" hidden>La sede electrónica del Catastro</span></span><span class="casilla" role="img" aria-label="Marcado"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M5.5 17.5c2.3 1.6 4 3.6 5.8 6.6 3.7-8.3 9-14.2 14.7-19.3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
             <li class="impreso-no">Mis demás carpetas personales<span class="casilla" role="img" aria-label="Sin marcar"></span></li>
           </ul>
         </div>
@@ -2174,7 +2438,7 @@
           </div>
           <div class="campo">
             <label for="f-actividad">¿A qué te dedicas? <span class="opcional">(opcional)</span></label>
-            <input id="f-actividad" name="actividad" type="text" maxlength="120" placeholder="Por ejemplo, gestoría, perito o arquitecto técnico" data-placeholder-tecnico="Por ejemplo, arquitecto técnico" data-placeholder-perito="Por ejemplo, perito judicial" data-placeholder-tasador="Por ejemplo, tasador">
+            <input id="f-actividad" name="actividad" type="text" maxlength="120" placeholder="Por ejemplo, abogada, electricista o gestoría" data-placeholder-tecnico="Por ejemplo, arquitecto técnico" data-placeholder-perito="Por ejemplo, perito judicial" data-placeholder-tasador="Por ejemplo, tasador">
           </div>
           <div class="campo">
             <label for="f-mensaje">¿Qué te quita más tiempo? <span class="opcional">(opcional)</span></label>
@@ -2237,11 +2501,11 @@
       <span data-l="A"></span><span data-l="u"></span><span data-l="t"></span><span data-l="o"></span><span data-l="n"></span><span data-l="o"></span><span data-l="m"></span><span data-l="I"></span><span data-l="A"></span>
     </p>
     </div>
-    <p class="pie-calculadoras">También tenemos <a href="../calculadoras">calculadoras gratis</a>, sin registro. La de la <a href="../calculadora-factura-autonomo">factura con IVA y retención</a> le sirve a cualquier autónomo, y hay otras para aparejadores, peritos y tasadores.</p>
+    <p class="pie-calculadoras">También tenemos <a href="../calculadoras">calculadoras gratis</a>, sin registro. La de la <a href="../calculadora-factura-autonomo">factura con IVA y retención</a> le sirve a cualquier autónomo, la de los <a href="../calculadora-factura-suplidos">suplidos</a> es para abogados y gestorías, y hay otras para aparejadores, peritos y tasadores.</p>
     <div class="pie-fila">
       <p>© 2026 AutonomIA, de Eduardo Puebla Gallego. Hecho en España.</p>
       <p><button class="pie-movimiento" type="button" data-movimiento hidden>Menos movimiento</button></p>
-      <p class="pie-oficios"><a href="../aparejadores">Para aparejadores</a> · <a href="../peritos">Para peritos judiciales</a> · <a href="../tasadores">Para tasadores</a></p>
+      <p class="pie-oficios"><a href="../aparejadores">Para aparejadores</a> · <a href="../peritos">Para peritos judiciales</a> · <a href="../tasadores">Para tasadores</a> · <a href="dossier.html#abogados">Para abogados</a> · <a href="dossier.html#gestorias">Para gestorías</a> · <a href="dossier.html#cualquier-oficio">Para cualquier otro oficio</a></p>
       <p><a href="../privacidad.html">Política de privacidad</a></p>
     </div>
   </div>
